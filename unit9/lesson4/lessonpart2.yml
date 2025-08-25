@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: The else Block and finally Block
 
   ## Additional try-except clauses.
@@ -51,15 +50,62 @@ content: |
 
   1. **Activity 8.4.1: User Login Simulation**
 
-  * Create `login_sim.py`.
+     * Create `login_sim.py`.
 
-  * Use try-except-else for authentication.
+     * Use try-except-else for authentication.
 
-  1. **Activity 8.4.2: Resource Cleanup**
+  2. **Activity 8.4.2: Resource Cleanup**
 
-  * Create `resource_cleanup.py`.
+     * Create `resource_cleanup.py`.
 
-  * Simulate resource opening and cleanup with finally.
+     * Simulate resource opening and cleanup with finally.
+
 showEditor: true
 editors:
   - course1/unit9/lesson4/lessonpart2/Lesson8_4.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the finally block in a try-except structure?
+        options:
+          - id: "1"
+            value: To execute code regardless of whether an exception was raised or not.
+            explanation: The finally block is used to execute code that should run no matter
+              what, such as cleanup actions.
+            isCorrect: true
+          - id: "2"
+            value: To handle specific exceptions that occur during program execution.
+            explanation: Handling specific exceptions is the role of the except block, not
+              the finally block.
+          - id: "3"
+            value: To execute code only if no exceptions are raised.
+            explanation: This is the role of the else block, which runs only if no
+              exceptions are raised.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the else block in a try-except structure?
+        options:
+          - id: "1"
+            value: To execute code only if the try block raises an exception.
+            explanation: The else block executes only if the try block does not raise an
+              exception.
+          - id: "2"
+            value: To execute code only if the try block does not raise an exception.
+            explanation: The else block is used to execute code when the try block completes
+              without exceptions.
+            isCorrect: true
+          - id: "3"
+            value: To execute code regardless of whether an exception is raised or not.
+            explanation: The finally block is used to execute code regardless of exceptions.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on the use of the else and finally blocks in the examples
+          provided. How do these blocks enhance the robustness and readability
+          of your code when handling file operations? Provide specific examples
+          from the lesson to support your answer.

@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Testing a Function
 
   ## Using the unittest module for basic testing.
@@ -41,11 +40,61 @@ content: |
 
   1. **Activity 9.1.1: Factorial Function Test**
 
-  * Write and test `calculate_factorial(n)`.
+     * Write and test `calculate_factorial(n)`.
 
-  1. **Activity 9.1.2: String Reverser Test**
+  2. **Activity 9.1.2: String Reverser Test**
 
-  * Write and test `reverse_string(text)`.
+     * Write and test `reverse_string(text)`.
+
 showEditor: true
 editors:
   - course1/unit10/lesson1/lessonpart2/Lesson9_1.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the unittest module in Python?
+        options:
+          - id: "1"
+            value: To perform unit testing on functions to ensure they work correctly.
+            explanation: The unittest module is used for testing individual units of source
+              code to verify that each part functions as expected.
+            isCorrect: true
+          - id: "2"
+            value: To automatically format Python code for better readability.
+            explanation: The unittest module is not used for code formatting; it is used for
+              testing code.
+          - id: "3"
+            value: To generate random data for testing purposes.
+            explanation: The unittest module is not used for data generation; it is used for
+              testing code.
+          - id: "4"
+            value: To compile Python code into executable files.
+            explanation: The unittest module does not compile code; it is used for testing
+              code.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the expected output when the test for mixed numbers is run in
+          the provided example?
+        options:
+          - id: "1"
+            value: The test will pass with the result 6.
+            explanation: The function correctly adds 10 and -4 to produce 6.
+            isCorrect: true
+          - id: "2"
+            value: The test will fail with the result 14.
+            explanation: The function adds 10 and -4, not 10 and 4.
+          - id: "3"
+            value: The test will pass with the result -6.
+            explanation: The function adds 10 and -4, resulting in 6, not -6.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on the process of writing and running unit tests using the
+          unittest module. How does testing your code help in identifying and
+          correcting errors, and what challenges did you face while writing
+          tests for the functions in this lesson?

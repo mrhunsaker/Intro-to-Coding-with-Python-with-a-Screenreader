@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Working with CSV Data (text-based)
 
   ## Reading and processing simple CSV files using standard Python libraries.
@@ -31,11 +30,61 @@ content: |
 
   1. **Activity 9.5.1: Product Inventory Report**
 
-  * Read and calculate total value from a products CSV.
+     * Read and calculate total value from a products CSV.
 
-  1. **Activity 9.5.2: Daily Temperature Log**
+  2. **Activity 9.5.2: Daily Temperature Log**
 
-  * Read and analyze temperature data from a CSV.
+     * Read and analyze temperature data from a CSV.
+
 showEditor: true
 editors:
   - course1/unit10/lesson5/lessonpart2/Lesson9_5.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the 'strip()' method when reading lines from a
+          CSV file in Python?
+        options:
+          - id: "1"
+            value: To remove leading and trailing whitespace from each line.
+            explanation: The 'strip()' method removes any leading and trailing whitespace,
+              including newline characters, from the string.
+            isCorrect: true
+          - id: "2"
+            value: To split the line into a list of values.
+            explanation: The 'split()' method is used to divide the line into a list of
+              values based on a delimiter, such as a comma.
+          - id: "3"
+            value: To convert the line into uppercase letters.
+            explanation: The 'upper()' method is used to convert a string to uppercase, not
+              'strip()'.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What does the 'split' method do when processing a line from a CSV file
+          in Python?
+        options:
+          - id: "1"
+            value: It divides the line into a list of values based on the specified
+              delimiter.
+            explanation: The 'split' method separates the line into a list of values using
+              the specified delimiter, such as a comma.
+            isCorrect: true
+          - id: "2"
+            value: It removes all whitespace from the line.
+            explanation: The 'strip' method is used to remove whitespace, not 'split'.
+          - id: "3"
+            value: It converts the line into a dictionary.
+            explanation: The 'split' method does not convert lines into dictionaries; it
+              creates a list of values.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on how the process of reading and processing CSV files manually
+          can help you understand the structure and content of the data better.
+          How might this understanding be beneficial when performing data
+          analysis tasks?

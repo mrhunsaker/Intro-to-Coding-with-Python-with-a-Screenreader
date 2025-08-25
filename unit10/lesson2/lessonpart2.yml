@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Testing a Class
 
   ## Writing tests for class methods.
@@ -58,7 +57,56 @@ content: |
 
   1. **Activity 9.2.1: Restaurant Class Test**
 
-  * Write and test methods for your Restaurant class.
+     * Write and test methods for your Restaurant class.
+
 showEditor: true
 editors:
   - course1/unit10/lesson2/lessonpart2/Lesson9_2.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the test_initial_count method in the
+          TestSimpleCounter class?
+        options:
+          - id: "1"
+            value: To verify that the SimpleCounter class initializes with the correct count
+              value.
+            explanation: The test_initial_count method checks if the SimpleCounter
+              initializes with the correct start value.
+            isCorrect: true
+          - id: "2"
+            value: To ensure that the increment method increases the count correctly.
+            explanation: The test_increment method is responsible for testing the increment
+              functionality.
+          - id: "3"
+            value: To confirm that the reset method sets the count to zero.
+            explanation: The test_reset method tests the reset functionality of the
+              SimpleCounter class.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the expected output of the test_reset method in the
+          TestSimpleCounter class?
+        options:
+          - id: "1"
+            value: The count is reset to 0 after incrementing.
+            explanation: The test_reset method verifies that the reset method sets the count
+              back to 0.
+            isCorrect: true
+          - id: "2"
+            value: The count remains at 10 after incrementing.
+            explanation: The reset method is called, which sets the count to 0, not 10.
+          - id: "3"
+            value: The count is incremented to 11.
+            explanation: The reset method is called after incrementing, which sets the count
+              to 0.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on the importance of using the setUp() method in unit testing.
+          How does it help in organizing and maintaining your test code,
+          especially when testing multiple methods within a class?

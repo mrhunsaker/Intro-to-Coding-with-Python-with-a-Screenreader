@@ -1,20 +1,15 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Creating and Using a Class
 
-
   ## Defining a simple class with attributes and the `__init__` method.
-
 
   Classes are defined using the `class` keyword. The `__init__` method
   initializes attributes.
 
-
   ## Example 7.2.1: Simple Dog Class
-
 
   ```python
 
@@ -39,19 +34,52 @@ content: |
 
   ```
 
-
   ## Activities
 
-
   1. **Activity 7.2.1: Restaurant Class**
-      - Create `restaurant.py`.
-      - Define a class `Restaurant` with attributes and methods.
-      - Create an instance and print its attributes.
+
+     * Create `restaurant.py`.
+
+     * Define a class `Restaurant` with attributes and methods.
+
+     * Create an instance and print its attributes.
 
   2. **Activity 7.2.2: User Class**
-      - Create `user_profile.py`.
-      - Define a class `User` with attributes.
-      - Create instances and print their details.
+
+     * Create `user_profile.py`.
+
+     * Define a class `User` with attributes.
+
+     * Create instances and print their details.
+
 showEditor: true
 editors:
   - course1/unit8/lesson2/lessonpart2/Lesson7_2.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the __init__ method in a Python class?
+        options:
+          - id: "1"
+            value: To initialize the attributes of a class when an instance is created.
+            explanation: The __init__ method is used to set up initial values for the
+              attributes of a class.
+            isCorrect: true
+          - id: "2"
+            value: To define the class name and its type.
+            explanation: The class name is defined using the class keyword, not the __init__
+              method.
+          - id: "3"
+            value: To print the attributes of a class.
+            explanation: Printing attributes is done using print statements, not the
+              __init__ method.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on how the use of the __init__ method in the Dog class example
+          helps in organizing and initializing the attributes of an object. How
+          might this approach be beneficial when creating more complex classes,
+          such as the Restaurant or User classes in the activities?

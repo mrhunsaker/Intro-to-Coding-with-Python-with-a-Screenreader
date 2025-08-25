@@ -1,7 +1,12 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |
-  
-  - Displaying and Managing Items   - Applies concepts from Unit 4 (Lists and
-  Dictionaries) and Unit 6 (Functions) for data manipulation and display logic.
+content: |+
+  * Displaying and Managing Items&#x20;
+
+  * Applies concepts from:
+
+     * Unit 4 (Lists and Dictionaries)
+
+     * Unit 6 (Functions) for data manipulation and display logic.
+

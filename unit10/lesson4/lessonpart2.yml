@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Analyzing Text Data
 
   ## Counting words, frequency analysis, and basic string processing.
@@ -37,8 +36,7 @@ content: |
      else:
          word_frequencies[word] = 1
 
-  print("
-  - Word Frequencies:")
+  print("- Word Frequencies:")
   for word, count in word_frequencies.items():
      print(f"'{word}': {count}")
   ```
@@ -47,11 +45,58 @@ content: |
 
   1. **Activity 9.4.1: Text File Analyzer**
 
-  * Analyze a text file for word and character counts, and word frequency.
+     * Analyze a text file for word and character counts, and word frequency.
 
-  1. **Activity 9.4.2: Vowel and Consonant Counter**
+  2. **Activity 9.4.2: Vowel and Consonant Counter**
 
-  * Count vowels and consonants in a sentence.
+     * Count vowels and consonants in a sentence.
+
 showEditor: true
 editors:
   - course1/unit10/lesson4/lessonpart2/Lesson9_4.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the 'split()' method in text analysis?
+        options:
+          - id: "1"
+            value: To divide a string into a list of words based on spaces.
+            explanation: The 'split()' method divides a string into a list of words using
+              spaces as the delimiter.
+            isCorrect: true
+          - id: "2"
+            value: To count the number of characters in a string.
+            explanation: Counting characters is done using the 'len()' function, not
+              'split()'.
+          - id: "3"
+            value: To replace spaces with underscores in a string.
+            explanation: Replacing spaces with underscores is done using the 'replace()'
+              method.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What does the 'replace()' method do in the context of text analysis?
+        options:
+          - id: "1"
+            value: It removes all spaces from a string.
+            explanation: The 'replace()' method substitutes specified characters, but does
+              not remove them unless specified.
+          - id: "2"
+            value: It substitutes specified characters in a string with other characters.
+            explanation: The 'replace()' method is used to substitute specified characters
+              in a string with other characters.
+            isCorrect: true
+          - id: "3"
+            value: It splits a string into a list of words.
+            explanation: The 'split()' method is used to divide a string into a list of
+              words, not 'replace()'.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on how the use of dictionaries in the word frequency example
+          helps in efficiently counting occurrences of each word. How might this
+          approach be beneficial when analyzing larger datasets?

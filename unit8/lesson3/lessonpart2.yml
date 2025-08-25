@@ -1,19 +1,19 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: >+
   # Lesson: Working with Attributes and Methods
 
 
-  ## Accessing attributes and calling methods. Modifying attributes directly and
-  through methods.
+  ## Accessing attributes and calling methods. Modifying attributes directly
+  and through methods.
 
 
   ## Example 7.3.1: Dog Class with Methods and Attribute Modification
 
 
   ```python
+
 
   class Dog:
      def __init__(self, name, age):
@@ -32,20 +32,27 @@ content: |
 
   my_dog = Dog("Buddy", 3)
 
+
   print(f"Buddy's initial age: {my_dog.age}")
+
 
 
   my_dog.sit()
 
+
   my_dog.roll_over()
+
 
 
   my_dog.age = 4
 
+
   print(f"Buddy's age after direct change: {my_dog.age}")
 
 
+
   my_dog.get_older(2)
+
 
   ```
 
@@ -55,18 +62,80 @@ content: |
 
   1. **Activity 7.3.1: Restaurant Methods**
 
+     * Add methods to your Restaurant class for describing and opening the
+       restaurant, tracking number served, etc.
 
-  * Add methods to your Restaurant class for describing and opening the
-  restaurant, tracking number served, etc.
+  2. **Activity 7.3.2: Bank Account Class**
 
+     * Create `bank_account.py`.
 
-  1. **Activity 7.3.2: Bank Account Class**
+     * Define a class with deposit and withdraw methods.
 
-
-  * Create `bank_account.py`.
-
-
-  * Define a class with deposit and withdraw methods.
 showEditor: true
 editors:
   - course1/unit8/lesson3/lessonpart2/Lesson7_3.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the 'get_older' method in the Dog class?
+        options:
+          - id: "1"
+            value: To increase the dog's age by a specified number of years.
+            explanation: The 'get_older' method adds the specified number of years to the
+              dog's age.
+            isCorrect: true
+          - id: "2"
+            value: To print the dog's name.
+            explanation: Printing the dog's name is done by the 'sit' and 'roll_over'
+              methods, not 'get_older'.
+          - id: "3"
+            value: To change the dog's name.
+            explanation: The 'get_older' method does not modify the dog's name.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What will be the output after calling the 'get_older' method with an
+          argument of 2 on the 'my_dog' object?
+        options:
+          - id: "1"
+            value: Buddy is now 5 years old.
+            explanation: The 'get_older' method adds 2 to the current age of 3, resulting in
+              5.
+            isCorrect: true
+          - id: "2"
+            value: Buddy is now 4 years old.
+            explanation: This would be true if the method added 1 year instead of 2.
+          - id: "3"
+            value: Buddy is now 6 years old.
+            explanation: This would be true if the method added 3 years instead of 2.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What happens to the 'age' attribute of the 'my_dog' object when the
+          'get_older' method is called with an argument of 2?
+        options:
+          - id: "1"
+            value: The 'age' attribute is increased by 2.
+            explanation: The 'get_older' method adds the argument value to the 'age'
+              attribute.
+            isCorrect: true
+          - id: "2"
+            value: The 'age' attribute is reset to 2.
+            explanation: The 'get_older' method does not reset the 'age' attribute; it
+              increases it.
+          - id: "3"
+            value: The 'age' attribute remains unchanged.
+            explanation: The 'get_older' method modifies the 'age' attribute by adding the
+              argument value.
+  - id: "4"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on the importance of using methods to modify attributes in a
+          class. How does this approach compare to directly changing the
+          attributes? Provide an example from the Dog class to support your
+          explanation.

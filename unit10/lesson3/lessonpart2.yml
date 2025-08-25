@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Introduction to Random Numbers
 
   ## Using the random module for generating random data.
@@ -37,11 +36,59 @@ content: |
 
   1. **Activity 9.3.1: Coin Flip Simulator**
 
-  * Simulate and count coin flips.
+     * Simulate and count coin flips.
 
-  1. **Activity 9.3.2: Random Password Generator**
+  2. **Activity 9.3.2: Random Password Generator**
 
-  * Generate a password using random.choice.
+     * Generate a password using random.choice.
+
 showEditor: true
 editors:
   - course1/unit10/lesson3/lessonpart2/Lesson9_3.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: Which function from the random module would you use to select a random
+          item from a list?
+        options:
+          - id: "1"
+            value: random.choice()
+            explanation: random.choice() is used to select a random item from a list.
+            isCorrect: true
+          - id: "2"
+            value: random.randint()
+            explanation: random.randint() is used to generate a random integer within a
+              specified range.
+          - id: "3"
+            value: random.random()
+            explanation: random.random() generates a random float between 0.0 and 1.0.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: Which function from the random module can be used to generate a random
+          integer between two specified values?
+        options:
+          - id: "1"
+            value: random.randint()
+            explanation: random.randint() generates a random integer between two specified
+              values.
+            isCorrect: true
+          - id: "2"
+            value: random.random()
+            explanation: random.random() generates a random float between 0 and 1, not an
+              integer.
+          - id: "3"
+            value: random.choice()
+            explanation: random.choice() selects a random item from a sequence, not an
+              integer.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on how the use of random numbers can enhance the functionality
+          of a program. Can you think of a real-world application where
+          generating random numbers would be essential? How would you implement
+          it using the random module in Python?

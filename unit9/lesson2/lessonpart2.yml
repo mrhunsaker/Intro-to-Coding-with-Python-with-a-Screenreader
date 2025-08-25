@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Writing to a File
 
   ## Writing single lines and multiple lines. Appending to files.
@@ -33,15 +32,61 @@ content: |
 
   1. **Activity 8.2.1: Favorite Quote Saver**
 
-  * Create `quotes.py`.
+     * Create `quotes.py`.
 
-  * Prompt for a quote and write/append to `favorite_quotes.txt`.
+     * Prompt for a quote and write/append to `favorite_quotes.txt`.
 
-  1. **Activity 8.2.2: Simple Log File**
+  2. **Activity 8.2.2: Simple Log File**
 
-  * Create `activity_logger.py`.
+     * Create `activity_logger.py`.
 
-  * Use a while loop to log activities to `daily_log.txt`.
+     * Use a while loop to log activities to `daily_log.txt`.
+
 showEditor: true
 editors:
   - course1/unit9/lesson2/lessonpart2/Lesson8_2.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What happens when you open a file in 'w' mode and write to it?
+        options:
+          - id: "1"
+            value: The file is overwritten if it already exists.
+            explanation: Opening a file in 'w' mode overwrites the existing file.
+            isCorrect: true
+          - id: "2"
+            value: The file is appended with new content.
+            explanation: Appending occurs in 'a' mode, not 'w' mode.
+          - id: "3"
+            value: The file is opened in read-only mode.
+            explanation: Read-only mode is 'r', not 'w'.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the difference between opening a file in 'w' mode and 'a' mode
+          in Python?
+        options:
+          - id: "1"
+            value: "'w' mode overwrites the file, while 'a' mode appends to the file."
+            explanation: "'w' mode opens the file for writing and overwrites it, while 'a'
+              mode appends new data to the end of the file."
+            isCorrect: true
+          - id: "2"
+            value: "'w' mode appends to the file, while 'a' mode overwrites the file."
+            explanation: "'w' mode actually overwrites the file, not appends to it."
+          - id: "3"
+            value: Both 'w' and 'a' modes overwrite the file.
+            explanation: "'a' mode appends to the file, it does not overwrite it."
+          - id: "4"
+            value: Both 'w' and 'a' modes append to the file.
+            explanation: "'w' mode overwrites the file, it does not append to it."
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on the process of writing and appending data to a file in
+          Python. How does understanding file modes ('w' and 'a') help you
+          manage data storage effectively in your programs?

@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Exceptions: Handling Errors
 
   ## Using try-except blocks to gracefully handle errors.
@@ -34,15 +33,67 @@ content: |
 
   1. **Activity 8.3.1: Simple Division Calculator with Error Handling**
 
-  * Create `safe_division.py`.
+     * Create `safe_division.py`.
 
-  * Prompt for two numbers and handle errors.
+     * Prompt for two numbers and handle errors.
 
-  1. **Activity 8.3.2: File Not Found Handler**
+  2. **Activity 8.3.2: File Not Found Handler**
 
-  * Create `file_reader_safe.py`.
+     * Create `file_reader_safe.py`.
 
-  * Prompt for a filename and handle FileNotFoundError.
+     * Prompt for a filename and handle FileNotFoundError.
+
 showEditor: true
 editors:
   - course1/unit9/lesson3/lessonpart2/Lesson8_3.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: "What type of error does the following code handle: `try: result = 10 /
+          0 except ZeroDivisionError: print('Error: You cannot divide by
+          zero!')`?"
+        options:
+          - id: "1"
+            value: ZeroDivisionError
+            explanation: The code handles a ZeroDivisionError, which occurs when attempting
+              to divide by zero.
+            isCorrect: true
+          - id: "2"
+            value: ValueError
+            explanation: ValueError is not handled in this code; it occurs when a function
+              receives an argument of the right type but inappropriate value.
+          - id: "3"
+            value: FileNotFoundError
+            explanation: FileNotFoundError is not handled in this code; it occurs when a
+              file operation fails because the file does not exist.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: "What type of error does the following code handle: `try: num =
+          int(input('Enter a number: ')) except ValueError: print('Error:
+          Invalid input.')`?"
+        options:
+          - id: "1"
+            value: ValueError
+            explanation: The code handles a ValueError, which occurs when the input cannot
+              be converted to an integer.
+            isCorrect: true
+          - id: "2"
+            value: ZeroDivisionError
+            explanation: ZeroDivisionError occurs when there is an attempt to divide by
+              zero, not when converting input to an integer.
+          - id: "3"
+            value: FileNotFoundError
+            explanation: FileNotFoundError occurs when a file operation is attempted on a
+              file that does not exist.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on how using try-except blocks can improve the user experience
+          of a program. Consider a scenario where a program does not handle
+          errors gracefully. How might this affect the user, and how does
+          implementing error handling change this experience?

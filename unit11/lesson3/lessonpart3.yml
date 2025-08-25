@@ -1,10 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart3
 title: Lesson
-content: >
-  #file:lessonpart3.yml
-
-
+content: >+
   # Lesson: Building a Text-Based Adventure Game (Part 2)
 
 
@@ -57,7 +54,9 @@ content: >
   You need a key.") else: current_room =
   room_descriptions[current_room]["exits"][command] elif command == "quit":
   print("Exiting game. Goodbye!") break else: print("I don't understand that
-  command or you can't go that way.") ```
+  command or you can't go that way.")
+
+  ```
 
 
   ## Activities
@@ -65,5 +64,9 @@ content: >
 
   1. **Activity 10.3.1: Item Collector Game**
 
+     * Add items and puzzles to your adventure game.
 
-  * Add items and puzzles to your adventure game.
+showEditor: true
+editors:
+  - course1/text_adventure_game.txt
+  - course1/unit11/lesson3/lessonpart3/lesson10_3.py

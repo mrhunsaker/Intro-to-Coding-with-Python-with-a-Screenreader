@@ -651,4 +651,4 @@ content: >
   application context.
 showEditor: true
 editors:
-  - course1/unit12/lesson7/lessonpart1/app_skeleton.py
+  - course1/app_skeleton.py

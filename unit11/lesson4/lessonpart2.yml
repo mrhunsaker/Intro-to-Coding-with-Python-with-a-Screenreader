@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: >+
   # Lesson: Developing a Command-Line Tool
 
 
@@ -14,12 +13,16 @@ content: |
 
   ```python
 
+
   import json
+
 
 
   TODO_FILE = 'todos.json'
 
+
   todos = []
+
 
 
   def load_todos():
@@ -45,8 +48,7 @@ content: |
      if not todos:
          print("No tasks in your list.")
          return
-     print("
-  - --  - Your To-Do List ---")
+     print("- **  - Your To-Do List ** -")
      for i, task in enumerate(todos):
          status = "[X]" if task["completed"] else "[ ]"
          print(f"{i + 1}. {status} {task['description']}")
@@ -64,8 +66,7 @@ content: |
          print("Please enter a valid number.")
 
   def main_menu():
-     print("
-  - --  - To-Do List Menu ---")
+     print("- **  - To-Do List Menu ** -")
      print("1. Add Task")
      print("2. View Tasks")
      print("3. Mark Task Complete")
@@ -75,6 +76,7 @@ content: |
      print("-----------------------")
 
   load_todos()
+
 
 
   while True:
@@ -108,15 +110,13 @@ content: |
 
   1. **Activity 10.4.1: Simple Contact Manager**
 
+     * Create a contact manager tool with add, view, search, save, load, and quit
+       features.
 
-  * Create a contact manager tool with add, view, search, save, load, and quit
-  features.
+  2. **Activity 10.4.2: Basic Calculator with History**
 
+     * Implement a calculator with history and error handling.
 
-  1. **Activity 10.4.2: Basic Calculator with History**
-
-
-  * Implement a calculator with history and error handling.
 showEditor: true
 editors:
   - course1/unit11/lesson4/lessonpart2/Lesson10_4.py

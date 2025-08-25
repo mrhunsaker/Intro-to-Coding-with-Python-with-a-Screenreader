@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Inheritance
 
   ## Creating new classes based on existing ones.
@@ -31,25 +30,54 @@ content: |
      def describe_battery(self):
          print(f"This car has a {self.battery_size}-kWh battery.")
 
-  my_tesla = ElectricCar('tesla', 'model s', 2023)
-  print(my_tesla.get_descriptive_name())
-  my_tesla.describe_battery()
-  my_tesla.read_odometer()
+  my_ev = ElectricCar('ford', 'mustang mach e', 2023)
+  print(my_ev.get_descriptive_name())
+  my_ev.describe_battery()
+  my_ev.read_odometer()
   ```
 
   ## Activities
 
   1. **Activity 7.4.1: Admin User**
 
-  * Create an Admin class inheriting from User.
+     * Create an Admin class inheriting from User.
 
-  * Add privileges and print them.
+     * Add privileges and print them.
 
-  1. **Activity 7.4.2: Ice Cream Stand**
+  2. **Activity 7.4.2: Ice Cream Stand**
 
-  * Create IceCreamStand inheriting from Restaurant.
+     * Create IceCreamStand inheriting from Restaurant.
 
-  * Add flavors and override describe_restaurant.
+     * Add flavors and override describe\_restaurant.
+
 showEditor: true
 editors:
   - course1/unit8/lesson4/lessonpart2/Lesson7_4.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the super() function in the ElectricCar class?
+        options:
+          - id: "1"
+            value: To call the __init__ method of the Car class.
+            explanation: super() is used to call the parent class's __init__ method to
+              initialize inherited attributes.
+            isCorrect: true
+          - id: "2"
+            value: To override the methods of the Car class.
+            explanation: super() does not override methods; it allows access to the parent
+              class's methods.
+          - id: "3"
+            value: To delete the attributes of the Car class.
+            explanation: super() does not delete attributes; it initializes them from the
+              parent class.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on how inheritance in Python allows for code reuse and
+          organization. How does the ElectricCar class demonstrate these
+          principles, and what are the benefits of using inheritance in this
+          context?

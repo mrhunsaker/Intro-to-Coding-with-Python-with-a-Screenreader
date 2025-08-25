@@ -1,12 +1,10 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >
-  
-  - Exceptions: Handling Errors   - Zelle: Chapter 7, pages 177-179 (on
-  "Handling
+content: |+
+  * Zelle: Chapter 7, pages 177-179 (on "Handling
+    Exceptional Cases").   
 
-  Exceptional Cases").   - Matthes: Chapter 10, pages 192-199 (on "Exceptions"
-  and
+  * &#x20;Matthes: Chapter 10, pages 192-199 (on "Exceptions" and
+    try-except blocks).
 
-  try-except blocks).

@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Instances as Attributes
 
   ## Composing classes.
@@ -40,23 +39,72 @@ content: |
      def read_odometer(self):
          print(f"This car has {self.odometer_reading} miles on it.")
 
-  my_tesla = ElectricCar('tesla', 'model s', 2023)
-  print(my_tesla.get_descriptive_name())
-  my_tesla.battery.describe_battery()
-  my_tesla.battery.get_range()
+  my_ev = ElectricCar('ford', 'mustang mach e', 2023)
+  print(my_ev.get_descriptive_name())
+  my_ev.battery.describe_battery()
+  my_ev.battery.get_range()
   ```
 
   ## Activities
 
   1. **Activity 7.5.1: Book with Author**
 
-  * Create Author and Book classes.
+     * Create Author and Book classes.
 
-  * Use an Author instance as an attribute of Book.
+     * Use an Author instance as an attribute of Book.
 
-  1. **Activity 7.5.2: Restaurant with Menu**
+  2. **Activity 7.5.2: Restaurant with Menu**
 
-  * Create MenuItem and add to Restaurant's menu list.
+     * Create MenuItem and add to Restaurant's menu list.
+
 showEditor: true
 editors:
   - course1/unit8/lesson5/lessonpart2/Lesson7_5.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of using an instance of the Battery class as an
+          attribute in the ElectricCar class?
+        options:
+          - id: "1"
+            value: To demonstrate composition by using an instance of one class within
+              another.
+            explanation: This illustrates the concept of composition in object-oriented
+              programming.
+            isCorrect: true
+          - id: "2"
+            value: To increase the speed of the ElectricCar class.
+            explanation: The Battery class does not affect the speed of the ElectricCar.
+          - id: "3"
+            value: To reduce the complexity of the ElectricCar class.
+            explanation: Using a Battery instance does not inherently reduce complexity; it
+              demonstrates composition.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the role of the Battery class in the ElectricCar class?
+        options:
+          - id: "1"
+            value: The Battery class is used as an attribute to provide information about
+              the car's battery size and range.
+            explanation: The Battery class is instantiated within the ElectricCar class to
+              manage battery-related information.
+            isCorrect: true
+          - id: "2"
+            value: The Battery class is used to store the car's make and model.
+            explanation: The ElectricCar class stores the car's make and model, not the
+              Battery class.
+          - id: "3"
+            value: The Battery class is responsible for tracking the car's odometer reading.
+            explanation: The ElectricCar class tracks the odometer reading, not the Battery
+              class.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on how using instances as attributes can enhance the modularity
+          and reusability of your code. Can you think of a real-world scenario
+          where this approach might be beneficial?

@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Storing Data with JSON
 
   ## Using the json module to store and retrieve Python data structures.
@@ -48,15 +47,67 @@ content: |
 
   1. **Activity 8.5.1: Favorite Number Saver/Loader**
 
-  * Create `favorite_number_json.py`.
+     * Create `favorite_number_json.py`.
 
-  * Save and load favorite number using JSON.
+     * Save and load favorite number using JSON.
 
-  1. **Activity 8.5.2: Simple Contact List (JSON)**
+  2. **Activity 8.5.2: Simple Contact List (JSON)**
 
-  * Create `contacts.py`.
+     * Create `contacts.py`.
 
-  * Manage contacts with JSON file.
+     * Manage contacts with JSON file.
+
 showEditor: true
 editors:
   - course1/unit9/lesson5/lessonpart2/Lesson8_5.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What function from the json module is used to write a Python dictionary
+          to a JSON file?
+        options:
+          - id: "1"
+            value: json.dump()
+            explanation: json.dump() is used to write a Python dictionary to a JSON file.
+            isCorrect: true
+          - id: "2"
+            value: json.load()
+            explanation: json.load() is used to read data from a JSON file into a Python
+              dictionary.
+          - id: "3"
+            value: json.dumps()
+            explanation: json.dumps() is used to convert a Python dictionary to a JSON
+              string.
+          - id: "4"
+            value: json.loads()
+            explanation: json.loads() is used to parse a JSON string into a Python
+              dictionary.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: What is the purpose of the json.dump() function in Python?
+        options:
+          - id: "1"
+            value: To write a Python dictionary to a JSON file.
+            explanation: json.dump() is used to serialize a Python dictionary and write it
+              to a JSON file.
+            isCorrect: true
+          - id: "2"
+            value: To read a JSON file into a Python dictionary.
+            explanation: json.load() is used to read a JSON file and convert it into a
+              Python dictionary.
+          - id: "3"
+            value: To convert a JSON string into a Python dictionary.
+            explanation: json.loads() is used to convert a JSON string into a Python
+              dictionary.
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on how using JSON to store and retrieve data can enhance the
+          accessibility of your programs for users who rely on screen readers.
+          Consider the benefits of text-based data storage and how it might
+          improve user experience.

@@ -1,8 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |
-  
+content: |+
   # Lesson: Reading from a File
 
   ## Opening, reading, and closing files. Using with statements.
@@ -12,7 +11,7 @@ content: |
   ```python
   with open('my_notes.txt', 'r') as file_object:
      contents = file_object.read()
-  print("--  - Entire File Content ---")
+  print("**  - Entire File Content -  **")
   print(contents)
   ```
 
@@ -20,15 +19,13 @@ content: |
 
   ```python
   with open('my_notes.txt', 'r') as file_object:
-     print("
-  - --  - File Content Line by Line ---")
+     print(" - **  - File Content Line by Line - **")
      for line in file_object:
          print(line.strip())
 
   with open('my_notes.txt', 'r') as file_object:
      lines = file_object.readlines()
-  print("
-  - --  - File Content as List of Lines ---")
+  print("- **  - File Content as List of Lines - **")
   for line in lines:
      print(line.strip())
   ```
@@ -37,15 +34,62 @@ content: |
 
   1. **Activity 8.1.1: Learning Python from File**
 
-  * Create `learning_python.txt` and `read_learning.py`.
+     * Create `learning_python.txt` and `read_learning.py`.
 
-  * Read and print file contents in different ways.
+     * Read and print file contents in different ways.
 
-  1. **Activity 8.1.2: Guest Book**
+  2. **Activity 8.1.2: Guest Book**
 
-  * Create `guest_book.txt` and `guest_book_reader.py`.
+     * Create `guest_book.txt` and `guest_book_reader.py`.
 
-  * Read and print each line.
+     * Read and print each line.
+
 showEditor: true
 editors:
   - course1/unit9/lesson1/lessonpart2/Lesson8_1.py
+questionGroups:
+  - id: "1"
+    questions:
+      - id: "1"
+        type: multiple
+        content: Which method is used to read the entire content of a file in Python?
+        options:
+          - id: "1"
+            value: .read()
+            explanation: The .read() method reads the entire content of a file.
+            isCorrect: true
+          - id: "2"
+            value: .readline()
+            explanation: .readline() reads only a single line from the file.
+          - id: "3"
+            value: .readlines()
+            explanation: .readlines() reads all lines and returns them as a list.
+          - id: "4"
+            value: for line in file_object
+            explanation: This iterates over the file object line by line.
+  - id: "2"
+    questions:
+      - id: "1"
+        type: multiple
+        content: Which method is used to read a file line by line in Python?
+        options:
+          - id: "1"
+            value: read()
+            explanation: read() reads the entire content of the file at once.
+          - id: "2"
+            value: readline()
+            explanation: readline() reads one line at a time, but not in a loop.
+          - id: "3"
+            value: readlines()
+            explanation: readlines() reads all lines into a list, not one by one.
+          - id: "4"
+            value: Iterating over the file object
+            explanation: Iterating over the file object reads the file line by line.
+            isCorrect: true
+  - id: "3"
+    questions:
+      - id: "1"
+        type: reflection
+        content: Reflect on the use of the 'with' statement when opening files in
+          Python. Why is it considered a best practice, especially in terms of
+          resource management and error handling?

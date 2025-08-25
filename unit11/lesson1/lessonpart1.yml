@@ -1,11 +1,10 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >
-  
-  - Designing Your Project   - Zelle: Chapter 9, pages 225-235 (on "Top-Down
-  Design"
+content: |+
+  * Zelle: Chapter 9, pages 225-235 (on "Top-Down Design"
+    and "Summary of the Design Process").   
 
-  and "Summary of the Design Process").   - Matthes: Part II: Projects, pages
+  * &#x20;Matthes: Part II: Projects, pages
+    225-226 (overview of project-based learning).
 
-  225-226 (overview of project-based learning).
