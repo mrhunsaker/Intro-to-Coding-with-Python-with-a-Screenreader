@@ -1,10 +1,91 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >+
+content: >-
   * Matthes: Appendix B, pages 469-476 (for VS Code setup and configuration);
 
 
   * Matthes: Chapter 8, pages 149-152 (for storing functions in modules, which
   emphasizes code organization within a workspace).
 
+
+  ### **Setting Up Your Workspace and Organizing Code**
+
+
+  To streamline your Python development, you'll want to set up a dedicated
+  workspace using a code editor like Visual Studio Code (VS Code) and learn how
+  to organize your code into separate files, or **modules**.
+
+
+  -----
+
+
+  ### **VS Code Setup and Configuration**
+
+
+  VS Code is a powerful and popular code editor that becomes a full-fledged IDE
+  with the right extensions. To get the most out of it for Python:
+
+    * **Install the Python Extension:** Go to the Extensions view (Ctrl+Shift+X) and search for the official Python extension by Microsoft. This extension provides essential features like code formatting, linting, and a debugger.
+    * **Choose Your Python Interpreter:** In the bottom-right of the VS Code window, you can select the Python interpreter you want to use for your project. This is crucial for managing different Python versions or virtual environments.
+    * **Use the Integrated Terminal:** VS Code's built-in terminal (Ctrl+\`) allows you to run your Python scripts and use command-line tools without leaving the editor. This is a huge time-saver.
+    * **Customize Settings:** You can modify settings (Ctrl+,) to format your code on save, automatically check for syntax errors, and personalize your environment.
+
+  -----
+
+
+  ### **Storing Functions in Modules**
+
+
+  As your programs get larger, putting all your code in a single file becomes
+  unmanageable. **Modules** are a way to organize your code by storing functions
+  in separate `.py` files. This makes your code more readable, reusable, and
+  easier to maintain.
+
+
+  The process is straightforward:
+
+
+  1.  **Create a separate file:** Create a new Python file (e.g.,
+  `car_functions.py`) and move related functions into it.
+
+  2.  **Use an `import` statement:** In your main program file, use the `import`
+  statement to make the functions from the module available.
+
+
+  **Example:**
+
+
+  Let's say you have a function `make_car()` in a file named `car_functions.py`:
+
+
+  ```python
+
+  # car_functions.py
+
+  def make_car(manufacturer, model):
+      """Returns a dictionary with car information."""
+      return {'manufacturer': manufacturer, 'model': model}
+  ```
+
+
+  In your main program file, you can now use this function:
+
+
+  ```python
+
+  # main.py
+
+  import car_functions
+
+
+  my_car = car_functions.make_car('toyota', 'corolla')
+
+  print(my_car)
+
+  ```
+
+
+  This simple act of separating code into modules is a cornerstone of good
+  programming practice and a critical step in writing clean, organized, and
+  scalable applications.

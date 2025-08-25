@@ -1,8 +1,115 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * &#x20;Matthes: Chapter 6, pages
-    105-111 (on "Nesting" lists and dictionaries for representing complex game
+content: >-
+  * Matthes: Chapter 6, pages 105-111 (on "Nesting" lists and dictionaries for
+  representing complex game
     structures).
 
+  ### **Nesting Data Structures**
+
+
+  In Python, you can store data structures inside other data structures. This is
+  known as **nesting**, and it's a powerful way to represent complex, real-world
+  data and relationships. A common use for nesting is storing a list of
+  dictionaries, a dictionary of lists, or a dictionary of dictionaries.
+
+
+  -----
+
+
+  ### **A List of Dictionaries**
+
+
+  Nesting a dictionary inside a list allows you to store a collection of related
+  objects, where each object has a unique set of attributes. This is a very
+  common pattern for representing data like a list of users, a catalog of
+  products, or a group of aliens in a video game.
+
+
+  **Example: A list of aliens**
+
+
+  Each dictionary in the list represents a single alien with its own attributes
+  like color, speed, and points.
+
+
+  ```python
+
+  aliens = [] # Create an empty list to store aliens
+
+
+  # Make three aliens and add them to the list
+
+  new_alien = {'color': 'green', 'speed': 'slow', 'points': 5}
+
+  aliens.append(new_alien)
+
+
+  new_alien = {'color': 'yellow', 'speed': 'medium', 'points': 10}
+
+  aliens.append(new_alien)
+
+
+  new_alien = {'color': 'red', 'speed': 'fast', 'points': 15}
+
+  aliens.append(new_alien)
+
+
+  # Iterate through the list and print each alien
+
+  for alien in aliens:
+      print(alien)
+  ```
+
+
+  By storing each alien as a dictionary, you can easily access and modify its
+  individual attributes.
+
+
+  -----
+
+
+  ### **A Dictionary of Lists**
+
+
+  You can also nest a list inside a dictionary. This is useful when you have a
+  key that needs to be associated with more than one value. For example, you
+  might want to store a list of different toppings for a single pizza or a list
+  of languages a user speaks.
+
+
+  **Example: A dictionary of a favorite language**
+
+
+  ```python
+
+  favorite_languages = {
+      'jen': ['python', 'c'],
+      'sarah': ['c'],
+      'edward': ['rust', 'go'],
+      'phil': ['python', 'haskell'],
+  }
+
+
+  # Accessing a list from a dictionary
+
+  jen_languages = favorite_languages['jen']
+
+  print(f"Jen's favorite languages are: {jen_languages}")
+
+
+  # Iterating through the dictionary and its lists
+
+  for name, languages in favorite_languages.items():
+      if len(languages) > 1:
+          print(f"\n{name.title()}'s favorite languages are:")
+          for language in languages:
+              print(f"\t- {language.title()}")
+      else:
+          print(f"\n{name.title()}'s favorite language is: {languages[0].title()}")
+  ```
+
+
+  This structure makes it easy to organize and retrieve data where a single key
+  has multiple related values.

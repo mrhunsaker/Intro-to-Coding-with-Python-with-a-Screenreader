@@ -1,12 +1,62 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  ## Implementing "Edit" and "Delete" Functionality
+content: >-
+  To edit or delete items in the `app_skeleton.py` using JSON storage, you must
+  first modify the data in memory, and then save the entire updated list to the
+  file. This process is a common pattern for applications that use JSON for data
+  persistence.
 
-  * Applies concepts from
 
-    * Unit 4 (Lists and Dictionaries) for data modification and removal
+  ***
 
-    * Unit 6 (Functions) for structuring the logic.
 
+  ### 1. Edit an Item ✍️
+
+
+  Editing an item involves three main steps: finding the item, updating its
+  attributes, and refreshing the display.
+
+
+  1.  **Find the Item:** The `update_item_logic` function needs to locate the
+  specific item in the **`all_items`** list that the user wants to edit. The
+  `item_selection_dropdown.value` provides a unique identifier (like the item's
+  name) that can be used to loop through the `all_items` list and find the
+  correct dictionary to modify.
+
+  2.  **Update the Data:** Once the correct dictionary is found, its values
+  (e.g., `'phone'`, `'email'`, `'notes'`) are updated with the new values from
+  the input fields. This change happens only in the program's memory.
+
+  3.  **Refresh and Save:** The `update_item_display()` function is called to
+  refresh the GUI and show the updated item. Crucially, the **`save_data()`**
+  function must then be called to write the entire `all_items` list, now
+  containing the updated item, back to the `data.json` file. This action
+  overwrites the old data, making the change permanent.
+
+
+  ***
+
+
+  ### 2. Delete an Item 🗑️
+
+
+  Deleting an item is a simpler process that also occurs in memory first, then
+  is saved to the file.
+
+
+  1.  **Find and Remove:** The `delete_selected_item_logic` function locates the
+  item in the **`all_items`** list using its unique identifier (again, from the
+  dropdown value). It then removes the item from the list using methods like
+  `list.remove()` or `del list[index]`.
+
+  2.  **Refresh and Save:** After removing the item from the `all_items` list,
+  the `update_item_display()` function is called to remove the item from the
+  visual display. Just like with editing, the **`save_data()`** function must be
+  called to overwrite the `data.json` file with the now-smaller list. This
+  effectively removes the item from storage.
+
+
+  This approach of **"load all, modify in memory, and save all"** is efficient
+  for small- to medium-sized datasets and is the standard way to handle data
+  persistence with a simple JSON file. 

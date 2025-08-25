@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >+
+content: >-
   * Matthes: Appendix B, pages 469-476 (for detailed information on text editors
   and IDEs, including VS
     Code);
@@ -9,3 +9,70 @@ content: >+
   * Matthes: Appendix C, pages 477-482 (for general guidance on getting help and
   finding documentation, which would include screen reader specific settings).
 
+
+  ### **Text Editors, IDEs, and Getting Help**
+
+
+  Choosing the right tool for writing code is crucial for a smooth programming
+  experience. While simple text editors can work, more advanced tools like
+  **Integrated Development Environments (IDEs)** offer features that make
+  writing, debugging, and running code much more efficient. When you inevitably
+  get stuck, knowing how to find help is essential.
+
+
+  ***
+
+
+  ### **Text Editors vs. IDEs**
+
+
+  * **Text Editors** (e.g., VS Code, Sublime Text): These are lightweight tools
+  for writing code. They don't typically include advanced features like
+  debuggers or project management tools out of the box. However, they are highly
+  **customizable** through extensions, which can add much of the functionality
+  of a full IDE. VS Code is a popular choice for Python because its robust
+  extensions can turn it into a powerful IDE.
+
+  * **IDEs** (e.g., PyCharm, Visual Studio): These are comprehensive software
+  packages that provide all the tools a developer needs in a single application.
+  They include a code editor, a compiler or interpreter, a debugger, and often a
+  GUI builder and version control integration. While they can be complex and
+  resource-intensive, they are excellent for large-scale projects.
+
+
+  For a beginner, a customizable text editor like VS Code with the official
+  Python extension offers a great balance of simplicity and power.
+
+
+  ***
+
+
+  ### **Finding Help and Using Documentation**
+
+
+  All programmers, regardless of experience, need to look up information.
+  Knowing how to find documentation and get help is a key skill.
+
+
+  1.  **Read the Error Message:** When your code fails, the error message in the
+  terminal is the first and most important source of information. It tells you
+  the type of error and the line number where it occurred.
+
+  2.  **Use Search Engines:** Paste the exact error message into a search
+  engine. The results will likely lead you to a solution on a platform like
+  Stack Overflow, where other programmers have asked and answered the same
+  question.
+
+  3.  **Consult Official Documentation:** Python's **official documentation** is
+  comprehensive and well-organized. It is the definitive source for information
+  on built-in functions, modules, and language features.
+
+  4.  **Community Forums:** Online communities and forums are great for asking
+  specific questions, sharing code, and learning from others.
+
+
+  For screen reader users, many of these tools and resources have accessibility
+  features. For instance, modern code editors like VS Code are designed to be
+  used with screen readers, and online documentation can be navigated
+  effectively using standard screen reader commands. Always check the
+  accessibility settings or documentation for your specific tool.

@@ -1,13 +1,99 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 11, pages 310-315 (on "Example Program:
-    Word Frequency").   
+content: >-
+  * Zelle: Chapter 11, pages 310-315 (on "Example Program:  Word Frequency").   
 
-  * &#x20;Matthes: Chapter 10, pages 196-199 (on "Analyzing Text"
-    and counting words)
 
-  * Matthes: Chapter 15, page 322 (general data generation concepts
-    for text).
+  * Matthes: Chapter 10, pages 196-199 (on "Analyzing Text"  and counting words)
 
+
+  * Matthes: Chapter 15, page 322 (general data generation concepts  for text).
+
+
+  ### **Analyzing Text**
+
+
+  Analyzing text involves counting and categorizing words to understand the
+  content of a document. This is a fundamental task in fields like natural
+  language processing (NLP). The process typically involves reading a text file,
+  cleaning the data, and then using a data structure like a dictionary to count
+  the frequency of each word. 💻
+
+
+  -----
+
+
+  ### **Counting Word Frequency**
+
+
+  To count the frequency of each word in a text, you can use a dictionary. The
+  words will be the **keys**, and their counts will be the **values**.
+
+
+  Here is a general approach:
+
+
+  1.  Read the contents of a text file into a single string.
+
+  2.  Clean the string by converting it to lowercase and removing punctuation,
+  as you want to count "The" and "the" as the same word.
+
+  3.  Split the string into a list of words.
+
+  4.  Loop through the list of words. For each word:
+        * If the word is already a key in your dictionary, increment its value.
+        * If the word is not in the dictionary, add it as a new key with a value of 1.
+
+  **Example: Counting Words in a File**
+
+
+  ```python
+
+  from collections import Counter
+
+
+  def count_words(filename):
+      """Counts the frequency of each word in a text file."""
+      try:
+          with open(filename, encoding='utf-8') as f:
+              content = f.read()
+      except FileNotFoundError:
+          print(f"Error: The file '{filename}' was not found.")
+          return {} # Return an empty dictionary
+
+      # Clean the text: convert to lowercase and remove punctuation
+      content = content.lower()
+      for char in '.,;!?"\'-—':
+          content = content.replace(char, ' ')
+      
+      # Split the content into a list of words
+      words = content.split()
+      
+      # Count word frequencies using a dictionary
+      word_counts = {}
+      for word in words:
+          if word in word_counts:
+              word_counts[word] += 1
+          else:
+              word_counts[word] = 1
+              
+      return word_counts
+
+  # Example usage
+
+  filename = 'example_text.txt'
+
+  frequencies = count_words(filename)
+
+
+  if frequencies:
+      print(f"Word frequency in '{filename}':")
+      for word, count in sorted(frequencies.items()):
+          print(f"'{word}': {count}")
+  ```
+
+
+  This process provides valuable insights into the content and themes of a text.
+  You could further analyze the data by finding the most common words, the total
+  number of unique words, or the length of the document.

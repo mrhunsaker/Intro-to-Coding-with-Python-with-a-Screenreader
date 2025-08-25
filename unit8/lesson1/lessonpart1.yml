@@ -1,11 +1,41 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 4, pages 65-67 (for "The Object of
-    Objects");&#x20;
+content: >-
+  * Zelle: Chapter 4, pages 65-67 (for "The Object of Objects")
+
 
   * Zelle: Chapter 10, pages 247-248 (for "Quick Review of Objects").   
 
+
   * Matthes: Chapter 9, page 157 (introducing "Classes").
 
+
+  An **object** is a self-contained unit that bundles together **data** (also
+  called attributes) and **behavior** (also called methods). A **class** is the
+  blueprint or template used to create objects. It defines the structure and
+  behavior that all objects of that type will have.
+
+
+  ***
+
+
+  ### **Classes as Blueprints**
+
+
+  A class is like a conceptual design. For example, a "Car" class would define
+  that every car object has a `color` and a `speed` (data) and can perform
+  `accelerate()` and `brake()` actions (behavior).
+
+
+  An **object** is a concrete instance created from that blueprint. So, while
+  the "Car" class defines what a car is, the object you create from it is a
+  specific, individual car.  Your red sedan and a friend's blue pickup are two
+  separate **objects** of the same "Car" class. They both follow the same rules
+  defined by the class—they have a color and can brake—but their specific data
+  values (red vs. blue) are unique to them.
+
+
+  Essentially, a class is the general definition, and an object is a specific
+  instance of that definition. All objects are created from and are instances of
+  a class.

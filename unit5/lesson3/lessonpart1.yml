@@ -1,7 +1,50 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Matthes: Chapter 4, pages 65-67 (specifically
-    "Tuples").
+content: >-
+  * Matthes: Chapter 4, pages 65-67 (specifically "Tuples").
 
+
+  A **tuple** is an ordered, immutable collection of items, similar to a list
+  but with the key difference that its contents cannot be changed after
+  creation. Tuples are defined using parentheses `()`, while items within are
+  accessed using square brackets and zero-based indexing.
+
+
+  ---
+
+
+  ### **Creating and Accessing Tuples**
+
+
+  To create a tuple, you enclose a comma-separated list of items within
+  parentheses, like `(10, 20)`.  A single-item tuple requires a trailing comma,
+  as in `(42,)`, to distinguish it from a simple expression in parentheses.
+
+
+  Items in a tuple are accessed by their **index** using square brackets `[]`,
+  just like a list. For example, `colors = ('red', 'green', 'blue')`,
+  `colors[0]` returns `'red'`. Negative indexing also works, with `colors[-1]`
+  returning the last item.
+
+
+  ### **Key Characteristics and Use Cases**
+
+
+  The most important characteristic of a tuple is its **immutability**. Once a
+  tuple is created, you can't add, remove, or change any of its items. This
+  makes them ideal for storing data that should remain constant throughout a
+  program's execution, such as:
+
+
+  * **Coordinates** and points on a graph.
+
+  * **RGB color values**.
+
+  * **Database records** where the fields are fixed.
+
+
+  Because they are immutable, tuples are generally more memory efficient and
+  slightly faster to access than lists. For these reasons, you should use a
+  **tuple** when your data won't change, and a **list** when you need a
+  collection that can be modified.

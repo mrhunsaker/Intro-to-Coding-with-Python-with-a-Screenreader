@@ -1,10 +1,85 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 7, pages 173-176 (on "The
-    if-else statement" and "Multi-Way Decisions").   
+content: >-
+  * Zelle: Chapter 7, pages 173-176 (on "The if-else statement" and "Multi-Way
+  Decisions").   
 
-  * Matthes: Chapter 5, pages
-    79-84 (covering if-else chains and if-elif-else chains).
 
+  * Matthes: Chapter 5, pages   79-84 (covering if-else chains and if-elif-else
+  chains).
+
+
+  An `if-else` statement is for situations with a **binary decision**,
+  guaranteeing that one of two code blocks will execute. For situations with
+  more than two possible outcomes, a **multi-way decision structure** using
+  `if-elif-else` is used.
+
+
+  -----
+
+
+  ### **The `if-else` Structure**
+
+
+  The `if-else` statement provides a complete, two-way decision. If the
+  condition is `True`, the code in the **`if` block** runs. If the condition is
+  `False`, the code in the **`else` block** runs. One of these two paths is
+  guaranteed to execute, but never both.
+
+
+  ```python
+
+  # A simple if-else example
+
+  is_raining = True
+
+
+  if is_raining:
+      print("Take an umbrella.")
+  else:
+      print("Enjoy the sunshine!")
+  ```
+
+
+  This structure ensures that the program always takes an action, covering all
+  possible outcomes for the `is_raining` variable.
+
+
+  ### **Multi-Way Decision (`if-elif-else`)**
+
+
+  For more than two possible outcomes, you can chain multiple conditions using
+  `elif` (short for "else if"). Python checks these conditions in **sequential
+  order**. As soon as it finds a condition that is `True`, it executes the
+  corresponding code block and then **skips all remaining conditions** in the
+  chain.
+
+
+  The optional `else` block at the end acts as a **catch-all** for any case that
+  didn't match the preceding `if` or `elif` conditions.
+
+
+  ```python
+
+  # A multi-way decision for a grade
+
+  score = 85
+
+
+  if score >= 90:
+      print("A")
+  elif score >= 80:
+      print("B")
+  elif score >= 70:
+      print("C")
+  else:
+      print("F")
+  ```
+
+
+  The order of the conditions is critical. In the example above, the most
+  restrictive condition (`score >= 90`) is placed first. If a user's score is
+  95, the first `if` statement is `True`, and the program prints "A" and ignores
+  the rest of the chain. If the order were reversed, a score of 95 would satisfy
+  the `score >= 70` condition first, incorrectly resulting in a "C".

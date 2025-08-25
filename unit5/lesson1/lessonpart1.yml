@@ -1,8 +1,55 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Matthes: Chapter 3, pages 36-39 (on "Modifying Elements in a
-    List", "Adding Elements to a List" (e.g., append(), insert()), and "Removing
-    Elements from a List" (del, pop(), remove())).
+content: >-
+  * Matthes: Chapter 3, pages 36-39 (on "Modifying Elements in a List", "Adding
+  Elements to a List" (e.g., append(), insert()), and "Removing Elements from a
+  List" (del, pop(), remove())).
 
+
+  Lists are **mutable**, meaning you can change their contents after they've
+  been created. This includes modifying existing elements, adding new ones, and
+  removing items. Unlike operations on immutable types like strings, list
+  modification methods often work **in-place**, changing the original list
+  directly rather than creating a new one.
+
+
+  -----
+
+
+  ### **Modifying and Adding Elements** ✏️
+
+
+  You can change an element at a specific index using direct assignment. This is
+  useful for updating an item's value.
+
+    * **Changing an item:**
+      ```python
+      fruits = ["apple", "banana", "cherry"]
+      fruits[1] = "blueberry"
+      # Result: ["apple", "blueberry", "cherry"]
+      ```
+
+  To add new items to a list, you use built-in methods:
+
+    * **`.append(item)`:** Adds a single item to the **end** of the list.
+    * **`.insert(index, item)`:** Inserts an item at a **specific position**, shifting subsequent items to the right.
+    * **`.extend(list)`:** Adds all items from another list to the end of the current one.
+
+  ### **Removing Elements** 🗑️
+
+
+  Python provides several ways to remove items from a list, each with a
+  different use case.
+
+    * **`del` statement:** Removes an item at a specific **index**. It's useful when you know the item's position.
+
+      ```python
+      items = ["a", "b", "c"]
+      del items[1]
+      # Result: ["a", "c"]
+      ```
+
+    * **`.pop(index)`:** Removes an item at a given **index** and **returns its value**. This is perfect for when you need to use the removed item. If no index is specified, it removes and returns the last item.
+
+    * **`.remove(value)`:** Removes the **first occurrence** of a specified **value**. This is the method to use when you know what the item is but don't know its index.

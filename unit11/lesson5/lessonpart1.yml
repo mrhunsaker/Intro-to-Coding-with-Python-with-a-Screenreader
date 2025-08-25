@@ -1,15 +1,120 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  *  Zelle: Chapter 2, pages 27-28 (on "Output
-    Statements")
+content: >-
+  * Zelle: Chapter 2, pages 27-28 (on "Output   Statements")
 
-  * Zelle: Chapter 7, pages 177-179 (on "Handling Exceptional Cases" for
-    robust input).   
 
-  * &#x20;Matthes: Chapter 7, pages 114-115 (on writing clear prompts)
+  * Zelle: Chapter 7, pages 177-179 (on "Handling Exceptional Cases" for  robust
+  input).   
 
-  * Matthes: 
-    Chapter 10, pages 192-199 (for graceful error handling).
 
+  * Matthes: Chapter 7, pages 114-115 (on writing clear prompts)
+
+
+  * Matthes:   Chapter 10, pages 192-199 (for graceful error handling).
+
+
+  ### **Robust User Input**
+
+
+  Getting input from a user is a fundamental part of creating interactive
+  programs. However, a user may provide input that causes an error. Writing
+  robust code means anticipating and handling these errors gracefully, ensuring
+  your program doesn't crash. This involves using clear prompts and
+  incorporating `try-except` blocks.
+
+
+  -----
+
+
+  ### **Writing Clear Prompts**
+
+
+  When you ask for user input, the message you provide (the prompt) should be
+  clear and concise. A good prompt tells the user exactly what you're asking for
+  and what format you expect the input to be in.
+
+
+  The `input()` function in Python takes a single argument: the prompt string.
+
+
+  **Example:**
+
+  Instead of a simple:
+
+
+  ```python
+
+  age = input()
+
+  ```
+
+
+  Use a clear, informative prompt:
+
+
+  ```python
+
+  age = input("Please enter your age: ")
+
+  ```
+
+
+  Even better, tell the user what type of data you expect:
+
+
+  ```python
+
+  age = input("How old are you? (Enter a number): ")
+
+  ```
+
+
+  Clear prompts improve the user experience and can reduce the likelihood of
+  input errors.
+
+
+  -----
+
+
+  ### **Handling Exceptions for Robust Input**
+
+
+  When a user provides invalid input, it can cause a **`ValueError`** (e.g.,
+  trying to convert a non-numeric string to an integer). To prevent your program
+  from crashing, you can use a **`try-except`** block to catch the error.
+
+
+  The code that might cause an error is placed in the `try` block. The code that
+  handles the error is placed in the `except` block.
+
+
+  **Example:**
+
+  This code prompts for a user's age and handles invalid input.
+
+
+  ```python
+
+  while True:
+      try:
+          age = int(input("How old are you? "))
+      except ValueError:
+          print("Invalid input! Please enter a number.")
+      else:
+          # This code only runs if the 'try' block was successful
+          print(f"You will be {age + 1} years old next year.")
+          break # Exit the loop after successful input
+  ```
+
+
+  In this example:
+
+    * The **`while True`** loop keeps asking for input until a valid response is given.
+    * The **`try`** block attempts to convert the input to an integer.
+    * If a `ValueError` occurs, the program jumps to the **`except ValueError`** block, which prints an error message.
+    * If the conversion is successful, the program proceeds to the **`else`** block, which prints a message and uses a **`break`** statement to exit the loop.
+
+  This combination of a `while` loop, a `try-except` block, and a clear prompt
+  creates a robust and user-friendly way to get input from a user.

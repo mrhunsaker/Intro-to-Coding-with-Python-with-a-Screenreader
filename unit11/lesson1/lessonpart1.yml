@@ -1,10 +1,105 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 9, pages 225-235 (on "Top-Down Design"
-    and "Summary of the Design Process").   
+content: >-
+  * Zelle: Chapter 9, pages 225-235 (on "Top-Down Design" and "Summary of the
+  Design Process").   
 
-  * &#x20;Matthes: Part II: Projects, pages
-    225-226 (overview of project-based learning).
 
+  * Matthes: Part II: Projects, pages 225-226 (overview of project-based
+  learning).
+
+
+  ### **Top-Down Design: A Systematic Approach to Programming**
+
+
+  **Top-down design**, also known as **stepwise refinement**, is a software
+  development strategy that breaks down a complex problem into smaller, more
+  manageable subproblems. This approach starts with a high-level, abstract view
+  of the entire problem and then progressively refines each component until the
+  solution is simple enough to be coded. By focusing on one small piece at a
+  time, you can build large, complicated programs without getting overwhelmed. 
+
+
+  ***
+
+
+  ### **The Design Process**
+
+
+  The top-down design process can be summarized in three key steps:
+
+
+  #### **1. Analyze the Problem**
+
+
+  Before you write any code, you need to fully understand the problem you're
+  trying to solve. This involves identifying the program's **inputs** (the
+  information it needs to work with) and its **outputs** (the results it must
+  produce). You should also consider what the program needs to do to transform
+  the inputs into the desired outputs. This initial analysis helps you define
+  the scope of the project and lay a solid foundation for the rest of your
+  design.
+
+
+  #### **2. Determine the Major Components**
+
+
+  Once you understand the problem, you should think about how to break it down
+  into logical, high-level components. A great way to do this is to write a
+  **high-level algorithm** in plain English. This algorithm should describe the
+  main steps of the program without getting into the details of how each step is
+  implemented. Each of these main steps can then be viewed as a separate
+  function or module. For example, a program for managing a movie theater's
+  ticket sales might have the following major components:
+
+  * `show_greeting()`
+
+  * `get_user_input()`
+
+  * `calculate_cost()`
+
+  * `print_ticket()`
+
+
+  #### **3. Refine Each Component**
+
+
+  This is the "stepwise refinement" part of the process. For each major
+  component you identified, you repeat the design process. You treat each
+  component as a new, smaller problem and refine it in more detail. This might
+  involve creating a more detailed algorithm for that function, or breaking it
+  down into even smaller helper functions. You continue this process until each
+  component is small and simple enough to be easily translated into code.
+
+
+  For instance, the `calculate_cost()` function could be refined to handle
+  different ticket types (adult, child, senior), applying discounts, and adding
+  sales tax. The goal is to reach a level of detail where you can write the code
+  for each function with a clear understanding of its purpose and how it fits
+  into the overall program.
+
+
+  ***
+
+
+  ### **Why Is This Approach Useful?**
+
+
+  Top-down design is a cornerstone of professional software development for
+  several reasons:
+
+
+  * **Reduces Complexity:** It helps manage complexity by allowing you to focus
+  on a single piece of the problem at a time.
+
+  * **Encourages Reusability:** Breaking a problem into functions and classes
+  often reveals opportunities to reuse code. A function written for one part of
+  the program might be useful elsewhere.
+
+  * **Improves Collaboration:** It provides a clear plan that can be easily
+  communicated to a team, as each member can be assigned a specific component to
+  work on.
+
+  * **Simplifies Debugging:** When a program doesn't work, you can test each
+  component in isolation, making it much easier to find the source of the bug.

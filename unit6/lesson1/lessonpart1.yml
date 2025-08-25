@@ -1,10 +1,96 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 2, pages 30-33 (on the input()
-    statement).   
+content: >-
+  * Zelle: Chapter 2, pages 30-33 (on the input() statement).   
 
-  * Matthes: Chapter 7, pages 114-116 (on the input() function and
-    numerical input).
 
+  * Matthes: Chapter 7, pages 114-116 (on the input() function and numerical
+  input).
+
+
+  The `input()` function in Python gets information from a user while a program
+  is running. It pauses the program, waits for the user to type something and
+  press Enter, and returns what they typed as a **string**.
+
+
+  -----
+
+
+  ### **Using `input()` with Prompts**
+
+
+  To make a program user-friendly, you can provide a **prompt**—a message that
+  tells the user what to enter. You pass the prompt message as an argument to
+  the `input()` function.
+
+
+  ```python
+
+  name = input("What is your name? ")
+
+  print(f"Hello, {name}!")
+
+  ```
+
+
+  This code displays the prompt, waits for the user to type a name and press
+  Enter, and then stores the entered text in the `name` variable.
+
+
+  ### **Converting Input for Calculations**
+
+
+  A critical concept to remember is that **`input()` always returns a string**,
+  even if the user types a number. This is a common source of errors because you
+  can't perform mathematical operations on strings.
+
+
+  To use the input as a number, you must explicitly **convert** it to the
+  desired data type. Use the **`int()` function** for whole numbers and the
+  **`float()` function** for numbers with decimal points.
+
+
+  ```python
+
+  # Get a number and convert to an integer for math
+
+  age = int(input("Enter your age: "))
+
+  next_year = age + 1
+
+  print(f"Next year you'll be {next_year} years old.")
+
+  ```
+
+
+  In this example, the user's input (e.g., `"25"`) is converted to the integer
+  `25` before being used in the calculation.
+
+
+  -----
+
+
+  ### **Robust Input Handling**
+
+
+  To make your programs more robust, you should include **error handling** to
+  manage cases where the user enters something that can't be converted to the
+  expected type (e.g., entering "hello" when a number is expected). A
+  **`try-except`** block is a great way to do this.
+
+
+  ```python
+
+  try:
+      num1 = float(input("Enter a number: "))
+      num2 = float(input("Enter another number: "))
+      print(f"The sum is {num1 + num2}")
+  except ValueError:
+      print("Invalid input. Please enter a number.")
+  ```
+
+
+  This code attempts to convert the input to a float, but if a `ValueError`
+  occurs (i.e., the user enters text), the `except` block catches the error and
+  prints a user-friendly message instead of crashing.

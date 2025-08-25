@@ -1,7 +1,116 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * &#x20;Matthes: Chapter 16, pages 329-341 (on
-    "Downloading Data" and "The CSV File Format").
+content: >-
+  * Matthes: Chapter 16, pages 329-341 (on   "Downloading Data" and "The CSV
+  File Format").
 
+
+  ### **The CSV and TSV File Formats**
+
+
+  **CSV** (Comma-Separated Values) and **TSV** (Tab-Separated Values) are
+  simple, plain-text file formats used to store tabular data, like a spreadsheet
+  or a database table. In a CSV file, each record (or row) is on a new line, and
+  the fields within that record are separated by a comma. In a TSV file, a tab
+  character serves as the separator. Both formats are widely used because
+  they're easy for both humans and programs to read and write. They're also
+  universal, making it simple to transfer data between different applications,
+  like Python, Excel, and SQL databases.
+
+
+  -----
+
+
+  ### **Downloading Web Data**
+
+
+  A common task in programming is to download data from the web. Websites often
+  provide data in various formats, with CSV being a popular choice. Python makes
+  it straightforward to download and work with this data. The general process
+  involves using a library like the `requests` module to get the data from a URL
+  and then parsing the content.
+
+
+  -----
+
+
+  ### **Working with CSV Files in Python**
+
+
+  Python's built-in **`csv`** module simplifies working with CSV files. It
+  handles the details of splitting lines by commas and dealing with various
+  formatting quirks, such as fields that contain commas.
+
+
+  The `csv.reader()` object is a key tool for reading data from CSV files. It
+  takes a file object and returns an iterator that produces each row as a list
+  of strings.
+
+
+  **Example 1: Reading a CSV File**
+
+
+  Let's assume you have a file named `weather.csv` with the following content:
+
+
+  ```csv
+
+  Date,MaxTemp,MinTemp
+
+  2024-01-01,10,2
+
+  2024-01-02,12,3
+
+  2024-01-03,11,4
+
+  ```
+
+
+  Here's how you'd read it in Python:
+
+
+  ```python
+
+  import csv
+
+
+  filename = 'weather.csv'
+
+
+  with open(filename) as f:
+      reader = csv.reader(f)
+      header_row = next(reader) # The next() function gets the first row
+      print(f"Header: {header_row}")
+
+      for row in reader:
+          # Each row is a list of strings
+          date, max_temp_str, min_temp_str = row
+          max_temp = int(max_temp_str)
+          min_temp = int(min_temp_str)
+          print(f"On {date}, max was {max_temp} and min was {min_temp}.")
+  ```
+
+
+  **Output:**
+
+
+  ```
+
+  Header: ['Date', 'MaxTemp', 'MinTemp']
+
+  On 2024-01-01, max was 10 and min was 2.
+
+  On 2024-01-02, max was 12 and min was 3.
+
+  On 2024-01-03, max was 11 and min was 4.
+
+  ```
+
+
+  The `csv` module handles the complexities of parsing the file correctly, so
+  you don't have to manually split each line and deal with potential errors.
+
+
+  For TSV files, you simply specify the tab character as the delimiter. For
+  example: `csv.reader(f, delimiter='\t')`.

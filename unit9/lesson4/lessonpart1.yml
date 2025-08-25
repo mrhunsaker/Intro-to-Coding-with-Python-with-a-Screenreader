@@ -1,7 +1,79 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Matthes: Chapter 10, pages 194-195 (on the
-    else and finally blocks).
+content: >-
+  * Matthes: Chapter 10, pages 194-195 (on the  else and finally blocks).
 
+
+  You can add `else` and `finally` blocks to a `try-except` statement to handle
+  code that should run under specific conditions. An **`else` block** runs only
+  if the code in the `try` block succeeds without raising an exception, while a
+  **`finally` block** runs no matter what, whether an exception was raised or
+  not.
+
+
+  -----
+
+
+  ### **The `else` Block** 🟢
+
+
+  The `else` block is a powerful way to organize your code by separating the
+  risky code from the code that depends on it. Code that might cause an error
+  should go in the `try` block, and code that should only run if the `try` block
+  is successful goes in the `else` block. This makes your program's logic
+  clearer and more readable.
+
+
+  ```python
+
+  try:
+      num = int(input("Enter a number: "))
+  except ValueError:
+      print("That's not a number.")
+  else:
+      # This code only runs if the 'try' block succeeds
+      print(f"You entered the number {num}.")
+  ```
+
+
+  In this example, the print statement in the `else` block will only execute if
+  the user successfully enters a number that can be converted to an integer. If
+  a `ValueError` is raised, the `except` block handles it, and the `else` block
+  is skipped entirely.
+
+
+  -----
+
+
+  ### **The `finally` Block** ⚙️
+
+
+  The `finally` block is used for **cleanup actions** that must be executed
+  under all circumstances. Common uses include closing files, releasing network
+  resources, or saving data. The code in the `finally` block will run regardless
+  of whether an exception was raised in the `try` block, whether it was handled
+  by an `except` block, or even if the program is exiting.
+
+
+  ```python
+
+  file_object = None # Initialize outside try block
+
+  try:
+      file_object = open('my_file.txt', 'w')
+      file_object.write("This might cause an error.")
+  except TypeError:
+      print("A type error occurred.")
+  finally:
+      # This block always runs
+      if file_object:
+          file_object.close()
+          print("File closed.")
+  ```
+
+
+  In this example, the `finally` block ensures that the file is closed,
+  preventing a resource leak, even if an error occurs while writing to it. The
+  `finally` block guarantees that certain code will always be executed, which is
+  essential for maintaining the integrity of your program and system resources.

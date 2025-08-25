@@ -1,11 +1,77 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 11, pages 307-309 (on
-    "Non-Sequential Collections", "Dictionary Basics", and "Dictionary
-    Operations").
+content: >-
+  * Zelle: Chapter 11, pages 307-309 (on "Non-Sequential Collections",
+  "Dictionary Basics", and "Dictionary   Operations").
 
-  * Matthes: Chapter 6, pages 91-98 (covering "Dictionaries",
-    accessing, adding, modifying, and removing key-value pairs).
 
+  * Matthes: Chapter 6, pages 91-98 (covering "Dictionaries",   accessing,
+  adding, modifying, and removing key-value pairs).
+
+
+  A **dictionary** is a mutable, non-sequential collection of items stored in
+  **key-value pairs**. Unlike lists, which are indexed by numbers, a dictionary
+  is indexed by its unique keys, which allows for fast and efficient retrieval
+  of values.
+
+
+  -----
+
+
+  ### **Dictionary Basics**
+
+
+  You create a dictionary using curly braces `{}`. Each key is separated from
+  its value by a colon (`:`), and each pair is separated by a comma. The **key**
+  must be a unique, immutable type, such as a string, number, or tuple. The
+  **value** can be of any data type.
+
+
+  ```python
+
+  student = {
+      'name': 'Alice',
+      'age': 20,
+      'major': 'Computer Science'
+  }
+
+  ```
+
+
+  ### **Accessing, Adding, and Modifying Items**
+
+
+  To access a value, you provide its key in square brackets: `student['name']`
+  returns `'Alice'`. A safer way to access a value is with the **`.get()`
+  method**, which allows you to specify a default value to return if the key
+  doesn't exist, preventing a `KeyError`.
+
+
+  Adding a new key-value pair or modifying an existing value is straightforward.
+
+    * **Adding:** `student['gpa'] = 3.8`
+    * **Modifying:** `student['age'] = 21`
+
+  You can also remove a key-value pair using the **`del` statement** or the
+  **`.pop()` method**, which removes the item and returns its value.
+
+
+  ### **Common Operations and Loops**
+
+
+  You can check if a key exists in a dictionary using the **`in` operator**. You
+  can also get a list-like view of all the keys with the **`.keys()` method** or
+  all the values with the **`.values()` method**.
+
+
+  To loop through a dictionary, it's common to iterate over its key-value pairs
+  simultaneously using the **`.items()` method**, which returns a sequence of
+  tuples, each containing a key and its corresponding value.
+
+
+  ```python
+
+  for key, value in student.items():
+      print(f"{key}: {value}")
+  ```

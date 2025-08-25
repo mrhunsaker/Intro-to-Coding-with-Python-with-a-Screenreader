@@ -1,10 +1,88 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 6, pages 137-142 (on "The Function of
-    Functions" and "Functions, Informally").   
+content: >-
+  * Zelle: Chapter 6, pages 137-142 (on "The Function of Functions" and
+  "Functions, Informally").   
 
-  * &#x20;Matthes: Chapter 8, pages 129-130
-    (on "Defining a Function").
 
+  * Matthes: Chapter 8, pages 129-130 (on "Defining a Function").
+
+
+  ### **Python Functions: A Summary**
+
+
+  Functions are named, reusable blocks of code that perform a specific task.
+  They are a core concept in programming because they help you organize code,
+  make it more readable, and avoid repeating the same logic. Think of a function
+  like a specialized tool: you define it once to do a job, and then you can use
+  it whenever you need that job done without having to rebuild the tool from
+  scratch.
+
+
+  -----
+
+
+  ### **Defining a Function**
+
+
+  In Python, you use the **`def`** keyword to **define** (or create) a function.
+  The basic syntax is straightforward:
+
+
+  ```python
+
+  def function_name():
+
+      """This is a docstring describing what the function does."""
+
+      # This is the body of the function
+
+      # It contains the code that runs when the function is called
+
+      print("Hello from inside the function!")
+
+  ```
+
+
+  The function definition starts with **`def`**, followed by the function's name
+  and a set of parentheses `()`. The header line must end with a colon `:`. The
+  code that makes up the function's body must be indented. The name you choose
+  for a function should be descriptive and follow Python's standard naming
+  conventions (lowercase letters and underscores, e.g., `calculate_average`).
+
+
+  \<br\>
+
+
+  -----
+
+
+  ### **Calling a Function**
+
+
+  After a function is defined, you can **call** (or **invoke**) it by using its
+  name followed by parentheses. When you call a function, the program's
+  execution jumps to that function's code, runs it, and then returns to the
+  point where the function was called.
+
+
+  **Example:**
+
+
+  ```python
+
+  def greet():
+
+      print("Welcome to the course!")
+
+
+  # Call the function
+
+  greet()
+
+  ```
+
+
+  When this code runs, the `greet()` function is called, and the output will be
+  "Welcome to the course\!". You can call a function as many times as you want.

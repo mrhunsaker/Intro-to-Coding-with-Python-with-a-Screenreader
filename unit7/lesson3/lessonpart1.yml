@@ -1,10 +1,57 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 6, pages 147-151 (on "Getting Results from a
-    Function" and "Functions That Return Values").   
+content: >-
+  * Zelle: Chapter 6, pages 147-151 (on "Getting Results from a Function" and
+  "Functions That Return Values").   
 
-  * Matthes: Chapter 8, pages
-    137-142 (on "Return Values" and "Returning a Simple Value").
 
+  * Matthes: Chapter 8, pages 137-142 (on "Return Values" and "Returning a
+  Simple Value").
+
+
+  A function can **return** a value using the **`return`** statement. This lets
+  you store the function's output in a variable and use it later in your
+  program, making the function a building block for more complex operations.
+
+
+  -----
+
+
+  ### **The `return` Statement**
+
+
+  When a function executes a `return` statement, it immediately exits and sends
+  the specified value back to the spot where it was called. The returned value
+  can then be assigned to a variable.
+
+
+  ```python
+
+  def add_numbers(num1, num2):
+      """Adds two numbers and returns the result."""
+      total = num1 + num2
+      return total  # The function sends the value of 'total' back
+
+  # The returned value is stored in the 'result' variable
+
+  result = add_numbers(5, 3)
+
+  print(result) # Output: 8
+
+  ```
+
+
+  Without a `return` statement, a function simply completes its tasks and ends.
+  The value of a function call that doesn't return anything is `None`.
+
+
+  ### **Why Return Values?**
+
+
+  Returning values is what makes functions truly useful for computation. A
+  function that only prints a value is a "dead end"—its output can only be seen,
+  not used. A function that returns a value, however, produces a result that can
+  be assigned to a variable, passed as an argument to another function, or used
+  in an expression. This allows you to chain functions together and build more
+  complex logic.

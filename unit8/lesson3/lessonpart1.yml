@@ -1,10 +1,60 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 10, pages 254-256 (on
-    MSDie class and calling methods).   
+content: >-
+  * Zelle: Chapter 10, pages 254-256 (on MSDie class and calling methods).   
 
-  * &#x20;Matthes: Chapter 9, pages 162-166 (on
-    "Working with Attributes and Methods", accessing and modifying attributes).
 
+  * Matthes: Chapter 9, pages 162-166 (on "Working with Attributes and Methods",
+  accessing and modifying attributes).
+
+
+  A **method** is a function that belongs to a class, and an **attribute** is a
+  variable that stores data for an object. You interact with both of them using
+  **dot notation (`.`)** on an object.
+
+
+  -----
+
+
+  ### **Calling Methods**
+
+
+  To call a method, you use the object's name, a dot, and the method's name with
+  parentheses. For instance, in a `Dog` class with a `sit()` method, you would
+  call `my_dog.sit()`. When you do this, Python automatically passes the
+  `my_dog` object to the `self` parameter in the method's definition. This
+  allows the method to access and use the object's attributes, such as its name,
+  from within its code.
+
+
+  ```python
+
+  class Dog:
+      # ... __init__() method is here ...
+      def sit(self):
+          print(f"{self.name} is now sitting.")
+
+  my_dog = Dog('Willie', 6)
+
+  my_dog.sit() # Output: Willie is now sitting.
+
+  ```
+
+
+  The `self` parameter is the bridge that connects a method to the specific
+  instance it was called on, enabling it to access that instance's unique data.
+
+
+  -----
+
+
+  ### **Accessing and Modifying Attributes**
+
+
+  You can also access and modify an object's attributes using dot notation. To
+  **access** an attribute, simply use `object_name.attribute_name`. For example,
+  `my_dog.age` would retrieve the dog's age. To **modify** an attribute, you
+  just assign a new value to it, as in `my_dog.age = 7`. While direct attribute
+  modification is simple, it's often better practice to use a method to change
+  an attribute's value, especially if it requires validation or other actions.

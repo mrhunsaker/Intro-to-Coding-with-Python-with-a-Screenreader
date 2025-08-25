@@ -1,10 +1,80 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 6, pages 151-154 (on
-    "Functions that Modify Parameters").   
+content: >-
+  * Zelle: Chapter 6, pages 151-154 (on "Functions that Modify Parameters").   
 
-  * Matthes: Chapter 8, pages 142-146 (on
-    "Passing a List" and "Modifying a List in a Function").
 
+  * Matthes: Chapter 8, pages 142-146 (on "Passing a List" and "Modifying a List
+  in a Function").
+
+
+  When a list is passed as an argument to a function, the function receives a
+  **reference** to the original list, not a copy. This means any changes made to
+  the list within the function are permanent and affect the original list
+  outside of the function.
+
+
+  -----
+
+
+  ### **Passing a List to a Function**
+
+
+  Because lists are **mutable** (changeable), any method that modifies the list,
+  such as `append()`, `remove()`, or `clear()`, will alter the original list
+  that was passed as the argument.
+
+
+  For example, if you pass a list of users to a function that adds a new user,
+  the original list will be permanently changed.
+
+
+  ```python
+
+  def add_new_user(user_list, new_user):
+      user_list.append(new_user)
+
+  users = ['Alice', 'Bob']
+
+  add_new_user(users, 'Charlie')
+
+
+  print(users) # Output: ['Alice', 'Bob', 'Charlie']
+
+  ```
+
+
+  The change persists because the function and the main program are working with
+  the same list object in the computer's memory.
+
+
+  -----
+
+
+  ### **Preventing Modification of a List**
+
+
+  To prevent a function from modifying a list, you must pass a **copy** of the
+  list rather than a reference to the original. A simple and effective way to do
+  this is by creating a full slice of the list using `[:]`.
+
+
+  ```python
+
+  def print_and_clear(user_list):
+      user_list.clear() # Clears the copy, not the original
+
+  users = ['Alice', 'Bob']
+
+  print_and_clear(users[:]) # Pass a copy using a slice
+
+
+  print(users) # Output: ['Alice', 'Bob']
+
+  ```
+
+
+  In this case, the `print_and_clear()` function receives a new, separate list.
+  The original `users` list remains unchanged, which is a good practice when the
+  integrity of your original data is important.

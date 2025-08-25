@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >+
+content: >-
   - Zelle: Chapter 7, pages 165-173 (introducing "Decision Structures", if
   statements, and "Conditions");
 
@@ -11,4 +11,78 @@ content: >+
   Tests").
 
 
-  	
+  Decision structures allow a program to make choices and follow different paths
+  based on conditions. The core of this is the **`if` statement**, which
+  evaluates a condition as either `True` or `False` and then executes a specific
+  block of code only if the condition is `True`.
+
+
+  -----
+
+
+  ### **The `if` Statement and Indentation**
+
+
+  The fundamental building block of conditional logic is the **`if` statement**.
+  Its basic syntax is `if condition:`, followed by a block of indented code.
+
+
+  ```python
+
+  age = 20
+
+  if age >= 18:
+      print("You are old enough to vote.")
+  ```
+
+
+  If the condition `age >= 18` is `True`, the indented `print()` statement is
+  executed. If the condition is `False`, Python skips the indented block
+  entirely. Python uses **indentation** to define which lines of code belong to
+  the `if` statement.
+
+
+  ### **Extending Decision Logic**
+
+
+  For more complex decision-making, you can extend the basic `if` statement:
+
+    * **`if-else`**: Provides an alternative path for when the condition is `False`.
+
+      ```python
+      if score >= 60:
+          print("You passed.")
+      else:
+          print("You failed.")
+      ```
+
+    * **`if-elif-else`**: Allows you to check multiple, mutually exclusive conditions in sequence. Python checks each `elif` condition only if the previous `if` or `elif` condition was `False`.
+
+      ```python
+      if grade >= 90:
+          print("A")
+      elif grade >= 80:
+          print("B")
+      elif grade >= 70:
+          print("C")
+      else:
+          print("F")
+      ```
+
+  ### **Comparison and Boolean Operators**
+
+
+  **Comparison operators** (`==`, `!=`, `>`, `<`, `>=`, `<=`) are used to create
+  conditions. These operators compare two values and return a `Boolean` result
+  of either `True` or `False`.
+
+
+  **Boolean operators** (`and`, `or`, `not`) are used to combine multiple
+  conditions.
+
+    * **`and`**: `if age > 18 and has_license:` Both conditions must be `True`.
+    * **`or`**: `if day == 'Saturday' or day == 'Sunday':` At least one condition must be `True`.
+    * **`not`**: `if not is_raining:` Reverses the `Boolean` value of a condition.
+
+  By combining these elements, you can create programs that respond
+  intelligently to a wide variety of situations.

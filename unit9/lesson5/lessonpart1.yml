@@ -1,7 +1,102 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Matthes: Chapter 10, pages 200-204 (on "Storing Data"
-    and using the json module for json.dumps() and json.loads()).
+content: >-
+  * Matthes: Chapter 10, pages 200-204 (on "Storing Data"   and using the json
+  module for json.dumps() and json.loads()).
 
+
+  ### **What are JSON Files?**
+
+
+  **JSON** (JavaScript Object Notation) is a lightweight data format for storing
+  and exchanging information. It's a text-based, human-readable format that's
+  widely used for sending data between a server and a web application, and it's
+  also a great way to save simple data structures like lists and dictionaries to
+  a file. The structure of JSON is easy to understand, consisting of key-value
+  pairs, which makes it an excellent choice for data persistence.
+
+
+  ### **Storing Data with the `json` Module**
+
+
+  Python's built-in `json` module allows you to easily work with JSON data. It
+  provides two main functions for converting between Python objects and JSON
+  strings: `json.dumps()` and `json.loads()`.
+
+
+  -----
+
+
+  ### **`json.dumps()` - Writing Data**
+
+
+  The `json.dumps()` function takes a Python object (like a dictionary or a
+  list) and converts it into a JSON formatted string. This process is called
+  **serialization** or "dumping" the data. This string can then be written to a
+  file, effectively saving your data.
+
+
+  **Example: Saving a list of numbers to a file**
+
+
+  ```python
+
+  import json
+
+
+  numbers = [2, 3, 5, 7, 11, 13]
+
+  filename = 'numbers.json'
+
+
+  with open(filename, 'w') as file_object:
+      json.dump(numbers, file_object) 
+      # json.dump() is a shortcut to convert and write in one step.
+
+      
+  # The 'numbers.json' file now contains the JSON string:
+
+  # [2, 3, 5, 7, 11, 13]
+
+  ```
+
+
+  ### **`json.loads()` - Reading Data**
+
+
+  The `json.loads()` function does the opposite: it takes a JSON formatted
+  string and converts it back into a Python object. This process is called
+  **deserialization** or "loading" the data.
+
+
+  **Example: Reading the list from the file**
+
+
+  ```python
+
+  import json
+
+
+  filename = 'numbers.json'
+
+
+  with open(filename) as file_object:
+      numbers = json.load(file_object) 
+      # json.load() is a shortcut to read and convert in one step.
+
+  print(numbers)
+
+  # Output: [2, 3, 5, 7, 11, 13]
+
+  ```
+
+
+  ### **Why Use JSON Files?**
+
+
+  JSON files are incredibly useful for several reasons:
+
+    * **Readability:** The format is plain text and easy for humans to read and understand, which is great for debugging and manual editing.
+    * **Portability:** JSON is a universal format that's not specific to Python. It can be easily read by other programming languages, making it ideal for sharing data across different systems.
+    * **Structured Storage:** Unlike simple text files, JSON files preserve the structure of your data. You can save dictionaries, lists, and nested data, and the `json` module will maintain their structure when you load them back into your program.

@@ -1,7 +1,76 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Matthes: Chapter 8, pages 146-149 (on "Passing
-    an Arbitrary Number of Arguments" and "Using Arbitrary Keyword Arguments").
+content: >-
+  * Matthes: Chapter 8, pages 146-149 (on "Passing an Arbitrary Number of
+  Arguments" and "Using Arbitrary Keyword Arguments").
 
+
+  Functions can accept a flexible number of arguments using special syntax. You
+  use `*args` to collect an arbitrary number of positional arguments into a
+  tuple, and `**kwargs` to collect an arbitrary number of keyword arguments into
+  a dictionary.
+
+
+  -----
+
+
+  ### **Arbitrary Positional Arguments (`*args`)**
+
+
+  Adding a single asterisk (`*`) before a parameter name in a function
+  definition, like `def function_name(*args):`, tells Python to gather all of
+  the remaining positional arguments into a single **tuple**. You can then
+  iterate over this tuple inside the function.  This is useful when you don't
+  know ahead of time how many values a function will receive. For example, a
+  function that makes a pizza can accept any number of toppings.
+
+
+  ```python
+
+  def make_pizza(*toppings):
+      # 'toppings' is a tuple containing all the arguments
+      for topping in toppings:
+          print(f"- {topping}")
+
+  make_pizza('mushrooms', 'extra cheese')
+
+  ```
+
+
+  \<br\>
+
+
+  -----
+
+
+  ### **Arbitrary Keyword Arguments (`**kwargs`)**
+
+
+  A double asterisk (`**`) before a parameter name, such as `def
+  function_name(**kwargs):`, instructs Python to collect all unspecified
+  **keyword arguments** into a new **dictionary**. The keys of the dictionary
+  are the argument names, and the values are their corresponding values. This is
+  great for functions that need to handle an unpredictable number of named
+  arguments.
+
+
+  ```python
+
+  def build_profile(first, last, **user_info):
+      # 'user_info' is a dictionary containing all keyword arguments
+      user_info['first_name'] = first
+      user_info['last_name'] = last
+      return user_info
+
+  user_profile = build_profile('albert', 'einstein', location='princeton',
+  field='physics')
+
+  # Output: {'location': 'princeton', 'field': 'physics', 'first_name':
+  'albert', 'last_name': 'einstein'}
+
+  ```
+
+
+  In this example, `location` and `field` are collected into the `user_info`
+  dictionary.

@@ -1,13 +1,137 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Matthes: Chapter 1, pages 3-14 (for
-    running Python in a terminal);
+content: >-
+  * Matthes: Chapter 1, pages 3-14 (for  running Python in a terminal);
 
-  * Matthes: Chapter 8, pages 149-152 (for importing modules
-    and functions, related to package management);
 
-  * Matthes: Chapter 11, pages 210-211 (for
-    installing external libraries like pytest using pip).
+  * Matthes: Chapter 8, pages 149-152 (for importing modules  and functions,
+  related to package management);
 
+
+  * Matthes: Chapter 11, pages 210-211 (for  installing external libraries like
+  pytest using pip).
+
+
+  ### **Running and Organizing Your Python Code**
+
+
+  To execute and manage your Python programs, you'll need to use a terminal (or
+  command prompt) and understand how to manage code with modules and packages.
+
+
+  -----
+
+
+  ### **Running Python in a Terminal**
+
+
+  The most common way to run a Python script is from your computer's terminal.
+  This method allows you to execute files directly and is essential for running
+  larger applications.
+
+
+  1.  **Navigate to the file's location:** Use the `cd` (change directory)
+  command to move to the folder where your Python file is saved.
+
+  2.  **Execute the file:** Type the command `python` followed by the name of
+  your script.
+
+
+  **Example:**
+
+  If your file is named `hello_world.py` and it's in a folder called
+  `my_project` on your Desktop, you would do the following:
+
+
+  ```
+
+  cd Desktop/my_project
+
+  python hello_world.py
+
+  ```
+
+
+  This command tells your computer to use the Python interpreter to run the code
+  inside `hello_world.py`.
+
+
+  -----
+
+
+  ### **Organizing Code with Modules**
+
+
+  As your projects grow, you should break your code into separate files called
+  **modules**. A module is simply a Python file (`.py`) that contains functions,
+  classes, and variables. This practice improves code organization, readability,
+  and reusability.
+
+
+  To use a function from one module in another file, you use the **`import`**
+  statement.
+
+
+  **Example:**
+
+  If you have a function `greet()` in a file named `greetings.py`, you can use
+  it in your main program like this:
+
+
+  ```python
+
+  # In greetings.py
+
+  def greet(name):
+      print(f"Hello, {name}!")
+
+  # In your main program file
+
+  import greetings
+
+
+  greetings.greet("Alice")
+
+  ```
+
+
+  This approach keeps your code clean and allows you to easily share and reuse
+  functions across different parts of your project.
+
+
+  -----
+
+
+  ### **Installing External Packages with `pip`**
+
+
+  Python's standard library is extensive, but you'll often need to use
+  **external packages** created by other developers. The standard tool for
+  installing these packages is **`pip`**, which stands for "Pip Installs
+  Packages."
+
+
+  1.  **Open your terminal.**
+
+  2.  **Run the `pip install` command:** Type `pip install` followed by the name
+  of the package.
+
+
+  **Example:**
+
+  To install the `pytest` package, a popular tool for unit testing, you would
+  run the following command in your terminal:
+
+
+  ```
+
+  pip install pytest
+
+  ```
+
+
+  Pip downloads the package and its dependencies from the Python Package Index
+  (PyPI) and installs them into your Python environment. You can then use the
+  new package in your code with an `import` statement, just like you would with
+  your own modules.

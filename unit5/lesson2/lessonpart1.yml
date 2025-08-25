@@ -1,7 +1,73 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >
+content: >-
   
   - Matthes: Chapter 3, pages 39-45 (on "Organizing a List" (sort(), sorted())
   and "Printing a List in Reverse Order" (reverse(), len())).
+
+
+  Lists can be organized and ordered using methods that either change the list
+  permanently or return a new sorted list while leaving the original one
+  unchanged.
+
+
+  -----
+
+
+  ## Permanent vs. Temporary Sorting
+
+
+  There are two main ways to sort a list:
+
+
+  ### **1. Permanent Sorting with `.sort()`** The `.sort()` **method**
+  permanently changes the original list in-place. It doesn't return any value.
+  This is useful when you no longer need the original order of the list.
+
+    * **Syntax**: `list_name.sort()`
+    * **Example**:
+      ```python
+      cars = ['bmw', 'audi', 'toyota']
+      cars.sort()
+      print(cars)
+      # Output: ['audi', 'bmw', 'toyota']
+      ```
+    * **Reverse Order**: To sort in descending order, use the `reverse=True` argument: `cars.sort(reverse=True)`.
+
+  ### **2. Temporary Sorting with `sorted()`**
+
+
+  The `sorted()` **function** returns a **new, sorted list** and leaves the
+  original list completely unchanged. You must store the result in a new
+  variable if you want to use it. This is the preferred method when you need to
+  maintain the original order for later use.
+
+    * **Syntax**: `sorted(list_name)`
+    * **Example**:
+      ```python
+      cars = ['bmw', 'audi', 'toyota']
+      sorted_cars = sorted(cars)
+      print(sorted_cars)
+      # Output: ['audi', 'bmw', 'toyota']
+      print(cars)
+      # Output: ['bmw', 'audi', 'toyota']
+      ```
+
+  ## Reversing a List
+
+
+  You can also reverse the order of a list. The `reverse()` method permanently
+  reverses the list's order in-place.
+
+    * **Syntax**: `list_name.reverse()`
+    * **Example**:
+      ```python
+      numbers = [1, 2, 3, 4]
+      numbers.reverse()
+      print(numbers)
+      # Output: [4, 3, 2, 1]
+      ```
+
+  For a temporary reversal, a common and concise technique is to use list
+  slicing with a step of `-1`: `list_name[::-1]`.

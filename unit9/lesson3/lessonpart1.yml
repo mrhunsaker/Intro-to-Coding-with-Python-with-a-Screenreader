@@ -1,10 +1,92 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 7, pages 177-179 (on "Handling
-    Exceptional Cases").   
+content: >-
+  * Zelle: Chapter 7, pages 177-179 (on "Handling  Exceptional Cases").   
 
-  * &#x20;Matthes: Chapter 10, pages 192-199 (on "Exceptions" and
-    try-except blocks).
 
+  * Matthes: Chapter 10, pages 192-199 (on "Exceptions" and  try-except blocks).
+
+
+  To handle errors and prevent a program from crashing, Python uses
+  **exceptions** and a special structure called a **`try-except` block**. An
+  exception is an object that Python creates to manage an error that has
+  occurred during the program's execution.
+
+
+  -----
+
+
+  ### **The `try-except` Block** 🛡️
+
+
+  A `try-except` block tells Python to attempt to run a block of code and to
+  handle any specific errors that might occur. This allows you to write code
+  that can gracefully recover from a problem instead of simply stopping. The
+  general structure is:
+
+
+  1.  **`try` block**: This is the code that you want to test. If the code in
+  this block runs without any errors, the `except` block is skipped.
+
+  2.  **`except` block**: This code runs only if a specific type of error (an
+  exception) occurs in the `try` block.
+
+
+  **Example: Handling a `ValueError`**
+
+
+  ```python
+
+  try:
+      age = int(input("Enter your age: "))
+      print(f"You are {age} years old.")
+  except ValueError:
+      print("Invalid input. Please enter a number.")
+  ```
+
+
+  In this example, the `try` block attempts to convert user input to an integer.
+  If the user enters something that can't be converted (like "hello"), Python
+  raises a `ValueError`. The `except ValueError` block then catches this
+  specific error and runs its code, printing a friendly message to the user.
+  Without this `try-except` block, the program would crash.
+
+
+  -----
+
+
+  ### **Common Exception Types**
+
+
+  Python has many built-in exception types to handle different kinds of errors.
+  Some common ones you'll encounter include:
+
+    * **`ValueError`**: Raised when a function receives an argument of the correct type but an inappropriate value (e.g., trying to convert `"abc"` to an `int`).
+    * **`ZeroDivisionError`**: Raised when you attempt to divide a number by zero.
+    * **`FileNotFoundError`**: Raised when your program tries to open a file that doesn't exist.
+
+  You can also use a generic `except` block to catch any type of exception, but
+  it's often better to specify the exact error type you're trying to handle, as
+  this makes your code more precise.
+
+
+  ### **The `else` Block**
+
+
+  You can also include an **`else` block** in a `try-except` statement. The code
+  in the `else` block runs only if the `try` block executes successfully,
+  without any exceptions being raised. This is a clean way to separate the code
+  that might cause an error from the code that depends on the `try` block
+  succeeding.
+
+
+  ```python
+
+  try:
+      # ... code that might fail ...
+  except ValueError:
+      # ... handle the error ...
+  else:
+      # ... this code runs only on success ...
+  ```

@@ -1,10 +1,119 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 9, pages 236-237 (specifically "Unit
-    Testing").   
+content: >-
+  * Zelle: Chapter 9, pages 236-237 (specifically "Unit  Testing").   
 
-  * Matthes: Chapter 11, pages 209-217 (on "Testing Your Code" and
-    "Testing a Function" with unittest).
 
+  * Matthes: Chapter 11, pages 209-217 (on "Testing Your Code" and  "Testing a
+  Function" with unittest).
+
+
+  ### **What is Unit Testing?**
+
+
+  **Unit testing** is a method of testing software where individual parts of a
+  program, known as **units**, are tested to see if they work as expected. A
+  "unit" is typically the smallest testable part of an application, such as a
+  function or a method. By testing each unit independently, you can isolate
+  problems and ensure that each piece of your code is performing its specific
+  task correctly. This makes debugging much easier and gives you confidence that
+  your program works as a whole.
+
+
+  -----
+
+
+  ### **The `unittest` Module**
+
+
+  Python's built-in **`unittest`** module provides a framework for creating and
+  running unit tests. It allows you to write test cases and group them into test
+  suites. A test case is a collection of individual tests that check for a
+  specific set of behaviors.
+
+
+  To use `unittest`, you structure your code in a specific way:
+
+
+  1.  **Import the `unittest` module.**
+
+  2.  **Create a test class** that inherits from `unittest.TestCase`.
+
+  3.  **Write test methods** within this class. The names of these methods
+  **must start with `test_`**. This is how `unittest` knows which methods to
+  run.
+
+  4.  Use **assertion methods** to check if a test passes or fails.
+  `unittest.TestCase` provides many assertion methods, such as `assertEqual()`,
+  `assertTrue()`, `assertFalse()`, and `assertIn()`.
+
+
+  -----
+
+
+  ### **Testing a Function**
+
+
+  Here's a simple example of how to test a function using `unittest`.
+
+
+  **1. Create the Function to Test:**
+
+
+  Let's say we have a function `get_formatted_name()` that takes a first and
+  last name and returns a neatly formatted full name.
+
+
+  ```python
+
+  def get_formatted_name(first, last):
+      """Generates a neatly formatted full name."""
+      full_name = f"{first} {last}"
+      return full_name.title()
+  ```
+
+
+  **2. Create a Separate Test File:**
+
+
+  It's best practice to put your test code in a separate file, often named
+  `test_your_module.py`.
+
+
+  ```python
+
+  import unittest
+
+  from name_function import get_formatted_name # Import the function to test
+
+
+  class NamesTestCase(unittest.TestCase):
+      """Tests for 'name_function.py'."""
+
+      def test_first_last_name(self):
+          """Do names like 'janis joplin' work correctly?"""
+          formatted_name = get_formatted_name('janis', 'joplin')
+          # Use an assertion to check if the result is as expected
+          self.assertEqual(formatted_name, 'Janis Joplin')
+
+  # This is a standard entry point to run the tests
+
+  if __name__ == '__main__':
+      unittest.main()
+  ```
+
+
+  **3. Running the Tests:**
+
+
+  To run the tests, you simply execute the test file from your terminal:
+
+
+  `python test_your_module.py`
+
+
+  If the test passes, `unittest` will show a report confirming that the test ran
+  successfully. If it fails, it will provide a detailed traceback, showing where
+  the failure occurred and what the output was versus what was expected. This
+  makes it easy to pinpoint and fix bugs.

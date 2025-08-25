@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >+
+content: >
   * Matthes: Chapter 1, pages 3-14 (for setting up and running your first
   program, including Python installation steps);
 
@@ -9,3 +9,71 @@ content: >+
   - Matthes: Appendix A, pages 463-468 (for installation and troubleshooting,
   including VS Code setup ).
 
+
+  ### **Getting Started with Python**
+
+
+  To begin programming in Python, you need to set up a suitable environment on
+  your computer. This involves two main steps: installing Python and setting up
+  a code editor.
+
+
+  -----
+
+
+  ### **1. Installing Python**
+
+
+  Python is not always installed on a computer by default. You can download the
+  latest version from the official Python website. The installation process is
+  straightforward, but it's crucial to check the box that says "Add Python to
+  PATH" during installation.  Adding Python to your PATH environment variable
+  allows you to run Python from your terminal or command prompt from any
+  location.
+
+
+  Once installed, you can verify it by opening your terminal (or Command Prompt
+  on Windows) and typing:
+
+
+  ```
+
+  python --version
+
+  ```
+
+
+  If the installation was successful, this command will print the version number
+  of Python.
+
+
+  -----
+
+
+  ### **2. Setting up a Code Editor (VS Code)**
+
+
+  While you can write Python code in a simple text editor, a dedicated **code
+  editor** like Visual Studio Code (VS Code) provides a much better experience.
+  VS Code offers features like syntax highlighting, code completion, and a
+  built-in terminal that streamline the coding process.
+
+
+  To set up VS Code for Python:
+
+
+  1.  **Install VS Code:** Download and install VS Code from the official
+  website.
+
+  2.  **Install the Python Extension:** Open VS Code, go to the Extensions view
+  (by clicking the square icon on the side), and search for "Python." Install
+  the official extension from Microsoft. This extension provides features that
+  make coding in Python much easier.
+
+  3.  **Create and Run Your First Program:**
+        * Create a new file and save it with a `.py` extension (e.g., `hello_world.py`).
+        * Write a simple program, such as `print("Hello, World!")`.
+        * To run the code, you can use the built-in terminal in VS Code (Terminal \> New Terminal) and type `python hello_world.py`. Alternatively, you can click the "Run Python File" button in the top-right corner of the editor.
+
+  This process ensures you have a reliable and efficient environment to write
+  and execute your Python code.

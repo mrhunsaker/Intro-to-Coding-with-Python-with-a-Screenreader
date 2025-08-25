@@ -1,10 +1,94 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 5, pages 125-127 (on "File Processing"
-    and "Simple File Processing").   
+content: >-
+  * Zelle: Chapter 5, pages 125-127 (on "File Processing"  and "Simple File
+  Processing").   
 
-  * Matthes: Chapter 10, pages 184-189 (on
-    "Reading from a File" and working with file contents).
 
+  * Matthes: Chapter 10, pages 184-189 (on  "Reading from a File" and working
+  with file contents).
+
+
+  In Python, you interact with files using a process called **file processing**.
+  This involves three basic steps: opening a file, working with its contents,
+  and closing it.
+
+
+  -----
+
+
+  ## **Reading from a File** 📖
+
+
+  ### **Step 1: Opening a File**
+
+
+  You open a file using the `open()` function, which requires the file's name as
+  an argument. The `open()` function returns a file object, which you use to
+  read from or write to the file.
+
+
+  ```python
+
+  file_object = open('my_file.txt', 'r')
+
+  ```
+
+
+  The second argument, `'r'`, specifies that you want to open the file in **read
+  mode**. Other common modes include `'w'` for write mode and `'a'` for append
+  mode.
+
+
+  ### **Step 2: Reading from the File**
+
+
+  Once a file is open, you can read its entire content at once using the
+  **`.read()`** method. The content is returned as one long string.
+
+
+  Alternatively, you can read the file line by line, which is useful for
+  processing structured data. You can achieve this by iterating over the file
+  object directly, as a file object is an **iterable**.
+
+
+  ```python
+
+  with open('my_file.txt', 'r') as file_object:
+      for line in file_object:
+          print(line.rstrip())
+  ```
+
+
+  The **`with` statement** is the recommended way to handle files. It
+  automatically closes the file for you, even if an error occurs, preventing
+  data corruption and resource leaks. The `.rstrip()` method removes any extra
+  whitespace from the right side of the string, including the newline character
+  that's at the end of each line in a file.
+
+
+  ### **Step 3: Closing the File**
+
+
+  After you're done with a file, you should close it using the **`.close()`**
+  method. This releases the system resources the file was using. As mentioned,
+  if you use the `with` statement, Python handles this step for you
+  automatically.
+
+
+  -----
+
+
+  ## **File Paths**
+
+
+  When a program runs, it looks for files in its **current directory**. If you
+  want to access a file in a different location, you must provide a **file
+  path**.
+
+    * **Absolute path**: A full path from the root directory of your computer (e.g., `C:\Users\YourName\Documents\file.txt`).
+    * **Relative path**: A path relative to the program's current directory (e.g., `data\file.txt` if the file is in a `data` folder inside the current directory).
+
+  Providing a relative path is generally better practice because it makes your
+  code more portable to different systems.

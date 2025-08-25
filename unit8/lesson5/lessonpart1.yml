@@ -1,13 +1,83 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 10, pages 262-263 (on "Encapsulating
-    Useful Abstractions") 
+content: >-
+  * Zelle: Chapter 10, pages 262-263 (on "Encapsulating  Useful Abstractions") 
 
-  * Zelle: Chapter 11, pages 296-299 (on "Designing with Lists and
-    Classes" for composition example).   
 
-  * Matthes: Chapter 9, pages 170-172
-    (specifically "Instances as Attributes").
+  * Zelle: Chapter 11, pages 296-299 (on "Designing with Lists and  Classes" for
+  composition example).   
 
+
+  * Matthes: Chapter 9, pages 170-172  (specifically "Instances as Attributes").
+
+
+  Encapsulation, as described by Zelle, is a key concept in object-oriented
+  programming where an object's **data (attributes)** and the **methods** that
+  operate on that data are bundled together into a single unit. It's about
+  hiding an object's internal workings from the outside world, making the object
+  a "black box" that can be used without needing to know how it's
+  implemented.  This allows for cleaner, more organized code and prevents
+  external code from accidentally corrupting an object's data.
+
+
+  -----
+
+
+  ### **Composition: The "Has-A" Relationship**
+
+
+  Composition is a powerful design pattern that uses encapsulation to build
+  complex objects. Instead of inheriting from another class, a class **contains
+  an instance of another class** as one of its attributes. This creates a
+  "has-a" relationship, where a new, complex class is "composed" of other,
+  simpler objects.
+
+
+  For example, a `Car` class doesn't inherit from an `Engine` class; instead, a
+  `Car` object **has an** `Engine` object as a component. Similarly, a `Game`
+  class might **have a** `Board` object and **have a** `Player` object. This
+  approach models real-world relationships accurately and helps break down
+  complex problems into smaller, more manageable pieces.
+
+
+  -----
+
+
+  ### **Implementing Composition**
+
+
+  To implement composition, you create an instance of one class and assign it as
+  an attribute to another class, typically within the new class's `__init__()`
+  method.
+
+
+  ```python
+
+  class Engine:
+      def __init__(self, horsepower):
+          self.horsepower = horsepower
+
+  class Car:
+      def __init__(self, color, engine_power):
+          self.color = color
+          # Composition in action: a Car object has an Engine object
+          self.engine = Engine(engine_power)
+
+  # Create a Car object
+
+  my_car = Car('red', 300)
+
+
+  # Access the composed object's attribute
+
+  print(f"My car has a {my_car.engine.horsepower} hp engine.")
+
+  ```
+
+
+  This example shows how the `Car` class is composed of an `Engine` instance.
+  This design is preferred over inheritance when a simple "is-a" relationship
+  (e.g., a `Car` **is a** `Vehicle`) doesn't accurately describe the connection
+  between the objects. Composition creates more flexible, modular code that is
+  easier to maintain and extend.

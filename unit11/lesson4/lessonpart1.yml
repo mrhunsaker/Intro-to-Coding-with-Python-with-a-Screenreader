@@ -1,17 +1,87 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 11, pages 301-306 (on "Case
-    Study: Python Calculator" as an example of designing an application as an
-    object). &#x20;
+content: >-
+  * Zelle: Chapter 11, pages 301-306 (on "Case Study: Python Calculator" as an
+  example of designing an application as an  object).
 
-  *  Matthes: Chapter 7, pages 113-128 (for interactive programs with
-    loops and user input)
 
-  * Matthes: Chapter 8, pages 129-154 (for defining and using
-    functions for modularity)
+  *  Matthes: Chapter 7, pages 113-128 (for interactive programs with  loops and
+  user input)
 
-  * Matthes: Chapter 10, pages 183-206 (for file I/O and
-    exception handling for persistence).
 
+  * Matthes: Chapter 8, pages 129-154 (for defining and using  functions for
+  modularity)
+
+
+  * Matthes: Chapter 10, pages 183-206 (for file I/O and  exception handling for
+  persistence).
+
+
+  ### **Designing a Python Application as an Object**
+
+
+  Designing an application as an object is a powerful way to organize code,
+  especially for interactive programs that need to maintain a state. The core
+  idea is to encapsulate all the necessary data and functionality into a single
+  class. This approach promotes modularity, makes the code easier to maintain,
+  and separates different parts of the program into logical components.
+
+
+  ***
+
+
+  ### **Core Principles**
+
+
+  * **Encapsulation**: The program's state and behavior are bundled together
+  within a single class. For example, a calculator object would hold its current
+  value (state) and have methods for operations like `add()`, `subtract()`, and
+  `clear()` (behavior). This prevents outside code from directly manipulating
+  the object's data in unpredictable ways.
+
+  * **Modularity**: Each function or method within the object has a single,
+  well-defined purpose. This follows the principle of **top-down design**, where
+  a complex problem is broken down into smaller, manageable pieces. A
+  calculator's `calculate()` method might call a separate function to parse the
+  user's input, which in turn calls another function to perform the arithmetic.
+
+  * **Persistence**: For applications that need to save and load data, the
+  object can include methods for file I/O. Using modules like `json` allows you
+  to easily save the object's state to a file, and then load it back later,
+  allowing the program to pick up where it left off. You should also use
+  **exception handling** (`try-except` blocks) to ensure the program doesn't
+  crash if a file is not found or if the data is corrupt.
+
+
+  ***
+
+
+  ### **Interactive Program Structure**
+
+
+  An interactive program built as an object typically follows this structure:
+
+
+  1.  **Define the Class**: Create a class (e.g., `CalculatorApp`) that will
+  represent the application. The `__init__()` method will initialize the
+  object's state, such as setting an initial value or loading previous data from
+  a file.
+
+  2.  **Define Methods**: Add methods to the class for each action the
+  application can perform, such as getting user input, performing calculations,
+  and displaying results.
+
+  3.  **Use a Loop for Interaction**: The main part of the program is a **loop**
+  (often a `while True` loop with a **flag** or `break` statement) that
+  continuously prompts the user for input and calls the appropriate methods on
+  the application object.
+
+  4.  **Handle User Input**: Within the loop, the program takes user input and,
+  using `if/elif/else` statements, directs the program's flow based on what the
+  user entered. This is where the application's interactive nature is managed.
+
+  5.  **Manage Persistence**: When the user quits the application, a method can
+  be called to save the current state to a file. A separate method can be used
+  to load this state upon startup. This makes the application's data persistent
+  across multiple sessions. 

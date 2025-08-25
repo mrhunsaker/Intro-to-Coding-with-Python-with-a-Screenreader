@@ -1,10 +1,62 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 8, pages 196-197 (specifically
-    "Infinite Loop").   
+content: >-
+  * Zelle: Chapter 8, pages 196-197 (specifically "Infinite Loop").   
 
-  * Matthes: Chapter 7, page 123 (on "Avoiding Infinite
-    Loops").
 
+  * Matthes: Chapter 7, page 123 (on "Avoiding Infinite Loops").
+
+
+  An **infinite loop** is a loop that never ends because its condition always
+  remains `True`. While they can be used intentionally with a **`break`**
+  condition, they're often the result of programming errors.
+
+
+  ***
+
+
+  ### **Causes of Unintentional Infinite Loops**
+
+
+  An accidental infinite loop usually stems from a logic error that prevents the
+  loop's condition from ever becoming `False`. The three main causes are:
+
+
+  1.  **Forgetting to update the loop variable:** The variable used in the
+  condition never changes, so the condition remains true indefinitely.
+
+  2.  **Updating the variable in the wrong direction:** The variable is modified
+  in a way that moves it away from the terminating condition (e.g., subtracting
+  from a counter when the condition is `x > 0`).
+
+  3.  **Using an incorrect logical condition:** The test itself is flawed and
+  can never be satisfied (e.g., `while x != 5` when `x` only ever increments by
+  2, skipping 5).
+
+
+  ### **Preventing Infinite Loops** 🛡️
+
+
+  To prevent an unintentional infinite loop, you must ensure the loop's
+  condition will eventually evaluate to `False`. The key strategies are:
+
+
+  * **Always update loop variables:** Make sure any variable used in the
+  condition changes with each iteration.
+
+  * **Double-check logic:** Before writing the loop, mentally trace how the
+  variables will change and whether the condition will eventually fail.
+
+  * **Use safeguards:** For loops that depend on unpredictable conditions like
+  user input, add a `break` statement to provide a clear exit path. 
+
+
+  ### **Intentional Infinite Loops** 🔄
+
+
+  In some cases, an infinite loop is a deliberate choice, particularly in
+  programs that need to run continuously, such as a server or a game that waits
+  for user input. In these cases, the loop is paired with a specific **`break`**
+  statement that allows the program to exit gracefully when a certain event
+  occurs.

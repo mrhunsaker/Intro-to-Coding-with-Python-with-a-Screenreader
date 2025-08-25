@@ -5,237 +5,59 @@ content: >-
   * Zelle: Chapter 2, pages 24-26 (on "Names" and "Expressions").
 
 
-  # Python Names and Expressions - Instructional Summary
+  **Names** are labels for values in memory, and **expressions** are
+  combinations of those names and values that can be evaluated to produce a
+  result. This distinction is fundamental to how Python works.
 
-  *Based on Zelle Chapter 2 (pages 24-26)*
 
+  ***
 
-  ## Core Concepts to Understand
 
+  ## Names as Memory Labels
 
-  ### Names as Memory Labels
+  A name (or variable) is a label that refers to an object stored in the
+  computer's memory. The assignment operator, `=`, creates a connection between
+  a name and a value. For example, in `x = 5`, the name `x` is bound to the
+  value `5`. Python uses **dynamic binding**, which means a name can be
+  reassigned to a different value or even a different type of value during a
+  program's execution.
 
-  - **Conceptual foundation**: Names (variables) are labels that refer to
-  objects stored in computer memory
 
-  - **Assignment semantics**: The assignment operator `=` creates a connection
-  between a name and a value
+  * **Assignment:** `x = 5` creates a name `x` that points to the integer `5`.
 
-  - **Dynamic binding**: Names can be reassigned to different values and
-  different types during program execution
+  * **Reassignment:** `x = "hello"` reassigns the name `x` to point to the
+  string `"hello"`.
 
-  - **Memory abstraction**: Python handles the complex details of memory
-  management automatically
 
-  - **Namespace concept**: Names exist within scopes that determine where they
-  can be accessed
+  ---
 
 
-  ### Understanding Expressions
+  ## Understanding Expressions
 
-  - **Definition**: An expression is any combination of values, names, and
-  operators that can be evaluated to produce a result
+  An **expression** is any combination of values, names, and operators that
+  Python can **evaluate** to produce a single result. Expressions are the
+  "calculators" of a program. They are computed immediately, and they do not
+  change the state of the program themselves.
 
-  - **Evaluation process**: Python follows specific rules to calculate the final
-  value of an expression
 
-  - **Compositional nature**: Simple expressions can be combined to create more
-  complex expressions
+  * **Literal Expressions:** A direct value, like `42`, `"Python"`, or `True`.
 
-  - **Side effect distinction**: Expressions produce values without changing
-  program state
+  * **Arithmetic Expressions:** Combine numbers with operators like `+`, `-`,
+  `*`, `/`. Python follows the standard order of operations (**PEMDAS**). For
+  example, `10 + 5 * 2` evaluates to `20`, because multiplication happens before
+  addition.
 
-  - **Context dependency**: The same expression may evaluate differently
-  depending on current variable values
+  * **String Expressions:** Combine strings using operators like `+` for
+  concatenation, such as `"Hello, " + name + "!"`.
 
+  * **Boolean Expressions:** Use comparison operators (`<`, `>`) or logical
+  operators (`and`, `or`, `not`) to produce a `True` or `False` result.
 
-  ### Types of Expressions Students Encounter
 
-  - **Literal expressions**: Direct values like `42`, `"hello"`, `3.14`
+  ### The Key Distinction
 
-  - **Name expressions**: Variable references that evaluate to their current
-  values
-
-  - **Arithmetic expressions**: Mathematical combinations using `+`, `-`, `*`,
-  `/`, `**`, `%`
-
-  - **String expressions**: Text operations including concatenation and
-  formatting
-
-  - **Boolean expressions**: Comparisons and logical operations that produce
-  True/False results
-
-
-  ## Key Teaching Points
-
-
-  ### Assignment vs Expression Evaluation
-
-  - **Assignment creates names**: `x = 5` establishes that `x` refers to the
-  value 5
-
-  - **Expressions use names**: `y = x + 3` evaluates the expression `x + 3`
-  using x's current value
-
-  - **Right-side evaluation first**: In assignments, the right side is fully
-  evaluated before assignment occurs
-
-  - **Names must exist before use**: Cannot reference a name that hasn't been
-  assigned a value
-
-
-  ### Expression Evaluation Rules
-
-  - **Operator precedence**: Mathematical order of operations applies (`*`
-  before `+`, etc.)
-
-  - **Associativity**: Operations of equal precedence evaluate left to right
-  (with exceptions)
-
-  - **Parentheses override**: Use parentheses to force specific evaluation order
-
-  - **Type considerations**: How different data types interact in expressions
-
-  - **Immediate evaluation**: Expressions are computed as soon as Python
-  encounters them
-
-
-  ### Practical Expression Examples
-
-  ```python
-
-  # Simple arithmetic expressions
-
-  result = 10 + 5 * 2        # Evaluates to 20, not 30
-
-  average = (a + b + c) / 3  # Parentheses ensure addition happens first
-
-
-  # String expressions
-
-  full_name = first + " " + last
-
-  greeting = "Hello, " + name + "!"
-
-
-  # Mixed expressions requiring careful consideration
-
-  score_display = "Score: " + str(points)
-
-  ```
-
-
-  ## Common Student Challenges
-
-
-  ### Conceptual Difficulties
-
-  - **Assignment direction**: Understanding that `x = y + 1` doesn't make x and
-  y permanently related
-
-  - **Expression evaluation timing**: When expressions are calculated vs when
-  assignments occur
-
-  - **Name resolution**: How Python determines what value a name refers to
-
-  - **Expression vs statement**: Distinguishing between things that produce
-  values vs things that perform actions
-
-
-  ### Syntax and Logic Errors
-
-  - **Undefined names**: Using variables before assigning them values
-
-  - **Operator precedence mistakes**: Misunderstanding order of operations in
-  complex expressions
-
-  - **Type mixing errors**: Attempting operations between incompatible types
-
-  - **Assignment vs comparison**: Confusing `=` (assignment) with `==`
-  (comparison)
-
-
-  ### Debugging Expression Problems
-
-  - **Trace evaluation steps**: Work through complex expressions step by step
-
-  - **Check variable values**: Use print statements to verify name contents
-
-  - **Simplify expressions**: Break complex expressions into smaller parts
-
-  - **Verify operator precedence**: Add parentheses to clarify intended order
-
-
-  ## Building Programming Intuition
-
-
-  ### Mental Models for Students
-
-  - **Names as sticky notes**: Variables are labels attached to values in memory
-
-  - **Expression as recipes**: Combinations of ingredients (values) and
-  operations that produce results
-
-  - **Evaluation as substitution**: Replace names with their values to
-  understand expression results
-
-  - **Assignment as labeling**: Putting a name tag on a computed result
-
-
-  ### Progressive Complexity
-
-  - **Start with simple literals**: `5`, `"hello"`, `True`
-
-  - **Add single variables**: `x`, `name`, `count`
-
-  - **Combine with operations**: `x + 5`, `name + "!"`, `not flag`
-
-  - **Build complex expressions**: `(a * b + c) / (d - e)`
-
-  - **Mix data types appropriately**: `"Result: " + str(calculation)`
-
-
-  ### Connection to Problem Solving
-
-  - **Expressions model calculations**: Real-world math becomes programming
-  expressions
-
-  - **Names store intermediate results**: Break complex problems into steps
-
-  - **Reusable computations**: Store expression results for later use
-
-  - **Building toward functions**: Understanding expressions prepares for
-  function parameters and returns
-
-
-  ## Assessment Strategies
-
-
-  ### Checking Understanding
-
-  - **Predict evaluation**: Given an expression and variable values, what's the
-  result?
-
-  - **Trace execution**: Step through assignment and expression evaluation line
-  by line
-
-  - **Error identification**: Find problems in expression syntax or logic
-
-  - **Expression construction**: Write expressions to solve specific
-  computational problems
-
-
-  ### Common Assessment Questions
-
-  - "What value will variable x have after these statements execute?"
-
-  - "Write an expression to calculate the area of a circle given radius r"
-
-  - "Why does this expression produce a TypeError?"
-
-  - "Add parentheses to make this expression evaluate correctly"
-
-
-  This foundation in names and expressions is essential for all subsequent
-  programming concepts, as virtually every program involves storing values in
-  variables and computing new values through expressions.
+  A common conceptual challenge is understanding the difference between
+  assignment and expression evaluation. In an assignment like `y = x + 3`, the
+  expression `x + 3` is **evaluated first**. Python looks up the value of `x`,
+  adds `3` to it, and then the resulting value is assigned to the name `y`. You
+  can't use a name in an expression before it has been assigned a value.

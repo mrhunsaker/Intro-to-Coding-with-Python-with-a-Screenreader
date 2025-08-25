@@ -1,9 +1,79 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
+content: >-
   *  Zelle: Chapter 12, pages 351-352 (specifically "Inheritance").   
 
-  * Matthes: Chapter 9, pages 167-170 (on "Inheritance", __init__() for child
-    classes, and overriding methods).
 
+  * Matthes: Chapter 9, pages 167-170 (on "Inheritance", __init__() for
+  child  classes, and overriding methods).
+
+
+  Inheritance allows a new **child class** (or subclass) to take on the
+  attributes and methods of an existing **parent class** (or superclass), which
+  promotes code reuse. You create a child class by including the parent class's
+  name in parentheses during its definition.
+
+
+  -----
+
+
+  ### **Creating and Initializing Child Classes**
+
+
+  A child class automatically inherits all of the parent class's attributes and
+  methods. To add new attributes or customize the initialization, a child class
+  can have its own **`__init__()`** method. When this method is defined, it must
+  call the parent's `__init__()` method to ensure the parent's attributes are
+  properly initialized. You do this using the **`super()`** function, which
+  gives you access to the parent class's methods.
+
+
+  ```python
+
+  class Vehicle:
+      def __init__(self, color):
+          self.color = color
+
+  class Car(Vehicle):
+      def __init__(self, color, num_doors):
+          super().__init__(color) # Calls the parent's __init__()
+          self.num_doors = num_doors
+  ```
+
+
+  \<br\>
+
+
+  -----
+
+
+  ### **Overriding Methods**
+
+
+  When a method in a parent class isn't suitable for a child class, you can
+  **override** it by creating a new method with the same name in the child
+  class. Python will then use the child class's method instead of the parent's
+  when the method is called on an instance of the child class.
+
+
+  ```python
+
+  class Vehicle:
+      def drive(self):
+          print("The vehicle is moving.")
+
+  class Car(Vehicle):
+      def drive(self):
+          print("The car is driving on the road.")
+
+  my_car = Car()
+
+  my_car.drive() # Output: The car is driving on the road.
+
+  ```
+
+
+  When `my_car.drive()` is called, Python finds and runs the `drive()` method in
+  the `Car` class, effectively replacing the one it inherited from the `Vehicle`
+  class.

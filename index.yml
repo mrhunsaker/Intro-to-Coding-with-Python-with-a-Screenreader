@@ -284,23 +284,11 @@ files:
 
       \  main_root.mainloop()\r\n"
   - path: course1/app_skeleton.py
-    content: "```python\r
-
-      \r
-
-      import json\r
-
-      \r
+    content: "import json\r
 
       from pathlib import Path\r
 
-      \r
-
-      \r
-
       from nicegui import ui, app\r
-
-      \r
 
       \r
 

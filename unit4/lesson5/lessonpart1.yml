@@ -1,11 +1,79 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 5, pages 99-102 (on "The String Data
-    Type" and "Simple String Processing", including len()); pages 111-115 (on
-    "String Methods").
+content: >-
+  * Zelle: Chapter 5, pages 99-102 (on "The String Data Type" and "Simple String
+  Processing", including len()); pages 111-115 (on "String Methods").
 
-  * Matthes: Chapter 2, pages 19-25 (on "Strings", string
-    methods like lower() and upper(), and string formatting).
 
+  * Matthes: Chapter 2, pages 19-25 (on "Strings", string  methods like lower()
+  and upper(), and string formatting).
+
+
+  A **string** is an ordered sequence of characters. It is an **immutable** data
+  type, which means once created, its contents cannot be changed. Any operation
+  on a string, such as a method call or concatenation, will return a **new
+  string** with the modified content.
+
+
+  ---
+
+
+  ### **String Creation and Basic Operations**
+
+
+  Strings can be created using single quotes (`'hello'`), double quotes
+  (`"world"`), or triple quotes (`"""a block of text"""`). Basic operations
+  include:
+
+
+  * **Concatenation (`+`)**: Joins two or more strings together. `greeting =
+  "Hello" + " " + "there"`
+
+  * **Repetition (`*`)**: Repeats a string a specified number of times. `dashes
+  = "-" * 10`
+
+  * **Indexing**: Access individual characters by their position, starting from
+  **index 0**. `message[0]` returns the first character.
+
+  * **Slicing**: Extract a portion of a string. `message[0:5]` returns the first
+  five characters.
+
+
+  ### **Common String Methods**
+
+
+  Python provides a variety of built-in **string methods** for common tasks.
+  Since strings are immutable, these methods do not change the original string
+  but instead return a new one.
+
+
+  * **Case Conversion**: `.lower()`, `.upper()`, and `.title()` are used to
+  change the capitalization of a string.
+
+  * **Whitespace Handling**: `.strip()` removes leading and trailing whitespace.
+
+  * **Searching**: `.find()` returns the starting index of a substring, and the
+  `in` operator checks for the presence of a substring.
+
+  * **Splitting**: `.split()` divides a string into a **list of substrings**
+  based on a delimiter (like a space).
+
+
+  ### **Formatted Strings**
+
+
+  **F-strings** (formatted string literals) are the modern and most common way
+  to create strings that contain variable values. They are prefixed with an `f`,
+  and variables are placed inside curly braces `{}`.
+
+
+  * **Example**: `name = "Alice"` and `age = 30`
+      `formatted = f"My name is {name} and I am {age} years old."`
+  * **Why F-strings?**: They are more readable and efficient than older methods
+  like concatenation or the `.format()` method.
+
+
+  Understanding strings as immutable sequences and mastering their built-in
+  methods is crucial for handling text, validating user input, and formatting
+  program output effectively.

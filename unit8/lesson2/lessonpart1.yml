@@ -1,10 +1,67 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 10, pages 248-254 (for example
-    class definitions like MSDie).   
+content: >-
+  * Zelle: Chapter 10, pages 248-254 (for example class definitions like
+  MSDie).   
 
-  * Matthes: Chapter 9, pages 158-162 (on
-    "Creating a Dog Class", the __init__() method, and creating instances).
 
+  * Matthes: Chapter 9, pages 158-162 (on "Creating a Dog Class", the __init__()
+  method, and creating instances).
+
+
+  You define a class using the **`class`** keyword. The class's structure and
+  attributes are established by the special **`__init__()`** method, which runs
+  automatically whenever you create a new instance of the class.
+
+
+  -----
+
+
+  ### **The `__init__()` Method**
+
+
+  The `__init__()` method acts as the class's constructor. It takes at least one
+  parameter, **`self`**, which is a reference to the newly created instance. Any
+  other parameters in `__init__()` are used to set the instance's initial
+  attributes. For example, in a `Dog` class, `__init__(self, name, age)` would
+  set the `name` and `age` for each new dog object. The line `self.name = name`
+  assigns the value of the `name` parameter to an attribute of the same name on
+  the instance.
+
+
+  ```python
+
+  class Dog:
+      def __init__(self, name, age):
+          self.name = name
+          self.age = age
+  ```
+
+
+  ### **Creating an Instance**
+
+
+  To create an instance (an object) from a class, you call the class name as if
+  it were a function. Python handles the rest, automatically calling the
+  `__init__()` method and passing the arguments you provide.
+
+
+  ```python
+
+  # Create an instance named 'my_dog'
+
+  my_dog = Dog('Willie', 6)
+
+
+  # Access the instance's attributes
+
+  print(f"My dog's name is {my_dog.name}.") # Output: My dog's name is Willie.
+
+  ```
+
+
+  Each instance is a unique object with its own, separate set of attributes. For
+  example, `my_dog` and `your_dog` would be two distinct objects with their own
+  names and ages, even though they were created from the same `Dog` class
+  blueprint.

@@ -1,7 +1,54 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >
+content: >-
   
   - Zelle: Chapter 3, pages 49-51 (introducing "The Python math library" and
   "Some math library functions").
+
+
+  The **`math` module** is Python's standard library for performing advanced
+  mathematical operations. It provides a collection of pre-written functions and
+  constants that go beyond basic arithmetic operators like `+` and `-`, saving
+  you from having to write complex mathematical algorithms from scratch.
+
+
+  ---
+
+
+  ### **Using the `math` Module**
+
+
+  To use any function from the `math` module, you must first **import** it at
+  the top of your program using the statement `import math`.
+
+
+  Once imported, you access functions and constants using **dot notation**,
+  which prevents naming conflicts with other functions in your program. For
+  example, to find the square root of a number, you would call `math.sqrt()`
+  instead of just `sqrt()`.
+
+
+  * **Syntax:** `import math`
+      `result = math.sqrt(25)`
+  * **Constants:** The module also includes important mathematical constants
+  like `math.pi` and `math.e`.
+
+
+  ### **Key Functions and Concepts**
+
+
+  * **Square Root:** `math.sqrt(x)` returns the square root of a number.
+      * Example: `math.sqrt(16)` returns `4.0`.
+  * **Rounding:** The `math` module offers more precise rounding than the
+  built-in `round()` function.
+      * `math.ceil(x)`: Returns the smallest integer greater than or equal to `x` (rounds up).
+      * `math.floor(x)`: Returns the largest integer less than or equal to `x` (rounds down).
+  * **Trigonometry:** The `math` module includes functions for sine, cosine, and
+  tangent (`math.sin()`, `math.cos()`, `math.tan()`).
+      * **Crucial Concept**: All trigonometric functions in the `math` module expect angles in **radians**, not degrees. If your input is in degrees, you must first convert it using `math.radians()`.
+      * Example: `math.sin(math.radians(90))` correctly returns `1.0`.
+
+  Using the `math` library is a great way to learn about the power of Python's
+  standard library and how to extend a program's functionality by importing
+  modules.

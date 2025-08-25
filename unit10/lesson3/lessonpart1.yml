@@ -1,11 +1,73 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >+
-  * Zelle: Chapter 9, pages 223-225 (on "Pseudo
-    Random Numbers").   
+content: >-
+  * Zelle: Chapter 9, pages 223-225 (on "Pseudo  Random Numbers").   
 
-  * &#x20;Matthes: Chapter 15, pages 312-314, 320-322 (on generating
-    random data, e.g., random walks and dice rolls, focusing on the random module
-    rather than visualization).
 
+  * Matthes: Chapter 15, pages 312-314, 320-322 (on generating  random data,
+  e.g., random walks and dice rolls, focusing on the random module  rather than
+  visualization).
+
+
+  ### **Pseudo-Random Numbers**
+
+
+  A computer can't truly generate random numbers on its own. Instead, it
+  generates **pseudo-random numbers**, which are sequences of numbers that
+  appear random but are actually produced by a deterministic algorithm. This
+  algorithm uses a starting value called a **seed** to generate the sequence. If
+  you use the same seed, you'll get the exact same sequence of numbers. While
+  this isn't true randomness, it's sufficient for most applications, like
+  simulations, games, and data analysis.
+
+
+  -----
+
+
+  ### **The `random` Module**
+
+
+  Python's built-in `random` module provides functions for working with
+  pseudo-random numbers.
+
+    * **`random.randint(a, b)`:** This function returns a random integer between a given `a` and `b`, inclusive. This is useful for simulating dice rolls or picking a random number in a specific range.
+
+      **Example: Simulating a Die Roll**
+
+      ```python
+      from random import randint
+
+      # Simulate a single roll of a six-sided die
+      roll = randint(1, 6)
+      print(roll)
+      ```
+
+    * **`random.choice(sequence)`:** This function returns a randomly selected item from a non-empty sequence (like a list or a string).
+
+      **Example: Picking a Random Card**
+
+      ```python
+      from random import choice
+
+      cards = ['Ace', 'King', 'Queen', 'Jack']
+      random_card = choice(cards)
+      print(random_card)
+      ```
+
+    * **`random.random()`:** This function returns a random floating-point number between 0.0 (inclusive) and 1.0 (exclusive). This is the building block for many other random functions.
+
+    * **`random.uniform(a, b)`:** This function returns a random floating-point number between `a` and `b`.
+
+      **Example:**
+
+      ```python
+      from random import uniform
+
+      # Get a random float between 2.5 and 5.5
+      random_float = uniform(2.5, 5.5)
+      print(random_float)
+      ```
+
+  By using these functions, you can introduce an element of chance and
+  unpredictability into your programs.

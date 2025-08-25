@@ -1,10 +1,67 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >+
-  * Writing to a File   - Zelle: Chapter 5, pages 127-128 (on "Writing to a
-  File").
+content: >-
+  * Zelle: Chapter 5, pages 127-128 (on "Writing to a File").
 
 
   * Matthes: Chapter 10, pages 190-192 (on writing to files and appending).
 
+
+  To write data to a file in Python, you open the file in a write-enabled mode
+  using the `open()` function and then use the **`.write()`** method. The `with`
+  statement is the most common way to do this, as it handles closing the file
+  automatically.
+
+
+  -----
+
+
+  ### **Writing to a New File (Write Mode)** 📝
+
+
+  To write new content to a file, you open it in **write mode (`'w'`)**. This
+  mode will **overwrite** the file's entire contents if it already exists,
+  effectively starting with a blank slate. If the file doesn't exist, Python
+  will create it for you. This is the simplest way to save new information to a
+  file.
+
+
+  ```python
+
+  filename = 'new_message.txt'
+
+  with open(filename, 'w') as file_object:
+      file_object.write("Hello, world!")
+  ```
+
+
+  The `.write()` method accepts only a single string. If you need to write on
+  multiple lines, you must manually add the newline character (`\n`) to your
+  strings.
+
+
+  \<br\>
+
+
+  -----
+
+
+  ### **Adding to an Existing File (Append Mode)** ➕
+
+
+  To add content to a file without deleting what's already there, you use
+  **append mode (`'a'`)**. This mode positions the cursor at the end of the
+  file, so any new data you write is added to the end. Like write mode, if the
+  file doesn't exist, Python will create it.
+
+
+  ```python
+
+  with open('log_file.txt', 'a') as file_object:
+      file_object.write("\nThis line will be added to the end.")
+  ```
+
+
+  Appending is ideal for tasks like logging events, where you need to keep a
+  running record of information over time without erasing previous data.

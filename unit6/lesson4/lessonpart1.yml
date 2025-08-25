@@ -1,7 +1,49 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Matthes: Chapter 7, page 122 (on the continue
-    statement).
+content: >-
+  * Matthes: Chapter 7, page 122 (on the continue statement).
 
+
+  The `continue` statement is a loop control keyword that **skips the rest of
+  the current loop iteration** and returns to the top of the loop to begin the
+  next one. It's a way to filter data within a loop by ignoring items that don't
+  meet a specific condition.
+
+
+  ***
+
+
+  ### **How `continue` Works**
+
+  When Python encounters a `continue` statement, it immediately stops executing
+  the current iteration of the loop. It doesn't run any of the code that comes
+  after `continue` in that loop cycle. Instead, it goes back to the loop's
+  starting point, checks the loop's condition, and proceeds with the next
+  iteration.
+
+
+  ### **Common Use Cases**
+
+  The `continue` statement is most useful for **data filtering** and **input
+  validation**. For example, in a loop that processes numbers, you might use
+  `continue` to skip all negative numbers. In a loop that handles user input,
+  you might use `continue` to ask for a new input if the user provides an
+  invalid value, without ending the program.
+
+
+  ### **`continue` vs. `break`**
+
+  While both `break` and `continue` are used for loop control, their effects are
+  different.
+
+  * The **`break`** statement completely **exits the loop**, terminating it
+  entirely.
+
+  * The **`continue`** statement **skips only the current iteration**, and the
+  loop continues running as usual with the next item or cycle.
+
+
+  Think of `continue` as a filter that lets some items through and discards
+  others, while `break` is like an emergency stop button that shuts down the
+  entire process.

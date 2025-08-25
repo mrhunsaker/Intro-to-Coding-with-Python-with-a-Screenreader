@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: >+
+content: >-
   ## Reading
 
 
@@ -11,3 +11,73 @@ content: >+
   * Matthes: Chapter 3, pages 33-47 (introducing "Introducing Lists", "What Is a
   List?", and "Accessing Elements in a List").
 
+
+  A **list** is a data structure that stores a collection of multiple items in a
+  single variable. Lists are **sequences**, which means the items are stored in
+  a specific order and can be accessed by their position, or **index**. Unlike
+  strings, lists are **mutable**, so their contents can be changed after they
+  are created.
+
+
+  -----
+
+
+  ### **Creating and Accessing Lists**
+
+
+  To create a list, you enclose a sequence of items in **square brackets** `[]`,
+  separating each item with a comma. Lists can contain any mix of data types,
+  including numbers, strings, and booleans.
+
+
+  ```python
+
+  # A list containing a string, an integer, and a float
+
+  mixed_list = ["hello", 10, 3.14]
+
+
+  # A list of names
+
+  names = ["Alice", "Bob", "Charlie"]
+
+  ```
+
+
+  To access an item in a list, you use its **index** inside square brackets
+  after the list's name.
+
+    * **Zero-Based Indexing**: List indexing starts at `0`. The first item is at index `0`, the second is at index `1`, and so on.
+    * **Negative Indexing**: You can count from the end of the list using negative indices. `[-1]` refers to the last item, `[-2]` refers to the second-to-last item, and so on.
+
+  <!-- end list -->
+
+
+  ```python
+
+  # Accessing elements
+
+  first_name = names[0]  # "Alice"
+
+  last_name = names[-1]   # "Charlie"
+
+  ```
+
+
+  If you try to access an index that doesn't exist, Python will raise an
+  **`IndexError`**. You can find the number of items in a list using the
+  **`len()`** function.
+
+
+  ### **Practical Applications**
+
+
+  Lists are incredibly versatile and are used to:
+
+    * Organize and manage related data (e.g., a list of students, a shopping list).
+    * Store multiple pieces of user input.
+    * Hold data for algorithms to process sequentially.
+
+  Understanding lists and how to access their elements is a fundamental skill
+  that enables you to work with collections of data, preparing you for more
+  advanced topics like loops and data manipulation.

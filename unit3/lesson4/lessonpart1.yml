@@ -1,6 +1,55 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  * Zelle: Chapter 3, pages 41-48
+content: >
+  - Zelle: Chapter 3, pages 41-48  (focusing on "Numeric Data Types").
 
+  - Matthes: Chapter 2, pages 26-28  (covering "Numbers", "Integers", "Floats",
+  and "Integers and Floats").
+
+
+  Python's two main numeric types are **integers** (`int`) for whole numbers and
+  **floats** for decimal numbers. Python automatically handles which type to use
+  based on the values and operations, but it's important to understand the
+  distinctions between them for accurate calculations.
+
+
+  ***
+
+
+  ### **Integers (`int`)**
+
+  Integers are whole numbers without a decimal point, such as `5`, `-20`, or
+  `1,000,000`. Python's integers have **arbitrary precision**, meaning they can
+  be as large or as small as your computer's memory allows, without any loss of
+  accuracy. Integer operations are exact and never produce rounding errors.
+
+
+  ### **Floats (`float`)**
+
+  Floats are numbers with a decimal point, like `3.14`, `-2.5`, or `6.0`. Floats
+  have **finite precision** and may exhibit small **rounding errors** due to how
+  they are stored in memory according to the IEEE 754 standard. This means that
+  a calculation like `0.1 + 0.2` might result in `0.30000000000000004` rather
+  than exactly `0.3`.
+
+
+  ### **Type Conversion and Operations**
+
+  Python handles numeric operations in predictable ways:
+
+  * **Division (`/`)** always produces a float, even if the result is a whole
+  number. For example, `10 / 2` evaluates to `5.0`.
+
+  * **Floor Division (`//`)** returns the integer part of the division,
+  discarding the remainder. For example, `10 // 3` evaluates to `3`.
+
+  * **Mixed Operations**: When you perform an operation with an integer and a
+  float, Python will automatically convert the integer to a float to avoid
+  losing precision. For instance, `10 + 3.5` results in `13.5` (a float).
+
+
+  You can also explicitly convert between types using the `int()` and `float()`
+  functions. Note that `int()` will **truncate** a float (cut off the decimal
+  part) rather than rounding. For example, `int(3.9)` evaluates to `3`, not `4`.
+  This is a common point of confusion for beginners.
