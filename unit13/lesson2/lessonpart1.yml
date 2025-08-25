@@ -1,6 +1,64 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  <br />
+content: >-
+  Version control is a system that records changes to a file or set of files
+  over time so you can recall specific versions later. It's an indispensable
+  tool for software development, allowing multiple people to work on a single
+  project simultaneously without overwriting each other's changes. Instead of
+  creating numerous copies of files with names like `final.doc` or
+  `final_v2.doc`, version control provides a centralized and organized way to
+  track every modification, including who made it, when they made it, and why.
+  This not only prevents conflicts but also allows developers to revert to older
+  versions if a mistake is made, saving a lot of time and frustration.
 
+
+  ***
+
+
+  **Git** is the most widely used modern **distributed version control system**.
+  Unlike older centralized systems that rely on a single server, every developer
+  working with Git has a complete copy of the project's entire history on their
+  local machine. This makes Git incredibly fast and resilient, as you can commit
+  changes and access the full project history even when you're offline. The
+  distributed nature of Git also makes collaboration seamless; developers can
+  work on their own independent branches and then merge their changes back into
+  the main project.
+
+
+  ***
+
+
+  The fundamental workflow in Git involves three key areas on your local
+  machine: the **working directory**, the **staging area**, and the
+  **repository**. The **working directory** is where you make changes to your
+  files. Once you're happy with a set of changes, you use the `git add` command
+  to move them to the **staging area**. This area acts as a holding space for
+  changes you want to include in your next commit. The **repository** is where
+  Git stores your project's history. To permanently save the staged changes to
+  the repository, you use the `git commit` command, which creates a new
+  permanent snapshot of your project.
+
+
+  ***
+
+
+  A **commit** is a snapshot of your project at a specific point in time. Each
+  commit has a unique ID, known as a **hash**, and includes a message that
+  describes the changes made in that snapshot. This commit history is the core
+  of Git's functionality, as it allows you to trace the evolution of a project.
+  When collaborating, you use commands like `git push` to upload your local
+  commits to a remote repository (like one hosted on GitHub) and `git pull` to
+  download and integrate commits from other collaborators. 
+
+
+  ***
+
+
+  In summary, version control, with Git as its leading implementation, is
+  crucial for managing software projects of any size. It provides a robust and
+  efficient way to track changes, collaborate with others, and manage the
+  complete history of a project. By understanding the core concepts of the
+  working directory, staging area, repository, and commands like `add`,
+  `commit`, `push`, and `pull`, you can effectively leverage Git to maintain a
+  clear, organized, and reliable development workflow.

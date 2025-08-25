@@ -1,6 +1,63 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart1
 title: Reading
-content: |+
-  <br />
+content: >+
+  LLMs are a game-changer for writing code, but they're not infallible. It's
+  crucial to understand both the benefits of using them and the challenges they
+  present.
+
+
+  ***
+
+
+  ### The Benefits of LLM-Generated Code
+
+
+  LLMs can significantly accelerate the coding process by generating initial
+  code snippets, boilerplates, and function skeletons. Instead of starting from
+  scratch, a developer can prompt an LLM to generate the foundational code for a
+  task, which they can then review and refine. This can save hours of work,
+  especially with repetitive or complex tasks. They can also serve as a learning
+  tool, providing developers with examples of how to implement specific
+  algorithms or design patterns, which is invaluable for junior
+  developers.  Essentially, LLMs act as a highly productive pair programmer,
+  offering a starting point that can be quickly molded to fit the project's
+  specific requirements.
+
+
+  ***
+
+
+  ### The Importance of Proofreading and Double-Checking
+
+
+  Despite their ability to generate code quickly, LLMs are not always accurate.
+  The code they produce can be buggy, inefficient, or even contain security
+  vulnerabilities. This is because LLMs are trained on vast datasets and may not
+  fully understand the nuances of a specific project's context or a language's
+  more obscure features. **Proofreading** and **double-checking** the generated
+  code is not just a suggestion; it's a critical part of the process. Developers
+  must verify that the code is correct, secure, and adheres to the project's
+  coding standards. This human oversight ensures that the final product is
+  reliable and maintainable.
+
+
+  ***
+
+
+  ### Potential Challenges
+
+
+  Using LLMs for code generation presents several challenges. One of the biggest
+  is the risk of introducing subtle bugs that are difficult to find. Since LLMs
+  sometimes produce code that looks correct at first glance, a developer might
+  not scrutinize it as closely as they should, leading to hard-to-debug issues
+  down the line. Another challenge is the potential for **plagiarism** or
+  licensing issues. If an LLM generates code that is too similar to its training
+  data, it might inadvertently copy licensed code. Additionally, over-reliance
+  on LLMs can stifle a developer's learning and problem-solving skills, as they
+  may become accustomed to having a solution provided to them rather than
+  working through the logic themselves. The key is to use LLMs as a tool to
+  enhance your workflow, not as a replacement for fundamental development
+  skills.
 

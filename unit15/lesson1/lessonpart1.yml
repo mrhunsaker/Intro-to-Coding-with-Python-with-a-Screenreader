@@ -9,13 +9,13 @@ content: |+
   1. Multiple Choice: Which of the following best describes the role of a
      program in computer science?
 
-     *  A piece of hardware that stores dat* 
+     * A piece of hardware that stores dat\*
 
-     *  A set of instructions that a computer follows to perform a task.
+     * A set of instructions that a computer follows to perform a task.
 
-     *  The physical components of a computer system.
+     * The physical components of a computer system.
 
-     *  The person who writes code.
+     * The person who writes code.
 
   2. True/False: Python is considered a low-level programming language.
 
@@ -24,29 +24,29 @@ content: |+
 
   4. Multiple Choice: What is a variable primarily used for in programming?
 
-     *  To perform mathematical calculations.
+     * To perform mathematical calculations.
 
-     *  To store a value that can be referred to later.
+     * To store a value that can be referred to later.
 
-     *  To display text on the screen.
+     * To display text on the screen.
 
-     *  To create a new program file.
+     * To create a new program file.
 
-  5. True/False: my_name = "Alice" assigns the string "Alice" to the variable
-     my_name.
+  5. True/False: my\_name = "Alice" assigns the string "Alice" to the variable
+     my\_name.
 
   ## Potential Assessment Questions:
 
   1. Multiple Choice: A user types 3 + 5 into a Python interactive shell and
      presses Enter. What will the shell likely output?
 
-     *  3 + 5
+     * 3 + 5
 
-     *  8
+     * 8
 
-     *  Error
+     * Error
 
-     *  None
+     * None
 
   2. True/False: A screen reader is a software application that helps visually
      impaired users interpret content displayed on a computer screen.
@@ -55,11 +55,11 @@ content: |+
 
   4. Multiple Choice: Which of the following is a valid Python variable name?
 
-     *  1st_number
+     * 1st\_number
 
-     *  my-variable
+     * my-variable
 
-     *  total_count
+     * total\_count
 
-     *  for
+     * for
 

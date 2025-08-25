@@ -17,6 +17,7 @@ objectives: >2
   - Foster Documentation Habits: Teach the importance of clear, concise comments
   and docstrings for code readability and maintainability.
 lessonParts:
+  - lessonpart11.yml
   - lessonpart1.yml
   - lessonpart2.yml
   - lessonpart3.yml

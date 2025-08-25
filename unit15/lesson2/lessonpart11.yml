@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
+id: lessonpart11
+title: Advice
+content: >
+  When starting your journey with Python, it's easy to focus on writing code,
+  but it's just as important to develop the skills of **proofreading** and
+  **documenting** your work. These practices are not just for professional
+  programmers; they are fundamental to learning how to think like a developer
+  and build a solid understanding of code.
+
+
+  ***
+
+
+  Proofreading your code is a critical habit to form early on. After you've
+  written a few lines, take a moment to read them out loud, if possible. This
+  simple act can help you spot syntax errors, typos, or logical mistakes that
+  your eyes might miss. Look for things like a missing colon, an unclosed
+  parenthesis, or an incorrect variable name. Beyond syntax, scrutinize the
+  logic. Ask yourself, "Does this code actually do what I think it does?" For
+  example, if you're writing a loop, manually trace the value of the loop
+  variable through each iteration to ensure the loop will terminate as expected
+  and produce the correct output. This active process of reviewing your own work
+  forces you to slow down and truly internalize the mechanics of the language,
+  which is essential for building a strong foundation.
+
+
+  ***
+
+
+  **Commenting** your code is an immediate form of documentation. It's a way of
+  leaving notes for yourself and others about what your code does and why. While
+  a program's function might seem obvious to you now, it won't be in a few weeks
+  or months. Use comments to explain complex or non-obvious parts of your code.
+  For instance, if you're using a clever trick to format a string, a comment can
+  explain the logic behind it.  Good comments don't just restate the code; they
+  provide context and explain the *intent* behind the code.  This habit helps
+  you organize your thoughts and clarify your understanding of a problem before
+  you even start writing the solution. It's a way of solidifying your own
+  learning and creating a reference for future you.
+
+
+  ***
+
+
+  As you write more complex functions, you should start using **docstrings**. A
+  docstring is a string literal that appears as the first statement in a module,
+  function, class, or method definition. It's a formal way of documenting what a
+  function does, what its parameters are, and what it returns. \[5] Docstrings
+  are particularly useful because they can be accessed by development tools and
+  used to automatically generate documentation. This practice forces you to
+  think systematically about the function's purpose, inputs, and outputs, which
+  is a significant step toward developing clean, modular code.
+
+
+  ***
+
+
+  The combination of proofreading and documenting your code is about more than
+  just finding errors; it's about developing the ability to **understand** code
+  at a deeper level. When you can articulate what a piece of code does in plain
+  language (through comments and docstrings), you prove that you have a solid
+  grasp of its purpose and inner workings. This skill—the ability to not just
+  write code, but to read and comprehend it—is the true mark of a proficient
+  developer. It builds the critical thinking muscles necessary for debugging
+  complex problems and contributing to larger projects.
+
+
+  ***
+
+
+  Finally, embrace these practices as part of your learning process, not as an
+  afterthought. Set a personal rule: for every problem you solve, spend an equal
+  amount of time reviewing and documenting your solution. This may seem slow at
+  first, but it will save you immense time and effort in the long run. By
+  building the habits of careful review and thorough documentation, you are not
+  just becoming a better coder; you are becoming a more disciplined and
+  thoughtful problem-solver.
