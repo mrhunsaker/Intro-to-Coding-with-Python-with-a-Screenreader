@@ -4,30 +4,23 @@ title: Introduction to Computer Science with Python for Visually Impaired Studen
 level: beginner
 description: >-
   This curriculum is designed to introduce a student with no vision to computer
-
   science concepts using Python, leveraging accessible tools and resources. It
-
   integrates the foundational concepts from Zelle's "Python Programming: An
-
   Introduction to Computer Science" with the practical, hands-on approach and
-
   text-based exercises from Eric Matthes' "Python Crash Course, 3rd Edition."
-
   The key is to focus on text-based output, console interaction, and carefully
-
   structured code that is easy for a screen reader to navigate.
 
 
 
   Accessibility Considerations for the Student:
-
       
   - VS Code and Screen Readers: The student will use VS Code with a screen
   reader (NVDA, JAWS, or VoiceOver). VS Code has excellent accessibility
   features, including optimized screen reader mode, accessible view
   (Shift+Alt+F2), and navigation shortcuts (F8/Shift+F8 for errors).
 
-        
+
   - Indentation: Python's reliance on indentation is crucial. The Python Indent
   and Indent Rainbow extensions in VS Code can provide visual cues, but for a
   screen reader user, consistent formatting and clear explanation of indentation
@@ -52,17 +45,15 @@ description: >-
   be replaced with text-based alternatives or concepts from Matthes that focus
   on data manipulation and console output.
 
-    Target Audience: Students with no prior programming experience, relying on
-    screen readers for all computer interactions.
 
-
-    Tools:
-
+  Target Audience: Students with no prior programming experience, relying
+  on  screen readers for all computer interactions.
 
 
 
+  Tools:
 
-        
+
   - Python 3 (latest stable version)
 
         
@@ -90,7 +81,6 @@ description: >-
     - Code Runner (for quick execution of Python files)
 
   Resources:
-
 
 
   Matthes, E. (2023). Python crash course: A hands-on, project-based
