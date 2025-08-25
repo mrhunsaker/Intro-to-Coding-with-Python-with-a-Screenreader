@@ -9,13 +9,13 @@ content: |+
   1. Multiple Choice: Which operator is used for checking if two values are
   equal in Python?
 
-  * a) =
+  *  =
 
-  * b) ==
+  *  ==
 
-  * c) !=
+  *  !=
 
-  * d) <
+  *  <
 
   2. True/False: If an if condition is True, the code block under its
   corresponding else statement will also execute.
@@ -24,13 +24,13 @@ content: |+
 
   4. Multiple Choice: What will `len("Python")` return?
 
-  * a) 7
+  *  7
 
-  * b) 6
+  *  6
 
-  * c) 5
+  *  5
 
-  * d) Error
+  *  Error
 
   5. True/False: The elif keyword is used when you have multiple conditions to
   check sequentially.
@@ -49,13 +49,13 @@ content: |+
 
     - What will be printed?
 
-  * a) Adult
+  *  Adult
 
-  * b) Minor
+  *  Minor
 
-  * c) Nothing
+  *  Nothing
 
-  * d) Error
+  *  Error
 
   2. True/False: After executing `my_list = [10, 20, 30]`, `my_list[1]` refers
   to the value 10.
@@ -65,11 +65,11 @@ content: |+
   4. Multiple Choice: Which of the following will correctly convert a string `s
   = "Hello"` to all lowercase?
 
-  * a) `s.lowercase()`
+  *  `s.lowercase()`
 
-  * b) `s.lower()`
+  *  `s.lower()`
 
-  * c) `lower(s)`
+  *  `lower(s)`
 
-  * d) `s.to_lower()`
+  *  `s.to_lower()`
     

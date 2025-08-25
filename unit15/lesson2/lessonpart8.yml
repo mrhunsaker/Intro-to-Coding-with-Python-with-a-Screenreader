@@ -2,22 +2,22 @@
 id: lessonpart8
 title: Unit 8
 content: >+
-  ### **Unit 8: Files and Exceptions**
+  # Unit 8: Files and Exceptions
 
 
-  #### **Lesson 8.1: Reading from a File**
+  ## Lesson 8.1: Reading from a File
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're trying to read from a file, but common errors like
+  * Scenario: You're trying to read from a file, but common errors like
   FileNotFoundError or incorrect method usage are occurring.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     # Assuming 'non_existent_file.txt' does not exist
     with open("non_existent_file.txt", "r") as file: 
         content = file.read()
@@ -38,19 +38,19 @@ content: >+
     # Line 3
     ```
 
-  - **Goal:** Handle the FileNotFoundError with a try-except block. Correct the
+  * Goal: Handle the FileNotFoundError with a try-except block. Correct the
   logical error to read all lines. Fix the AttributeError.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code reads the entire content of a file named sample.txt.
+  * Scenario: This code reads the entire content of a file named sample.txt.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     # Ensure 'sample.txt' exists in the same directory as this script
     # with some text content.
     with open("sample.txt", "r") as file:
@@ -58,26 +58,26 @@ content: >+
         print(content)
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining with open(), the "r" mode, and .read().
+  * Task: Add a docstring for the script. Add inline comments explaining with
+  open(), the "r" mode, and .read().
 
 
-  * **Goal:** Document reading an entire file.
+  * Goal: Document reading an entire file.
 
 
-  #### **Lesson 8.2: Writing to a File**
+  ## Lesson 8.2: Writing to a File
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're writing to files, but using the wrong modes or
-  forgetting newlines.
+  * Scenario: You're writing to files, but using the wrong modes or forgetting
+  newlines.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     # Writing a new file
     with open("output.txt", "r") as file: # Wrong mode for writing
         file.write("Hello, world!")
@@ -93,45 +93,45 @@ content: >+
         f.write("Appended line.\n")
     ```
 
-  - **Goal:** Fix the UnsupportedOperation by changing the file mode. Change the
+  * Goal: Fix the UnsupportedOperation by changing the file mode. Change the
   log.txt open mode to append. Add a newline character to the second log entry.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code writes two lines to a new file called my\_notes.txt.
+  * Scenario: This code writes two lines to a new file called my\_notes.txt.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     with open("my_notes.txt", "w") as file:
         file.write("This is the first line.\n")
         file.write("This is the second line.\n")
     print("Notes written to my_notes.txt")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining the "w" mode and the use of \n.
+  * Task: Add a docstring for the script. Add inline comments explaining the "w"
+  mode and the use of \n.
 
 
-  * **Goal:** Document writing to a file.
+  * Goal: Document writing to a file.
 
 
-  #### **Lesson 8.3: Exceptions: Handling Errors**
+  ## Lesson 8.3: Exceptions: Handling Errors
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're trying to handle exceptions, but either not catching
-  the right one, or the try-except block is placed incorrectly.
+  * Scenario: You're trying to handle exceptions, but either not catching the
+  right one, or the try-except block is placed incorrectly.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     # Division by zero
     try:
         result = 10 / 0
@@ -156,21 +156,20 @@ content: >+
         print("Invalid input for number.")
     ```
 
-  - **Goal:** Correctly identify and handle ZeroDivisionError and
-  FileNotFoundError. Move the int() conversion into the try block for the third
-  scenario.
+  * Goal: Correctly identify and handle ZeroDivisionError and FileNotFoundError.
+  Move the int() conversion into the try block for the third scenario.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code attempts a division and handles a potential
+  * Scenario: This code attempts a division and handles a potential
   ZeroDivisionError.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     try:
         numerator = 10
         denominator = int(input("Enter a denominator: "))
@@ -182,27 +181,26 @@ content: >+
         print("Error: Invalid input. Please enter a valid number.")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining the try block, each except block, and the specific errors they
-  catch.
+  * Task: Add a docstring for the script. Add inline comments explaining the try
+  block, each except block, and the specific errors they catch.
 
 
-  * **Goal:** Document robust error handling for division.
+  * Goal: Document robust error handling for division.
 
 
-  #### **Lesson 8.4: The else Block and finally Block**
+  ## Lesson 8.4: The else Block and finally Block
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're using else and finally with try-except, but they're not
+  * Scenario: You're using else and finally with try-except, but they're not
   always placed or behaving as expected.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     # Scenario 1: else block
     def safe_divide(a, b):
         try:
@@ -229,21 +227,21 @@ content: >+
         f.close() 
     ```
 
-  - **Goal:** Correct the indentation and placement of else and finally in
+  * Goal: Correct the indentation and placement of else and finally in
   safe\_divide. Modify the file handling finally block to only close f if it was
   successfully opened (e.g., by initializing f = None before the try).
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code attempts to open and read a file, always printing a
+  * Scenario: This code attempts to open and read a file, always printing a
   completion message.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     file_path = "existing_file.txt" # Assume this file exists
     try:
         with open(file_path, "r") as f:
@@ -257,27 +255,26 @@ content: >+
         print("File operation attempted.")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments** for
-  the try, except, else, and finally blocks, explaining when each block
-  executes.
+  * Task: Add a docstring for the script. Add inline comments for the try,
+  except, else, and finally blocks, explaining when each block executes.
 
 
-  * **Goal:** Document the full try-except-else-finally structure.
+  * Goal: Document the full try-except-else-finally structure.
 
 
-  #### **Lesson 8.5: Storing Data with JSON**
+  ## Lesson 8.5: Storing Data with JSON
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're trying to save and load data using JSON, but common
+  * Scenario: You're trying to save and load data using JSON, but common
   mistakes with the json module or file handling are occurring.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     import json
 
     data_to_save = {"name": "Test User", "id": 123}
@@ -309,20 +306,20 @@ content: >+
         print("Caught a ValueError!")
     ```
 
-  - **Goal:** Change f.write(json.dumps(...)) to json.dump(data\_to\_save, f).
+  * Goal: Change f.write(json.dumps(...)) to json.dump(data\_to\_save, f).
   Change the exception type for bad\_data.json to json.JSONDecodeError.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code saves a list of dictionaries (representing contacts)
-  to a JSON file and then loads it back.
+  * Scenario: This code saves a list of dictionaries (representing contacts) to
+  a JSON file and then loads it back.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     import json
 
     contacts = [
@@ -343,11 +340,11 @@ content: >+
         print(f"- Name: {contact['name']}, Phone: {contact['phone']}")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining json.dump() with the indent argument, and json.load().
+  * Task: Add a docstring for the script. Add inline comments explaining
+  json.dump() with the indent argument, and json.load().
 
 
-  * **Goal:** Document saving and loading structured data with JSON.Enter your
+  * Goal: Document saving and loading structured data with JSON.Enter your
   content here
 
 showEditor: true

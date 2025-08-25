@@ -2,22 +2,22 @@
 id: lessonpart9
 title: Unit 9
 content: >+
-  ### **Unit 9: Testing Your Code and Introduction to Data Analysis**
+  # Unit 9: Testing Your Code and Introduction to Data Analysis
 
 
-  #### **Lesson 9.1: Testing a Function**
+  ## Lesson 9.1: Testing a Function
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You've written tests for a function, but some assertions are
-  wrong or the test setup is flawed.
+  * Scenario: You've written tests for a function, but some assertions are wrong
+  or the test setup is flawed.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     import unittest
 
     def is_even(number):
@@ -37,19 +37,19 @@ content: >+
             self.assertNotEqual(is_even(0), False) 
     ```
 
-  - **Goal:** Correct the assertions in test\_positive\_even and test\_odd to
-  accurately reflect the expected outcomes of is\_even.
+  * Goal: Correct the assertions in test_positive_even and test_odd to
+  accurately reflect the expected outcomes of is_even.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code provides unit tests for a simple addition function.
+  * Scenario: This code provides unit tests for a simple addition function.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     import unittest
 
     def add(a, b):
@@ -76,28 +76,27 @@ content: >+
         unittest.main()
     ```
 
-  * **Task:** Ensure the **docstring** for add is clear. Ensure **docstrings**
-  for the TestAddFunction class and each test method (test\_positive\_numbers,
-  etc.) clearly describe their purpose. Add an **inline comment** for
-  unittest.main().
+  * Task: Ensure the docstring for add is clear. Ensure docstrings for the
+  TestAddFunction class and each test method (test_positive_numbers, etc.)
+  clearly describe their purpose. Add an inline comment for unittest.main().
 
 
-  * **Goal:** Document a simple unit test suite.
+  * Goal: Document a simple unit test suite.
 
 
-  #### **Lesson 9.2: Testing a Class**
+  ## Lesson 9.2: Testing a Class
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're testing a class, but forgetting self in assertions or
+  * Scenario: You're testing a class, but forgetting self in assertions or
   setting up setUp incorrectly.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     import unittest
 
     class Player:
@@ -126,19 +125,19 @@ content: >+
             self.assertEqual(self.player.health, 0) 
     ```
 
-  - **Goal:** Fix the TypeError in setUp. Add self. where necessary for
-  assertEqual and self.player in setUp.
+  * Goal: Fix the TypeError in setUp. Add self. where necessary for assertEqual
+  and self.player in setUp.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code tests a BankAccount class.
+  * Scenario: This code tests a BankAccount class.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     import unittest
 
     class BankAccount:
@@ -179,26 +178,26 @@ content: >+
         unittest.main()
     ```
 
-  * **Task:** Ensure **docstrings** are present and clear for the class, setUp,
-  and all test methods. Add **inline comments** explaining key assertions.
+  * Task: Ensure docstrings are present and clear for the class, setUp, and all
+  test methods. Add inline comments explaining key assertions.
 
 
-  * **Goal:** Document a class's unit tests.
+  * Goal: Document a class's unit tests.
 
 
-  #### **Lesson 9.3: Introduction to Random Numbers**
+  ## Lesson 9.3: Introduction to Random Numbers
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're generating random numbers, but misusing random module
+  * Scenario: You're generating random numbers, but misusing random module
   functions or ranges.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     import random
 
     # Generating a random integer
@@ -219,19 +218,19 @@ content: >+
     print(f"Always ten: {always_ten}")
     ```
 
-  - **Goal:** Fix all AttributeError, TypeError, and ValueError by using the
-  correct random functions and argument syntax.
+  * Goal: Fix all AttributeError, TypeError, and ValueError by using the correct
+  random functions and argument syntax.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code simulates rolling a six-sided die multiple times.
+  * Scenario: This code simulates rolling a six-sided die multiple times.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     import random
 
     print("Rolling a 6-sided die 5 times:")
@@ -240,26 +239,26 @@ content: >+
         print(f"Roll: {roll}")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining random.randint() and the purpose of the loop.
+  * Task: Add a docstring for the script. Add inline comments explaining
+  random.randint() and the purpose of the loop.
 
 
-  * **Goal:** Document random number generation for a simulation.
+  * Goal: Document random number generation for a simulation.
 
 
-  #### **Lesson 9.4: Analyzing Text Data**
+  ## Lesson 9.4: Analyzing Text Data
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're analyzing text, but misusing string methods or counting
+  * Scenario: You're analyzing text, but misusing string methods or counting
   logic.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     text = "Hello world. This is a test. Hello again."
 
     # Counting words
@@ -282,20 +281,19 @@ content: >+
     print(f"Character count: {char_count}")
     ```
 
-  - **Goal:** Fix the TypeError. Correct the logical error in test\_count by
-  ensuring the search term is also cleaned (e.g., cleaned\_words.count("test")).
+  * Goal: Fix the TypeError. Correct the logical error in test_count by ensuring
+  the search term is also cleaned (e.g., cleaned_words.count("test")).
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code counts the occurrences of each word in a given
-  sentence.
+  * Scenario: This code counts the occurrences of each word in a given sentence.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     sentence = "The quick brown fox jumps over the lazy dog dog."
     words = sentence.lower().replace(".", "").split() # Convert to lowercase, remove punctuation, split into words
 
@@ -308,35 +306,35 @@ content: >+
         print(f"'{word}': {count}")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining the steps of cleaning and splitting the sentence, how the
-  word\_counts dictionary is built, and the final output loop.
+  * Task: Add a docstring for the script. Add inline comments explaining the
+  steps of cleaning and splitting the sentence, how the word_counts dictionary
+  is built, and the final output loop.
 
 
-  * **Goal:** Document a basic word frequency analysis.
+  * Goal: Document a basic word frequency analysis.
 
 
-  #### **Lesson 9.5: Working with CSV Data (Text-based)**
+  ## Lesson 9.5: Working with CSV Data (Text-based)
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're parsing CSV data manually, but getting incorrect splits
-  or type conversion issues.
+  * Scenario: You're parsing CSV data manually, but getting incorrect splits or
+  type conversion issues.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     # Assume 'grades.csv' exists with content:
     # Name,Math,Science
     # Alice,90,85
     # Bob,75,92
     # Charlie,100,88
-    file_content = """Name,Math,Science\
+    file_content = """Name,Math,Science
     Alice,90,85 Bob,75,92 Charlie,100,88"""
-        lines = file_content.split('\n')
+        lines = file_content.split('n')
         header = lines[0].split(',') # Correct
 
         for line in lines[1:]:
@@ -350,21 +348,20 @@ content: >+
                 print(f"Skipping malformed line: {line}")
     ```
 
-  * **Goal**: Change the delimiter in \`line.split()\` to \`,\`. Explain how
-  such an error would manifest (e.g., \`IndexError\` when trying to access
-  \`parts\[1]\`).
+  - Goal: Change the delimiter in `line.split()` to `,`. Explain how such an
+  error would manifest (e.g., `IndexError` when trying to access `parts[1]`).
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code reads a simple CSV of product inventory and prints
-  each product and its quantity.
+  * Scenario: This code reads a simple CSV of product inventory and prints each
+  product and its quantity.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     # Assume 'inventory.csv' exists with content:
     # Product,Quantity
     # Apple,100
@@ -372,7 +369,7 @@ content: >+
     # Orange,75
 
     file_content = """Product,Quantity Apple,100 Banana,50 Orange,75"""
-        lines = file_content.strip().split('\n') # Read all lines and split
+        lines = file_content.strip().split('n') # Read all lines and split
         header = lines[0].split(',') # Get header (Product, Quantity)
 
         print(f"--- {header[0]} | {header[1]} ---") # Print header
@@ -383,13 +380,12 @@ content: >+
             print(f"{product_name} | {quantity}")
     ```
 
-  * **Task**: Add a \*\*docstring\*\* for the script. Add \*\*inline
-  comments\*\* explaining \`strip()\`, \`split('\n')\`, identifying the header,
-  looping through data rows, splitting by comma, and type conversion for
-  quantity.
+  * Task: Add a **docstring** for the script. Add **inline comments** explaining
+  `strip()`, `split('n')`, identifying the header, looping through data rows,
+  splitting by comma, and type conversion for quantity.
 
 
-  * **Goal**: Document the process of manually parsing a CSV file.
+  * Goal: Document the process of manually parsing a CSV file.
 
 showEditor: true
 editors:

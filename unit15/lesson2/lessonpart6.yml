@@ -5,22 +5,22 @@ content: >+
   <br />
 
 
-  ### **Unit 6: Functions**
+  # Unit 6: Functions
 
 
-  #### **Lesson 6.1: Defining Functions**
+  ## Lesson 6.1: Defining Functions
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're defining functions, but misusing def, forgetting
+  - Scenario: You're defining functions, but misusing def, forgetting
   parameters, or having indentation issues.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     # Function 1
     def greet name: 
         print(f"Hello, {name}!")
@@ -39,19 +39,19 @@ content: >+
     my_function()
     ```
 
-  - **Goal:** Fix all syntax and indentation errors so all functions are
-  correctly defined and callable.
+  - Goal: Fix all syntax and indentation errors so all functions are correctly
+  defined and callable.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code defines a simple greeting function.
+  * Scenario: This code defines a simple greeting function.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     def display_greeting(person_name):
         """
         Prints a personalized greeting.
@@ -61,26 +61,26 @@ content: >+
     display_greeting("World")
     ```
 
-  * **Task:** Ensure the **docstring** for display\_greeting is clear. Add an
-  **inline comment** for the print statement and the function call.
+  * Task: Ensure the docstring for display_greeting is clear. Add an inline
+  comment for the print statement and the function call.
 
 
-  * **Goal:** Document a basic function definition and call.
+  * Goal: Document a basic function definition and call.
 
 
-  #### **Lesson 6.2: Passing Arguments**
+  ## Lesson 6.2: Passing Arguments
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're calling functions, but passing arguments incorrectly
+  - Scenario: You're calling functions, but passing arguments incorrectly
   (positional vs. keyword, too many/few).
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     def describe_pet(animal_type, pet_name):
         print(f"I have a {animal_type}.")
         print(f"Its name is {pet_name}.")
@@ -100,19 +100,19 @@ content: >+
     make_shirt("small", "My custom message", "extra_arg")
     ```
 
-  - **Goal:** Fix all TypeError and SyntaxError issues by providing the correct
+  - Goal: Fix all TypeError and SyntaxError issues by providing the correct
   number and type of arguments or correcting the argument passing style.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code calculates the area of a rectangle.
+  * Scenario: This code calculates the area of a rectangle.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     def calculate_rectangle_area(length, width):
         """
         Calculates the area of a rectangle.
@@ -124,26 +124,26 @@ content: >+
     print(f"The room area is: {room_area}")
     ```
 
-  * **Task:** Ensure the **docstring** is clear and explains parameters. Add
-  **inline comments** explaining the calculation and the function call.
+  * Task: Ensure the docstring is clear and explains parameters. Add inline
+  comments explaining the calculation and the function call.
 
 
-  * **Goal:** Document a function with parameters and its usage.
+  * Goal: Document a function with parameters and its usage.
 
 
-  #### **Lesson 6.3: Return Values**
+  ## Lesson 6.3: Return Values
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're trying to get values back from functions, but misusing
+  - Scenario: You're trying to get values back from functions, but misusing
   return or expecting print() to return.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     def add_numbers(a, b):
         sum_val = a + b
         print(sum_val)
@@ -163,20 +163,19 @@ content: >+
     print(f"Final greeting: {final_greeting}") 
     ```
 
-  - **Goal:** Modify add\_numbers and get\_greeting to correctly return their
+  - Goal: Modify add_numbers and get_greeting to correctly return their
   calculated values, so the print statements show the intended output.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code defines a function to capitalize a string and return
-  it.
+  * Scenario: This code defines a function to capitalize a string and return it.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     def capitalize_string(text):
         """
         Converts the given text to uppercase and returns it.
@@ -188,27 +187,26 @@ content: >+
     print(f"Original: {my_text}, Capitalized: {capitalized}")
     ```
 
-  * **Task:** Ensure the **docstring** for capitalize\_string clearly explains
-  what it returns. Add **inline comments** for the return statement and the
-  function call.
+  * Task: Ensure the docstring for capitalize_string clearly explains what it
+  returns. Add inline comments for the return statement and the function call.
 
 
-  * **Goal:** Document a function with a return value.
+  * Goal: Document a function with a return value.
 
 
-  #### **Lesson 6.4: Functions with Lists and Dictionaries**
+  ## Lesson 6.4: Functions with Lists and Dictionaries
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're passing lists/dictionaries to functions, but unexpected
+  - Scenario: You're passing lists/dictionaries to functions, but unexpected
   modifications or incorrect copies are happening.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     def add_item_to_list(my_list_param, item):
         my_list_param.append(item)
 
@@ -235,21 +233,21 @@ content: >+
     print(f"Original numbers after copy func: {numbers}")
     ```
 
-  - **Goal:** Explain the logical errors related to mutability. Modify
-  append\_to\_copy to use original\_list\[:] to truly create a copy. Discuss how
-  to explicitly copy lists/dictionaries if the original should remain unchanged.
+  - Goal: Explain the logical errors related to mutability. Modify
+  append_to_copy to use original_list\[:] to truly create a copy. Discuss how to
+  explicitly copy lists/dictionaries if the original should remain unchanged.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code defines a function that takes a list of numbers and
+  * Scenario: This code defines a function that takes a list of numbers and
   returns a new list with each number doubled.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     def double_numbers_in_list(numbers_list):
         """
         Doubles each number in the input list and returns a new list.
@@ -264,27 +262,27 @@ content: >+
     print(f"Original: {my_nums}, Doubled: {doubled_result}")
     ```
 
-  * **Task:** Ensure the **docstring** for double\_numbers\_in\_list is clear
-  about input, output, and side effects. Add **inline comments** explaining the
-  loop and appending to the new list.
+  * Task: Ensure the docstring for double_numbers_in_list is clear about input,
+  output, and side effects. Add inline comments explaining the loop and
+  appending to the new list.
 
 
-  * **Goal:** Document a function that processes a list and returns a new list.
+  * Goal: Document a function that processes a list and returns a new list.
 
 
-  #### **Lesson 6.5: Arbitrary Number of Arguments**
+  ## Lesson 6.5: Arbitrary Number of Arguments
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're using \*args and \*\*kwargs, but misplacing them or
+  - Scenario: You're using \*args and \*\*kwargs, but misplacing them or
   forgetting the correct number of asterisks.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     def sum_all_numbers(*nums):
         total = 0
         for num in nums:
@@ -293,7 +291,7 @@ content: >+
 
     print(sum_all_numbers(1, 2, 3, 4)) 
 
-    def create_profile(name, **details):
+    def create_profile(name, details):
         profile = {"name": name}
         for key, value in details.items():
             profile[key] = value
@@ -308,21 +306,21 @@ content: >+
     log_info("INFO", "User login", user="admin", id=123) 
     ```
 
-  - **Goal:** Fix the SyntaxError by correcting the argument passing for
-  create\_profile. Fix the TypeError by adding \*\* to args in log\_info's
+  - Goal: Fix the SyntaxError by correcting the argument passing for
+  create_profile. Fix the TypeError by adding \*\* to args in log_info's
   definition.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code defines a function that can accept any number of
+  * Scenario: This code defines a function that can accept any number of
   ingredients and print them.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     def make_salad(*ingredients):
         """
         Creates a salad from an arbitrary number of ingredients.
@@ -335,12 +333,12 @@ content: >+
     make_salad("spinach", "feta")
     ```
 
-  * **Task:** Ensure the **docstring** for make\_salad clearly explains the use
-  of \*ingredients. Add an **inline comment** explaining how \*ingredients
-  collects arguments.
+  * Task: Ensure the docstring for make_salad clearly explains the use of
+  \*ingredients. Add an inline comment explaining how \*ingredients collects
+  arguments.
 
 
-  * **Goal:** Document a function that uses \*args.
+  * Goal: Document a function that uses \*args.
 
 showEditor: true
 editors:

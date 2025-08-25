@@ -11,13 +11,13 @@ content: |+
   1. Multiple Choice: Which method would you use to add an element to the end of
   an existing list?
 
-     * a) insert()
+     *  insert()
 
-     * b) remove()
+     *  remove()
 
-     * c) append()
+     *  append()
 
-     * d) pop()
+     *  pop()
 
   2. True/False: Once a list is created, its elements cannot be changed or
   reordered.
@@ -30,13 +30,13 @@ content: |+
   4. Multiple Choice: Which of the following best describes a dictionary in
   Python?
 
-     * a) An ordered collection of items, accessed by index.
+     *  An ordered collection of items, accessed by index.
 
-     * b) An unordered collection of items stored as key-value pairs.
+     *  An unordered collection of items stored as key-value pairs.
 
-     * c) A fixed-size collection of numeric data.
+     *  A fixed-size collection of numeric data.
 
-     * d) A way to store multiple lines of text.
+     *  A way to store multiple lines of text.
 
   5. True/False: You can access a value in a dictionary using its key, like
   `my_dict["key_name"]`.
@@ -48,13 +48,13 @@ content: |+
   1. Multiple Choice: If `data = [1, 2, 3]` and you execute `data.pop()`, what
   will `data` be afterwards?
 
-     * a) \[1, 2, 3]
+     *  [1, 2, 3]
 
-     * b) \[1, 2]
+     *  [1, 2]
 
-     * c) \[3]
+     *  [3]
 
-     * d) \[2, 3]
+     *  [2, 3]
 
   2. True/False: The `sorted()` function modifies the original list in place.
 
@@ -65,11 +65,11 @@ content: |+
   4. Multiple Choice: Given `person = {"name": "Bob", "age": 30}`, how would you
   get the value associated with the key "name"?
 
-     * a) person.name
+     *  person.name
 
-     * b) person\[0]
+     *  person[0]
 
-     * c) person\["name"]
+     *  person["name"]
 
-     * d) person.get(0)
+     *  person.get(0)
 

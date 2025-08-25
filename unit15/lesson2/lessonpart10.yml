@@ -2,29 +2,28 @@
 id: lessonpart10
 title: Unit 10
 content: >+
-  ### **Unit 10: Project-Based Learning: Building Text-Based Applications**
+  # Unit 10: Project-Based Learning: Building Text-Based Applications
 
 
-  #### **Lesson 10.1: Designing Your Project**
+  ## Lesson 10.1: Designing Your Project
 
 
-  * **Proofreading Assignment (No code to proofread in this conceptual
-  lesson).**
+  ### Proofreading Assignment (No code to proofread in this conceptual lesson).
 
 
-  #### **Lesson 10.2: Building a Text-Based Adventure Game (Part 1)**
+  ## Lesson 10.2: Building a Text-Based Adventure Game (Part 1)
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're setting up your game's rooms and movement, but making
+  * Scenario: You're setting up your game's rooms and movement, but making
   dictionary access or conditional errors.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     rooms = {
         "start": {"description": "You are in a dimly lit cave.", "exits": {"north": "forest", "east": "river"}},
         "forest": {"description": "You are in a dense forest.", "exits": {"south": "start"}},
@@ -48,19 +47,19 @@ content: >+
             print("Invalid command.")
     ```
 
-  - **Goal:** Fix all SyntaxError, KeyError, and AttributeError issues.
+  * Goal: Fix all SyntaxError, KeyError, and AttributeError issues.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code sets up a simple game room and allows the player to
-  look around.
+  * Scenario: This code sets up a simple game room and allows the player to look
+  around.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     game_rooms = {
         "hall": {
             "description": "You are in a grand hall with high ceilings.",
@@ -75,27 +74,27 @@ content: >+
     print(f"Available exits: {', '.join(current_room_details['exits'].keys())}")
     ```
 
-  * **Task:** Add a **docstring** explaining the structure of game\_rooms. Add
-  **inline comments** for player\_location, accessing room details, and
-  displaying the description and exits.
+  * Task: Add a docstring explaining the structure of game\_rooms. Add inline
+  comments for player\_location, accessing room details, and displaying the
+  description and exits.
 
 
-  * **Goal:** Document the setup and basic description of a game room.
+  * Goal: Document the setup and basic description of a game room.
 
 
-  #### **Lesson 10.3: Building a Text-Based Adventure Game (Part 2)**
+  ## Lesson 10.3: Building a Text-Based Adventure Game (Part 2)
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're adding inventory and item interaction to your game, but
+  * Scenario: You're adding inventory and item interaction to your game, but
   mismanaging list/dictionary operations or conditional logic.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     rooms = {
         "start": {"description": "A dark cave.", "items": ["torch", "rock"], "exits": {"north": "forest"}},
         "forest": {"description": "A dense forest.", "items": [], "exits": {"south": "start"}}
@@ -139,20 +138,20 @@ content: >+
         print(f"Your inventory: {', '.join(player_inventory) if player_inventory else 'empty'}.")
     ```
 
-  - **Goal:** Fix the AttributeError. Explain that list.add() is not a method
-  and list.append() should be used.
+  * Goal: Fix the AttributeError. Explain that list.add() is not a method and
+  list.append() should be used.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code simulates picking up and dropping an item in a
-  simple game.
+  * Scenario: This code simulates picking up and dropping an item in a simple
+  game.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     current_room_items = ["key", "map"]
     player_inventory = []
 
@@ -176,27 +175,26 @@ content: >+
         print("Item not in your inventory.")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining the "take" and "drop" logic, including list .remove() and .append()
-  methods.
+  * Task: Add a docstring for the script. Add inline comments explaining the
+  "take" and "drop" logic, including list .remove() and .append() methods.
 
 
-  * **Goal:** Document basic item interaction in a game.
+  * Goal: Document basic item interaction in a game.
 
 
-  #### **Lesson 10.4: Developing a Command-Line Tool**
+  ## Lesson 10.4: Developing a Command-Line Tool
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're building a to-do list tool, but persistence is broken
-  due to incorrect JSON handling or file modes.
+  * Scenario: You're building a to-do list tool, but persistence is broken due
+  to incorrect JSON handling or file modes.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     import json
 
     TODOS_FILE = "todos.json"
@@ -240,20 +238,20 @@ content: >+
             print("Invalid choice.")
     ```
 
-  - **Goal:** Correct the file mode in save\_todos to "w" and explain why
-  appending JSON directly can lead to corrupted files.
+  * Goal: Correct the file mode in save\_todos to "w" and explain why appending
+  JSON directly can lead to corrupted files.
 
 
-  * **Documentation Assignment:**
+  - Documentation Assignment:
 
 
-  - **Scenario:** This code provides the core functions for a simple contact
+  * Scenario: This code provides the core functions for a simple contact
   manager: adding and viewing contacts.
 
 
-  - **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     contacts = []
 
     def add_contact(name, phone):
@@ -278,28 +276,28 @@ content: >+
     view_contacts()
     ```
 
-  - **Task:** Add **docstrings** for add\_contact (explaining parameters and
-  action) and view\_contacts (explaining its display logic). Add **inline
-  comments** explaining dictionary creation and list appending in add\_contact,
-  and the enumerate loop in view\_contacts.
+  * Task: Add docstrings for add\_contact (explaining parameters and action) and
+  view\_contacts (explaining its display logic). Add inline comments explaining
+  dictionary creation and list appending in add\_contact, and the enumerate loop
+  in view\_contacts.
 
 
-  - **Goal:** Document core functions for a command-line tool.
+  * Goal: Document core functions for a command-line tool.
 
 
-  #### **Lesson 10.5: Refinement and User Experience**
+  ## Lesson 10.5: Refinement and User Experience
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're adding input validation and better error messages, but
+  * Scenario: You're adding input validation and better error messages, but
   there are logical flaws or unhandled edge cases.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     def get_positive_number(prompt):
         while True:
             try:
@@ -327,21 +325,21 @@ content: >+
     main()
     ```
 
-  - **Goal:** Modify get\_positive\_number to ensure int() conversion happens
+  * Goal: Modify get\_positive\_number to ensure int() conversion happens
   *before* num > 0 check. For the else: pass in main, replace pass with a
   meaningful message to the user.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code asks for a user's age and provides feedback,
-  ensuring the input is a valid positive number.
+  * Scenario: This code asks for a user's age and provides feedback, ensuring
+  the input is a valid positive number.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     def get_valid_age():
         """
         Prompts the user for their age and ensures it's a positive integer.
@@ -362,12 +360,12 @@ content: >+
     print(f"Your age is: {user_age}")
     ```
 
-  * **Task:** Ensure the **docstring** for get\_valid\_age is thorough
-  (explaining its purpose, input, output, and behavior). Add **inline comments**
-  within the try and except blocks explaining their roles in validation.
+  * Task: Ensure the docstring for get\_valid\_age is thorough (explaining its
+  purpose, input, output, and behavior). Add inline comments within the try and
+  except blocks explaining their roles in validation.
 
 
-  * **Goal:** Document robust user input validation with clear feedback.
+  * Goal: Document robust user input validation with clear feedback.
 
 showEditor: true
 editors:

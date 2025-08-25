@@ -7,11 +7,11 @@ content: |+
 
 
   1. Multiple Choice: If you want a program to repeatedly ask for user input
-  until a specific keyword is entered, which type of loop is most appropriate?\
-     a) for loop\
-     b) while loop\
-     c) if-else statement\
-     d) try-except block
+  until a specific keyword is entered, which type of loop is most appropriate?
+     *  for loop
+     *  while loop
+     *  if-else statement
+     *  try-except block
 
   2. True/False: A `while True:` loop will run indefinitely unless a break
   statement is encountered.
@@ -20,11 +20,11 @@ content: |+
   3. Yes/No: Does the continue statement cause a loop to exit entirely?
 
 
-  4. Multiple Choice: What is the primary purpose of a "flag" in a while loop?\
-     a) To display an image.\
-     b) To store a boolean value that controls loop termination.\
-     c) To highlight syntax errors.\
-     d) To make the loop run faster.
+  4. Multiple Choice: What is the primary purpose of a "flag" in a while loop?
+     *  To display an image.
+     *  To store a boolean value that controls loop termination.
+     *  To highlight syntax errors.
+     *  To make the loop run faster.
 
   5. True/False: The `input()` function can cause an infinite loop if not used
   carefully within a while loop.
@@ -42,11 +42,11 @@ content: |+
          count += 1
      ```
 
-     What will be printed?\
-     a) 0 1 2 (each on a new line)\
-     b) 0 1 2 3 (each on a new line)\
-     c) Nothing (infinite loop)\
-     d) Error
+     What will be printed?
+     *  0 1 2 (each on a new line)
+     *  0 1 2 3 (each on a new line)
+     *  Nothing (infinite loop)
+     *  Error
 
   2. True/False: If you type "5" at an `input()` prompt, the program receives
   the integer 5.
@@ -57,9 +57,9 @@ content: |+
 
 
   4. Multiple Choice: Which statement will immediately exit the current
-  iteration of a loop and move to the next iteration?\
-     a) break\
-     b) exit()\
-     c) continue\
-     d) return
+  iteration of a loop and move to the next iteration?
+     *  break
+     *  exit()
+     *  continue
+     *  return
 

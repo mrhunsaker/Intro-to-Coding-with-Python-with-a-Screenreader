@@ -9,13 +9,13 @@ content: |+
   1. Multiple Choice: What is the main benefit of using functions in
   programming?
 
-     * a) They make programs run faster.
+     *  They make programs run faster.
 
-     * b) They allow code to be reused and organized.
+     *  They allow code to be reused and organized.
 
-     * c) They automatically fix errors.
+     *  They automatically fix errors.
 
-     * d) They eliminate the need for variables.
+     *  They eliminate the need for variables.
 
   2. True/False: A function can accept arguments but cannot return a value.
 
@@ -26,13 +26,13 @@ content: |+
 
   4. Multiple Choice: What keyword is used to define a function in Python?
 
-     * a) function
+     *  function
 
-     * b) define
+     *  define
 
-     * c) fun
+     *  fun
 
-     * d) def
+     *  def
 
   5. True/False: Variables defined inside a function are generally only
   accessible within that function.
@@ -50,13 +50,13 @@ content: |+
 
      What will `print(greet("Eve"))` output?
 
-     * a) greet("Eve")
+     *  greet("Eve")
 
-     * b) Hello, Eve!
+     *  Hello, Eve!
 
-     * c) Hello, name!
+     *  Hello, name!
 
-     * d) Error
+     *  Error
 
   2. True/False: A function can have multiple return statements, but only one
   will be executed when the function is called.
@@ -67,11 +67,11 @@ content: |+
 
   4. Multiple Choice: What is the purpose of the return statement in a function?
 
-     * a) To print a message to the console.
+     *  To print a message to the console.
 
-     * b) To stop the execution of the program.
+     *  To stop the execution of the program.
 
-     * c) To send a value back to the caller of the function.
+     *  To send a value back to the caller of the function.
 
-     * d) To define a new variable.
+     *  To define a new variable.
 

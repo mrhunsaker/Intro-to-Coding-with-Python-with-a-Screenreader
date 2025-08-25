@@ -2,22 +2,22 @@
 id: lessonpart5
 title: Unit 5
 content: >+
-  ### **Unit 5: User Input and while Loops**
+  # Unit 5: User Input and while Loops
 
 
-  #### **Lesson 5.1: How the input() Function Works**
+  ## Lesson 5.1: How the input() Function Works
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're taking user input, but not handling types correctly,
+  - Scenario: You're taking user input, but not handling types correctly,
   leading to crashes.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     name = input("Enter your name ")
     print(f"Hello, {name}!")
 
@@ -30,19 +30,19 @@ content: >+
     print(f"Your favorite number is {fav_num}.")
     ```
 
-  * **Goal:** Fix the TypeError and improve the stylistic prompts for better
-  user experience.
+  * Goal: Fix the TypeError and improve the stylistic prompts for better user
+  experience.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code asks the user for two numbers and prints their sum.
+  * Scenario: This code asks the user for two numbers and prints their sum.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     num1_str = input("Enter the first number: ")
     num2_str = input("Enter the second number: ")
     num1 = int(num1_str)
@@ -51,27 +51,26 @@ content: >+
     print(f"The sum is: {total}")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining the purpose of each input() call, the type conversions, and the
-  calculation.
+  * Task: Add a docstring for the script. Add inline comments explaining the
+  purpose of each input() call, the type conversions, and the calculation.
 
 
-  * **Goal:** Document the process of taking numeric input from the user.
+  * Goal: Document the process of taking numeric input from the user.
 
 
-  #### **Lesson 5.2: The while Loop in Action**
+  ## Lesson 5.2: The while Loop in Action
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** Your while loop isn't behaving as expected, either running
+  - Scenario: Your while loop isn't behaving as expected, either running
   infinitely or not at all, due to condition errors or forgotten updates.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     count = 0
     while count < 3
         print(f"Count is {count}")
@@ -89,19 +88,19 @@ content: >+
         score -= 1
     ```
 
-  * **Goal:** Fix the SyntaxError and the logical errors so both while loops run
-  as intended (one for 3 iterations, one for 0 iterations).
+  * Goal: Fix the SyntaxError and the logical errors so both while loops run as
+  intended (one for 3 iterations, one for 0 iterations).
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code counts down from 5 and prints "Blastoff!".
+  * Scenario: This code counts down from 5 and prints "Blastoff!".
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     countdown = 5
     while countdown > 0:
         print(countdown)
@@ -109,26 +108,26 @@ content: >+
     print("Blastoff!")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining the loop's condition, the print() statement, and the decrement.
+  * Task: Add a docstring for the script. Add inline comments explaining the
+  loop's condition, the print() statement, and the decrement.
 
 
-  * **Goal:** Document a basic countdown while loop.
+  * Goal: Document a basic countdown while loop.
 
 
-  #### **Lesson 5.3: Using Flags and break to Exit Loops**
+  ## Lesson 5.3: Using Flags and break to Exit Loops
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're trying to control a loop with a flag or break, but
-  syntax errors or logical mistakes are preventing it from working.
+  - Scenario: You're trying to control a loop with a flag or break, but syntax
+  errors or logical mistakes are preventing it from working.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     active = True
     while active:
         command = input("Enter command (quit to exit): ")
@@ -147,19 +146,19 @@ content: >+
     print("You guessed correctly!")
     ```
 
-  * **Goal:** Fix the SyntaxError. Explain why the logical error occurs and how
+  * Goal: Fix the SyntaxError. Explain why the logical error occurs and how
   break behaves (it exits immediately, so the print after else won't run).
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code keeps asking for input until the user types "stop".
+  * Scenario: This code keeps asking for input until the user types "stop".
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     while True:
         user_input = input("Say something (or 'stop' to quit): ")
         if user_input.lower() == 'stop':
@@ -168,26 +167,26 @@ content: >+
     print("Program ended.")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining the while True loop, the if condition, and the break statement.
+  * Task: Add a docstring for the script. Add inline comments explaining the
+  while True loop, the if condition, and the break statement.
 
 
-  * **Goal:** Document a while True loop with a break condition.
+  * Goal: Document a while True loop with a break condition.
 
 
-  #### **Lesson 5.4: Using continue in Loops**
+  ## Lesson 5.4: Using continue in Loops
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're using continue to skip certain iterations, but it's not
+  - Scenario: You're using continue to skip certain iterations, but it's not
   quite working due to syntax or logical placement.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     numbers = [1, 2, 3, 4, 5, 6]
 
     for num in numbers:
@@ -204,19 +203,19 @@ content: >+
         print(f"Current value: {i}") 
     ```
 
-  * **Goal:** Fix the SyntaxError. Correct the logical flow of the while loop so
+  * Goal: Fix the SyntaxError. Correct the logical flow of the while loop so
   that 3 is skipped entirely from the print output.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code processes numbers, skipping negatives.
+  * Scenario: This code processes numbers, skipping negatives.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     data = [10, -3, 5, -8, 20]
     for item in data:
         if item < 0:
@@ -225,26 +224,26 @@ content: >+
         print(f"Processing positive number: {item}")
     ```
 
-  * **Task:** Add a **docstring** for the script. Add **inline comments**
-  explaining the if condition for skipping and the continue statement's effect.
+  * Task: Add a docstring for the script. Add inline comments explaining the if
+  condition for skipping and the continue statement's effect.
 
 
-  * **Goal:** Document the use of continue in a loop.
+  * Goal: Document the use of continue in a loop.
 
 
-  #### **Lesson 5.5: Avoiding Infinite Loops**
+  ## Lesson 5.5: Avoiding Infinite Loops
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You've written some while loops, but one or more are designed
-  to be infinite. Your task is to identify which one and explain why.
+  - Scenario: You've written some while loops, but one or more are designed to
+  be infinite. Your task is to identify which one and explain why.
 
 
-  - **Code to Proofread:**
+  - Code to Proofread:
 
-    ```
+    ```python
     # Loop 1
     counter = 0
     while counter < 5:
@@ -266,21 +265,21 @@ content: >+
         print("Game running...")
     ```
 
-  * **Goal:** Identify the two truly infinite loops and explain why. Fix them by
+  * Goal: Identify the two truly infinite loops and explain why. Fix them by
   adding the necessary statements (counter += 1, break or user\_input.lower()
   check, updating player\_hp outside the loop or decrementing it).
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code simulates a program running indefinitely until
-  stopped manually.
+  * Scenario: This code simulates a program running indefinitely until stopped
+  manually.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     # This loop will run forever until you stop it (e.g., Ctrl+C in terminal)
     while True:
         print("Program is running...")
@@ -290,13 +289,12 @@ content: >+
         time.sleep(1) # Wait for 1 second
     ```
 
-  * **Task:** Add a **docstring** to clearly state this is an example of an
-  infinite loop and how to stop it. Add an **inline comment** explaining while
-  True.
+  * Task: Add a docstring to clearly state this is an example of an infinite
+  loop and how to stop it. Add an inline comment explaining while True.
 
 
-  * **Goal:** Document the concept and handling of an intentional infinite loop
-  for demonstration.
+  * Goal: Document the concept and handling of an intentional infinite loop for
+  demonstration.
 
 showEditor: true
 editors:

@@ -12,13 +12,13 @@ content: >+
 
   1. Multiple Choice: What is the primary goal of unit testing?&#x20;
 
-     * a) To make your code longer.&#x20;
+     *  To make your code longer.&#x20;
 
-     * b) To verify that individual parts (units) of a program work correctly.&#x20;
+     *  To verify that individual parts (units) of a program work correctly.&#x20;
 
-     * c) To create visual charts of data.&#x20;
+     *  To create visual charts of data.&#x20;
 
-     * d) To hide errors from the user.
+     *  To hide errors from the user.
   2. True/False: The unittest module is a built-in Python library for writing
 
   tests.
@@ -35,13 +35,13 @@ content: >+
 
   word counts?&#x20;
 
-     * a) A list&#x20;
+     *  A list&#x20;
 
-     * b) A tuple&#x20;
+     *  A tuple&#x20;
 
-     * c) A dictionary&#x20;
+     *  A dictionary&#x20;
 
-     * d) A set
+     *  A set
   5. True/False: Analyzing text data often involves counting characters, words,
 
   or specific phrases.
@@ -52,19 +52,19 @@ content: >+
 
 
 
-  1. Multiple Choice: You have a function add_numbers(a, b) that should return
+  1. Multiple Choice: You have a function add_numbers(a,  that should return
 
   the sum of a and b. Which assertion would you use in a unittest to check if
 
   add_numbers(2, 3) returns 5?&#x20;
 
-     * a) self.assertFalse(add_numbers(2, 3) == 5)&#x20;
+     *  self.assertFalse(add_numbers(2, 3) == 5)&#x20;
 
-     * b) self.assertEqual(add_numbers(2, 3), 5)&#x20;
+     *  self.assertEqual(add_numbers(2, 3), 5)&#x20;
 
-     * c) self.assertTrue(add_numbers(2, 3) != 5)&#x20;
+     *  self.assertTrue(add_numbers(2, 3) != 5)&#x20;
 
-     * d) self.assertNotEqual(add_numbers(2, 3), 5)
+     *  self.assertNotEqual(add_numbers(2, 3), 5)
   2. True/False: To test a class, you typically create an instance of the class
 
   in your test method and then call its methods.
@@ -81,11 +81,11 @@ content: >+
 
   line?&#x20;
 
-     * a) Semicolons (;)&#x20;
+     *  Semicolons (;)&#x20;
 
-     * b) Tabs ()&#x20;
+     *  Tabs ()&#x20;
 
-     * c) Commas (,)&#x20;
+     *  Commas (,)&#x20;
 
-     * d) Spaces ( )
+     *  Spaces ( )
 

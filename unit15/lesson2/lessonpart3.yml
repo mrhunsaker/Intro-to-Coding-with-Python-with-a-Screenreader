@@ -2,16 +2,13 @@
 id: lessonpart3
 title: Unit 3
 content: >+
-  \#file:lessonpart3.yml
+  # Unit 3: Control Flow: Decisions and Loops
 
 
-  ## Unit 3: Control Flow: Decisions and Loops
+  ## Lesson 3.1: Boolean Expressions and if Statements
 
 
-  ### Lesson 3.1: Boolean Expressions and if Statements
-
-
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're writing a conditional statement, but indentation and
@@ -55,7 +52,7 @@ content: >+
   * Goal: Fix all errors so the program runs and the conditional logic works as
     intended.
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code checks if a number is positive.
@@ -83,10 +80,10 @@ content: >+
   * Goal: Document the conditional check for a positive number.
 
 
-  ### Lesson 3.2: Chained Conditionals (elif, else)
+  ## Lesson 3.2: Chained Conditionals (elif, else)
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're building a grading system, but the chained conditionals are
@@ -135,7 +132,7 @@ content: >+
   * Goal: Correct all errors, including the indentation and comparison operator,
     to ensure correct grading and weather condition checks.
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code checks the time of day and prints a greeting.
@@ -165,10 +162,10 @@ content: >+
   * Goal: Document the time-based greeting logic.
 
 
-  ### Lesson 3.3: Introduction to Lists
+  ## Lesson 3.3: Introduction to Lists
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're creating and accessing lists, but common mistakes with
@@ -220,7 +217,7 @@ content: >+
   * Goal: Fix the syntax error and the IndexError so the program runs and list
     operations are correct.
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code defines a list of colors and prints the second color.
@@ -247,10 +244,10 @@ content: >+
   * Goal: Document list creation and element access.
 
 
-  ### Lesson 3.4: Iterating with for Loops
+  ## Lesson 3.4: Iterating with for Loops
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: Your for loops aren't iterating correctly due to indentation,
@@ -296,7 +293,7 @@ content: >+
   * Goal: Fix all errors so both loops run correctly and the indentation is
     proper.
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code prints numbers from 0 to 4 using a for loop.
@@ -319,10 +316,10 @@ content: >+
   * Goal: Document a basic for loop with range().
 
 
-  ### Lesson 3.5: Basic String Operations
+  ## Lesson 3.5: Basic String Operations
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're working with strings, but method calls, assignments, or
@@ -404,7 +401,7 @@ content: >+
   * Goal: Fix all errors so string operations work as intended.
 
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code cleans and capitalizes a user's input.

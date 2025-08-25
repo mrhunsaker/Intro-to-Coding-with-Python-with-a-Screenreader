@@ -8,7 +8,7 @@ content: >+
   ### Lesson 4.1: More on Lists
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're trying to modify a list, but you're making mistakes with
@@ -59,7 +59,7 @@ content: >+
   with a try-except block, printing a message if the item isn't found.
 
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code demonstrates several ways to modify a list.
@@ -93,7 +93,7 @@ content: >+
   ### Lesson 4.2: Organizing Lists
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're trying to sort and reverse lists, but misusing methods or
@@ -137,7 +137,7 @@ content: >+
   correctly.
 
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code sorts a list of scores and prints it in both ascending
@@ -172,7 +172,7 @@ content: >+
   ### Lesson 4.3: Tuples: Immutable Lists
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're using tuples, but trying to modify them or using incorrect
@@ -210,7 +210,7 @@ content: >+
   out the line causing the TypeError.
 
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code defines a tuple of weekdays and prints them.
@@ -238,7 +238,7 @@ content: >+
   ### Lesson 4.4: Introducing Dictionaries
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're working with dictionaries, but making mistakes with curly
@@ -279,7 +279,7 @@ content: >+
   correct.
 
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code defines a dictionary for a student's profile and prints
@@ -317,7 +317,7 @@ content: >+
   ### Lesson 4.5: Looping Through Dictionaries
 
 
-  * Proofreading Assignment:
+  ### Proofreading Assignment:
 
 
   * Scenario: You're trying to loop through dictionary keys, values, or items,
@@ -353,7 +353,7 @@ content: >+
   extra credit.
 
 
-  * Documentation Assignment:
+  ### Documentation Assignment:
 
 
   * Scenario: This code iterates through a dictionary of product prices.

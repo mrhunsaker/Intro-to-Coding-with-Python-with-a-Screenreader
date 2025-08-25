@@ -5,29 +5,28 @@ content: >+
   # Unit 7: Classes and Object-Oriented Programming
 
 
-  ### **Unit 7: Classes and Object-Oriented Programming**
+  # Unit 7: Classes and Object-Oriented Programming
 
 
-  #### **Lesson 7.1: Why Learn About Classes?**
+  ## Lesson 7.1: Why Learn About Classes?
 
 
-  * **Proofreading Assignment (No code to proofread in this conceptual
-  lesson).**
+  ### Proofreading Assignment (No code to proofread in this conceptual lesson).
 
 
-  #### **Lesson 7.2: Creating and Using a Class**
+  ## Lesson 7.2: Creating and Using a Class
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're defining a class and creating objects, but syntax
-  errors or self issues are popping up.
+  * Scenario: You're defining a class and creating objects, but syntax errors or
+  self issues are popping up.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     class Car: 
         def __init__(self, make, model):
             self.make = make
@@ -40,19 +39,19 @@ content: >+
     my_car.display_info()
     ```
 
-  - **Goal:** Fix the SyntaxError and the logical error in \_\_init\_\_ to
-  correctly assign self.model.
+  * Goal: Fix the SyntaxError and the logical error in __init__ to correctly
+  assign self.model.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code defines a Dog class and creates a dog object.
+  * Scenario: This code defines a Dog class and creates a dog object.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     class Dog:
         """
         Represents a dog with a name and age.
@@ -71,28 +70,27 @@ content: >+
     my_dog.bark()
     ```
 
-  * **Task:** Ensure the **docstring** for the Dog class explains its purpose.
-  Ensure the **docstring** for bark explains what it does. Add **inline
-  comments** explaining attribute assignment in \_\_init\_\_ and the object
-  creation/method call.
+  * Task: Ensure the docstring for the Dog class explains its purpose. Ensure
+  the docstring for bark explains what it does. Add inline comments explaining
+  attribute assignment in __init__ and the object creation/method call.
 
 
-  * **Goal:** Document a simple class with attributes and methods.
+  * Goal: Document a simple class with attributes and methods.
 
 
-  #### **Lesson 7.3: Working with Attributes and Methods**
+  ## Lesson 7.3: Working with Attributes and Methods
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're trying to access or modify attributes and call methods,
-  but often forget self. or confuse local variables.
+  * Scenario: You're trying to access or modify attributes and call methods, but
+  often forget self. or confuse local variables.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     class Robot:
         def __init__(self, name):
             self.name = name
@@ -111,20 +109,20 @@ content: >+
     print(my_robot.get_name())
     ```
 
-  - **Goal:** Fix all methods by adding self as the first parameter and using
+  * Goal: Fix all methods by adding self as the first parameter and using
   self.attribute when accessing attributes.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code defines a Circle class with methods to calculate
-  area and circumference.
+  * Scenario: This code defines a Circle class with methods to calculate area
+  and circumference.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     import math
 
     class Circle:
@@ -138,7 +136,7 @@ content: >+
             """
             Calculates the area of the circle.
             """
-            return math.pi * self.radius**2
+            return math.pi * self.radius2
 
         def calculate_circumference(self):
             """
@@ -150,27 +148,27 @@ content: >+
     print(f"Area: {my_circle.calculate_area()}")
     ```
 
-  * **Task:** Ensure **docstrings** for Circle, calculate\_area, and
-  calculate\_circumference are clear. Add **inline comments** explaining
-  attribute assignment in \_\_init\_\_ and the calculation formulas.
+  * Task: Ensure docstrings for Circle, calculate\_area, and
+  calculate\_circumference are clear. Add inline comments explaining attribute
+  assignment in __init__ and the calculation formulas.
 
 
-  * **Goal:** Document a class with mathematical methods.
+  * Goal: Document a class with mathematical methods.
 
 
-  #### **Lesson 7.4: Inheritance**
+  ## Lesson 7.4: Inheritance
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're implementing inheritance, but common mistakes with
-  super() or attribute access are causing issues.
+  * Scenario: You're implementing inheritance, but common mistakes with super()
+  or attribute access are causing issues.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     class Animal:
         def __init__(self, name):
             self.name = name
@@ -203,21 +201,20 @@ content: >+
     print(my_dog.breed)
     ```
 
-  - **Goal:** Modify Cat's \_\_init\_\_ to correctly use
-  super().\_\_init\_\_(name) for proper inheritance. Explain *why* super() is
-  preferred.
+  * Goal: Modify Cat's __init__ to correctly use super().__init__(name) for
+  proper inheritance. Explain *why* super() is preferred.
 
 
-  * **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  - **Scenario:** This code defines a Vehicle class and a Car class that
-  inherits from Vehicle.
+  * Scenario: This code defines a Vehicle class and a Car class that inherits
+  from Vehicle.
 
 
-  - **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     class Vehicle:
         """
         A generic class to represent a vehicle.
@@ -245,27 +242,26 @@ content: >+
     print(f"Brand: {my_car.get_brand()}, Model: {my_car.get_model()}")
     ```
 
-  - **Task:** Ensure **docstrings** are present for both classes and their
-  methods. Add an **inline comment** explaining super().\_\_init\_\_() in the
-  Car class.
+  * Task: Ensure docstrings are present for both classes and their methods. Add
+  an inline comment explaining super().__init__() in the Car class.
 
 
-  - **Goal:** Document a basic inheritance setup.
+  * Goal: Document a basic inheritance setup.
 
 
-  #### **Lesson 7.5: Instances as Attributes**
+  ## Lesson 7.5: Instances as Attributes
 
 
-  * **Proofreading Assignment:**
+  ### Proofreading Assignment:
 
 
-  - **Scenario:** You're using composition, but misremembering how to access
+  * Scenario: You're using composition, but misremembering how to access
   attributes of the nested object.
 
 
-  - **Code to Proofread:**
+  * Code to Proofread:
 
-    ```
+    ```python
     class Engine:
         def __init__(self, fuel_type):
             self.fuel_type = fuel_type
@@ -290,19 +286,19 @@ content: >+
     print(f"Car starts: {my_car.car_start_sound()}")
     ```
 
-  - **Goal:** Fix the TypeError by adding self to get\_engine\_fuel. Fix the
+  * Goal: Fix the TypeError by adding self to get\_engine\_fuel. Fix the
   AttributeError by adding () to self.engine.start.
 
 
-  - **Documentation Assignment:**
+  ### Documentation Assignment:
 
 
-  * **Scenario:** This code models a Book that *has a* Author.
+  * Scenario: This code models a Book that *has a* Author.
 
 
-  * **Code to Document:**
+  * Code to Document:
 
-    ```
+    ```python
     class Author:
         """
         Represents an author with a name.
@@ -331,13 +327,12 @@ content: >+
     print(book1.get_book_info())
     ```
 
-  * **Task:** Ensure **docstrings** for both classes and their methods are
-  clear. Add an **inline comment** explaining the composition in
-  Book.\_\_init\_\_ and how self.author.get\_name() accesses the nested object's
-  method.
+  * Task: Ensure docstrings for both classes and their methods are clear. Add an
+  inline comment explaining the composition in Book.__init__ and how
+  self.author.get\_name() accesses the nested object's method.
 
 
-  * **Goal:** Document a class demonstrating composition.
+  * Goal: Document a class demonstrating composition.
 
 showEditor: true
 editors:
