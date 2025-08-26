@@ -13,6 +13,25 @@ content: >+
   store the result of an expression into a variable.
 
 
+  Expressions in Python can be as simple as a single value or as complex as a
+  combination of operators and function calls. They are evaluated by the Python
+  interpreter to produce a result, which can then be used in further
+  computations or stored in variables. Expressions can include arithmetic
+  operations, logical operations, and even function calls, making them a
+  fundamental building block in Python programming.
+
+
+  Assignment in Python is the process of storing a value in a variable. This is
+  done using the `=` operator, which takes the result of an expression on the
+  right and assigns it to the variable on the left. For example, in the
+  statement `x = 5 + 3`, the expression `5 + 3` is evaluated to `8`, and then
+  `8` is assigned to the variable `x`. This allows the value to be reused or
+  modified later in the program.
+
+
+  <br />
+
+
   ## Explicit Examples
 
 
@@ -87,6 +106,47 @@ content: >+
 
 
   ```
+
+
+  ## Example 2.2.3: Using Mathematical Operators
+
+
+  ```python
+
+
+  a = 5
+
+  b = 3
+
+  sum_result = a + b  # Adds 5 and 3 to get 8
+
+  product_result = a * b  # Multiplies 5 by 3 to get 15
+
+
+  print("Sum:", sum_result)
+
+  print("Product:", product_result)
+
+
+  ```
+
+
+  Expected Output:
+
+
+  ```
+
+
+  Sum: 8
+
+
+  Product: 15
+
+
+  ```
+
+
+  <br />
 
 
   ## Activities

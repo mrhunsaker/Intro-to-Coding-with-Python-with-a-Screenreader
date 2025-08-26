@@ -50,6 +50,25 @@ content: >+
   10 (expecting an area of 0), to ensure accuracy.
 
 
+  ```
+
+  Pseudocode for calculating the area of a rectangle:
+
+
+  1. GET length from user
+
+  2. GET width from user
+
+  3. MULTIPLY length by width to calculate area
+
+  4. PRINT the calculated area
+
+  ```
+
+
+  <br />
+
+
   ## Activities
 
 

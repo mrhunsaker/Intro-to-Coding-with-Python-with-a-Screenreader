@@ -17,6 +17,17 @@ content: >+
   output.
 
 
+  F-strings, or formatted string literals, are a way to embed expressions inside
+  string literals, using curly braces `{}`. They are prefixed with an `f` before
+  the opening quote. F-strings provide a concise and readable way to include
+  variable values and expressions directly within a string, making the output
+  more understandable and easier to format. For example, `f"Hello,
+  {user_name}!"` directly inserts the value of `user_name` into the string.
+
+
+  <br />
+
+
   ## Explicit Examples
 
 
@@ -101,6 +112,59 @@ content: >+
 
 
   ```
+
+
+  ## Example 2.3.3: Multiplication of Two Numbers
+
+
+  ```python
+
+
+  # Get two numbers, multiply them, and print the product.
+
+
+  num1_str = input("Enter the first number: ")
+
+
+  num1 = float(num1_str) # Convert string to float
+
+
+
+  num2_str = input("Enter the second number: ")
+
+
+  num2 = float(num2_str) # Convert string to float
+
+
+
+  product_result = num1 * num2
+
+
+  print(f"The product of {num1} and {num2} is {product_result}.")
+
+
+  ```
+
+
+  Expected Console Interaction:
+
+
+  ```
+
+
+  Enter the first number: 4.5
+
+
+  Enter the second number: 2
+
+
+  The product of 4.5 and 2 is 9.0.
+
+
+  ```
+
+
+  <br />
 
 
   ## Activities

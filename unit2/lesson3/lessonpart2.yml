@@ -13,6 +13,27 @@ content: >+
   kind of information a variable holds.
 
 
+  Strings and numbers are two fundamental data types in programming. A string is
+  a sequence of characters, such as words or sentences, enclosed in quotes.
+  Numbers, on the other hand, can be integers (whole numbers) or floating-point
+  numbers (decimals). Variables are used to store these data types, allowing us
+  to label and manipulate data efficiently. By using variables, we can easily
+  reference and perform operations on data throughout our programs. This concept
+  is crucial as we move forward, enabling us to write more complex and dynamic
+  code.
+
+
+  For example, consider a scenario where you want to store a user's age to use
+  later in your program. You can create a variable named `user_age` and assign
+  it a value, such as `25`. Later, you can use this variable to perform
+  operations like checking if the user is eligible for a certain activity or
+  simply printing it out to the console. This way, the variable acts as a
+  placeholder for the data, making it easy to update or use as needed.
+
+
+  <br />
+
+
   ## Explicit Examples
 
 

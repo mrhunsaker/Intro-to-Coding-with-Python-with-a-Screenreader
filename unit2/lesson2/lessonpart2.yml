@@ -1,55 +1,85 @@
 # yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
 id: lessonpart2
 title: Lesson
-content: |+
-  # Lesson: Your First Python Program: "Hello World!"
-
+content: >+
   The `print()` function serves as Python's primary method for communicating
-  with the user.
+  with the user. It allows you to display text and other information to the
+  console, which is essential for interacting with your program. As you become
+  more advanced in coding, the `print()` function remains a valuable tool for
+  debugging and testing. By printing variable values and program states, you can
+  better understand how your code is executing and identify any issues. This
+  practice helps in developing a deeper understanding of program flow and logic,
+  making it easier to write efficient and error-free code.
+
+
+  <br />
+
 
   ## Explicit Examples
 
+
   ## Example 1.2.1: Simple Greeting
 
+
   ```python
+
 
   # This program prints a classic greeting.
 
+
   print("Hello, World!")
 
+
   ```
+
 
   Expected Output:
 
+
   ```
+
 
   Hello, World!
 
+
   ```
+
 
   ## Example 1.2.2: Personalized Message
 
+
   ```python
+
 
   # This program prints a message with your name.
 
+
   print("Hello, Alice!")
+
 
   print("Welcome to Python programming!")
 
+
   ```
+
 
   Expected Output:
 
+
   ```
+
 
   Hello, Alice!
 
+
   Welcome to Python programming!
+
 
   ```
 
+
   ## Activities
+
 
   1. **Activity 1.2.1: My First Message**
 

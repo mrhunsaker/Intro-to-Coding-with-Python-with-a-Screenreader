@@ -12,6 +12,19 @@ content: >+
   constants. Import it using `import math`.
 
 
+  This lesson reinforces the distinction between integers (whole numbers) and
+  floats (numbers with decimal points). When working with user input, it's
+  important to remember that the `input()` function always returns a string.
+  Therefore, explicit type conversion is necessary when performing mathematical
+  operations. For example, if a user inputs a number that you intend to use in a
+  calculation, you must convert it to an integer or a float using `int()` or
+  `float()` functions, respectively. This ensures that the operations are
+  performed correctly and the results are as expected.
+
+
+  <br />
+
+
   ## Explicit Examples
 
 
@@ -59,18 +72,26 @@ content: >+
   1. **Activity 2.5.1: Circle Calculator**
 
      1. Create `circle_calc.py`.
+
      2. Import the math module.
+
      3. Prompt for radius.
+
      4. Calculate area (`math.pi * radius ** 2`) and circumference (`2 * math.pi * radius`).
+
      5. Print both, formatted to two decimal places.
 
      * Purpose: Practice with math module functions and constants.
   2. **Activity 2.5.2: Distance Finder**
 
      1. Create `distance_finder.py`.
+
      2. Import the math module.
+
      3. Prompt for two numbers: x and y.
+
      4. Calculate distance from origin: `distance = math.sqrt(x**2 + y**2)`.
+
      5. Print the distance, formatted to two decimal places.
 
      * Purpose: Practice with `math.sqrt()` and exponentiation in a geometric context.
