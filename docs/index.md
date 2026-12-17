@@ -1,57 +1,52 @@
 # Introduction to Coding with Python with a Screen Reader
 
-This repository is intended as a learning resource for people learning Python while using a screen reader. The documentation site provides an accessible place to organize lesson material and link learners to the source files.
+A learning resource for people learning Python while using a screen reader. The repository contains a course definition and lesson content organized as VS Code for Education YAML files.
 
 [Browse the repository and lesson files](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader)
 
 ## Learning approach
 
-The most useful way to work through a coding lesson is to keep the lesson text, source code, and Python interpreter available together. Read the explanation, type or inspect the example code, run it, and then change one element at a time to observe the result.
+Keep lesson text, source code, and the Python interpreter available together. Read the explanation, type or inspect the example, run it, and change one element at a time to observe the result.
 
-A screen-reader-oriented workflow benefits from:
+The course emphasizes:
 
 - meaningful file and folder names;
 - short code examples with explanatory comments;
 - explicit descriptions of expected input and output;
 - keyboard-operable editor and terminal workflows;
-- errors reported as text that can be navigated and reviewed;
-- avoiding reliance on color, spatial layout, or mouse-only instructions.
+- error messages that can be navigated and reviewed as text;
+- avoiding instructions that rely on color, spatial layout, or mouse-only actions.
 
-These are documentation and learning principles, not a claim that every third-party editor or terminal has identical accessibility behavior.
+These are instructional principles, not a claim that every third-party editor or terminal has identical accessibility behavior.
 
-## Suggested learning sequence
+## Learning environment
 
-1. Confirm that Python is installed and that the interpreter can be launched from a terminal.
-2. Open the repository's introductory lesson and follow its setup instructions.
-3. Run each example before modifying it.
-4. Read error messages from the beginning; identify the file, line number, and exception type.
-5. Make a small change, rerun the program, and compare the output.
-6. Save working examples separately from experiments so that a later lesson can start from a known-good state.
+The course definition identifies Python 3, Visual Studio Code, a screen reader such as NVDA, JAWS, or VoiceOver, Microsoft's Python extension, and Pylance. Follow the lesson-specific setup instructions for exact installation and configuration steps.
 
-## Python environment
-
-Use the Python version and installation method specified by the lesson being followed. If a lesson uses third-party packages, install them into a project-specific virtual environment rather than changing the system Python installation.
-
-A typical virtual-environment workflow is:
+For a new project, use a virtual environment rather than installing packages into the system Python:
 
 ```bash
 python -m venv .venv
 # Windows PowerShell:
-.venv\Scripts\Activate.ps1
+.venv\\Scripts\\Activate.ps1
 # macOS/Linux:
 source .venv/bin/activate
 python -m pip install --upgrade pip
 ```
 
-The repository's current root README was not available during preparation of this page, so package-specific requirements and lesson order are intentionally not guessed. The source repository remains authoritative for the current lesson files.
+## Suggested learning sequence
 
-## Curriculum guide
+1. Confirm Python can be launched from a terminal.
+2. Complete the accessible development-environment setup lesson.
+3. Run each example before modifying it.
+4. Read tracebacks from the beginning and identify the file, line, and exception.
+5. Make one small change, rerun, and compare the output.
+6. Save working examples separately from experiments.
 
-- [Course map and learning workflow](course-map.md)
+## Course structure
+
+The root `index.yml` identifies the course, audience, prerequisites, accessibility approach, and references. Each `unitN/index.yml` describes a unit and links to lesson indexes; each lesson index links to one or more lesson-part YAML files. Folder numbers are structural identifiers; use the displayed titles in the YAML files to determine lesson order.
+
+- [Curriculum map and study workflow](course-map.md)
 - [Course definition](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader/blob/main/index.yml)
-
-
-## Curriculum guide
-
-- [Course map and learning workflow](course-map.md)
-- [Course definition](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader/blob/main/index.yml)
+- [Lesson source tree](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader/tree/main)
