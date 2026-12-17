@@ -49,3 +49,9 @@ The repository's current root README was not available during preparation of thi
 
 - [Course map and learning workflow](course-map.md)
 - [Course definition](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader/blob/main/index.yml)
+
+
+## Curriculum guide
+
+- [Course map and learning workflow](course-map.md)
+- [Course definition](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader/blob/main/index.yml)
