@@ -1,0 +1,6 @@
+site_name: Intro-to-Coding-with-Python-with-a-Screenreader
+site_description: Initial project documentation.
+repo_url: https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader
+
+theme:
+  name: catppuccin
