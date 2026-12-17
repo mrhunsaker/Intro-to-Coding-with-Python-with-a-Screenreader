@@ -44,3 +44,8 @@ python -m pip install --upgrade pip
 ```
 
 The repository's current root README was not available during preparation of this page, so package-specific requirements and lesson order are intentionally not guessed. The source repository remains authoritative for the current lesson files.
+
+## Curriculum guide
+
+- [Course map and learning workflow](course-map.md)
+- [Course definition](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader/blob/main/index.yml)
