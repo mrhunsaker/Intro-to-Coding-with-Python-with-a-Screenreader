@@ -37,3 +37,25 @@ The curriculum prioritizes explicit indentation explanations, meaningful identif
 The curriculum draws on John Zelle's *Python Programming: An Introduction to Computer Science* and Eric Matthes' *Python Crash Course* (3rd edition), as stated in the course definition. Consult the original books for their full explanations and licensing terms.
 
 [Course source](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader) · [Course index](https://github.com/mrhunsaker/Intro-to-Coding-with-Python-with-a-Screenreader/blob/main/index.yml)
+
+## Unit sequence
+
+The current course index contains these unit-level sections (folder numbers are one-based implementation IDs; the displayed titles are the curriculum titles):
+
+1. **Unit 0 — Setting Up Your Accessible Python Development Environment**
+2. **Unit 1 — Foundations of Computing and Getting Started with Python**
+3. **Unit 2 — Writing Simple Programs and Numeric Computations**
+4. **Unit 3 — Control Flow: Decisions and Loops**
+5. **Unit 4 — Data Structures: Lists and Dictionaries**
+6. **Unit 6 — Functions**
+7. **Unit 7 — Classes and Object-Oriented Programming**
+8. **Unit 8 — Files and Exceptions**
+9. **Unit 9 — Testing Your Code and Introduction to Data Analysis**
+10. **Unit 10 — Project-Based Learning: Building Text-Based Applications**
+11. **Unit 11 — Capstone Project: Accessible Personal Data Manager**
+12. **Supplemental Lessons**
+13. **Comprehensive Proofreading Evaluation**
+14. **Independent Practice and Assessment**
+15. **Appendix A — Python for Scientific Calculation and Basic Data Visualization**
+
+The unit titles above reflect the YAML indexes currently retrievable from the repository. Folder numbering and displayed unit numbering do not align perfectly, and one unit index was not available during this inspection; use the course's root `index.yml` and each folder's `index.yml` as the definitive sequence when opening lessons.
